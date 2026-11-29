@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "generated_at": "2026-11-26T09:30:00-06:00",
+  "generated_at": "2026-11-29T10:06:11-06:00",
   "games": [
     {
       "away": "GB",
@@ -28,7 +28,8 @@
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
-          "PFF / Next Gen position grades: not freely available (UNKNOWN)"
+          "PFF / Next Gen position grades: not freely available (UNKNOWN)",
+          "ESPN scoreboard final (Sun Nov 29 AM CT)"
         ],
         "tables": {
           "matchup": {
@@ -204,7 +205,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Both teams are 8-2 and this is really two different games: Detroit's offense against Chicago's pass rush, and Chicago's passing game against a defense that has lost its best rusher. The Lions' offense is among the best in the league, but the Bears get to the quarterback about as often as anyone, and that will test a Detroit line allowing 6.1% sacks. Chicago's offense is closer to average, but Detroit's pass defense has been bottom-eight without Aidan Hutchinson, and Caleb Williams has had stretches of real efficiency. The combined numbers are close, with a slight tilt to Detroit's rushing attack and home field. If anything is glaring here, it's how even this is.",
-      "final_score": null,
+      "final_score": "CHI 39 - DET 35",
       "picker": {
         "winner": null,
         "ats": null,
@@ -212,7 +213,7 @@
       },
       "details": {
         "scheme": "Detroit's offense is top-four (+0.136/play, pass +0.203) against a Chicago defense that rates seventh and brings one of the league's best sack rates (9.0%). That makes Detroit's protection the key lane (-0.212). On the other side, Detroit's pass defense has slipped to 25th (+0.103) with Hutchinson on IR, which lets Caleb Williams (+0.133/db) get open looks.",
-        "injuries": "CHI: QB Caleb Williams ACTIVE / WR1 Luther Burden III ACTIVE; RB Roschon Johnson Q (ankle), CB Kyler Gordon Q (shoulder), OT Benedet Q (quad) · DET: QB Jared Goff ACTIVE / WR1 Amon-Ra St. Brown ACTIVE; TE LaPorta Q (ankle, limited), DE Hutchinson IR (ACL, season), C Cade Mays IR (ankle), S Clark Q, CB Rakestraw Q || Thu AM update: CHI OUT Kyler Gordon (CB, shoulder), Roschon Johnson (RB, ankle), Elijah Hicks (S, concussion); Q Tyrique Stevenson (CB, groin), D'Marco Jackson (LB, elbow); Benedet now active. DET OUT Ennis Rakestraw Jr. (CB, shoulder); Q Chuck Clark (S, hamstring), DJ Wonnum (LB, back); LaPorta active. QBs/WR1s unchanged.",
+        "injuries": "CHI: QB Caleb Williams ACTIVE / WR1 Luther Burden III ACTIVE; RB Roschon Johnson Q (ankle), CB Kyler Gordon Q (shoulder), OT Benedet Q (quad) · DET: QB Jared Goff ACTIVE / WR1 Amon-Ra St. Brown ACTIVE; TE LaPorta Q (ankle, limited), DE Hutchinson IR (ACL, season), C Cade Mays IR (ankle), S Clark Q, CB Rakestraw Q || Thu AM update: CHI OUT Kyler Gordon (CB, shoulder), Roschon Johnson (RB, ankle), Elijah Hicks (S, concussion); Q Tyrique Stevenson (CB, groin), D'Marco Jackson (LB, elbow); Benedet now active. DET OUT Ennis Rakestraw Jr. (CB, shoulder); Q Chuck Clark (S, hamstring), DJ Wonnum (LB, back); LaPorta active. QBs/WR1s unchanged. || Final: CHI 39, DET 35 (closing line CHI -1.5).",
         "edges": "Top 3 edges vs season avg: DET 3rd down -0.274; DET protection -0.212; CHI 3rd down +0.174. Combined pass+rush gap -0.084 favors DET; biggest lane Rush. CHI P/R/3/Pr +0.085/-0.011/+0.174/-0.111; DET +0.080/+0.078/-0.274/-0.212. Total 55.5.",
         "sources": [
           "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
@@ -221,7 +222,8 @@
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
           "PFF / Next Gen position grades: not freely available (UNKNOWN)",
-          "ESPN injuries API (Thu Nov 26 AM CT)"
+          "ESPN injuries API (Thu Nov 26 AM CT)",
+          "ESPN scoreboard final (Sun Nov 29 AM CT)"
         ],
         "tables": {
           "matchup": {
@@ -376,7 +378,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Dallas can't stop anybody, but Philadelphia may not be able to take advantage. The Cowboys' defense is dead last against the run and 30th against the pass, yet the Eagles' offense is bottom-three, built around Joe Milton and a line that allows nearly nine percent sacks. Dallas goes the other way with Prescott and Lamb on a heater and a protection edge that's the biggest single lane on this card. The risk is Barkley: if he's healthy and the Eagles keep the ball on the ground, they can keep this closer than the passing numbers suggest. The structure still leans Cowboys by a wide margin.",
-      "final_score": null,
+      "final_score": "PHI 39 - DAL 38",
       "picker": {
         "winner": null,
         "ats": null,
@@ -384,7 +386,7 @@
       },
       "details": {
         "scheme": "Dallas has the league's worst run defense (+0.040) and 30th-ranked pass defense, but it faces an Eagles offense that ranks 30th (-0.108/play). Philadelphia's line allows 8.7% sacks and Joe Milton is the likely starter (McKee Q), while Dallas allows 3.2%. The largest single lane is Dallas' protection (+0.433). Prescott was 28-of-33 for 325 and four scores last week.",
-        "injuries": "PHI: QB Joe Milton starts (Hurts IR; McKee Q, ribs) / WR1 DeVonta Smith ACTIVE (hamstring, played); WR Wicks IR (ankle), TE Goedert Q (shin), RB Barkley Q (neck/illness), RB Shipley Q, LB Mondon Q · DAL: QB Dak Prescott ACTIVE / WR1 CeeDee Lamb ACTIVE (+0.252/tgt); TE Ferguson Q (knee), WR Mingo Q (ankle), G Tyler Booker OUT (ankle), S Locke Q (concussion), LB Winters Q (knee, DNP Mon) || Thu AM update: PHI OUT Arnold Ebiketie (LB, oblique), Jonathan Jones (CB, ankle); Goedert/Barkley/McKee/Mondon no longer listed. DAL OUT Jake Ferguson (TE, knee), Jonathan Mingo (WR, ankle), P.J. Locke (S, concussion), Tyler Booker (G, ankle); Q Jalen Thompson (S, hamstring). Milton QB / Lamb, Smith WR1 unchanged.",
+        "injuries": "PHI: QB Joe Milton starts (Hurts IR; McKee Q, ribs) / WR1 DeVonta Smith ACTIVE (hamstring, played); WR Wicks IR (ankle), TE Goedert Q (shin), RB Barkley Q (neck/illness), RB Shipley Q, LB Mondon Q · DAL: QB Dak Prescott ACTIVE / WR1 CeeDee Lamb ACTIVE (+0.252/tgt); TE Ferguson Q (knee), WR Mingo Q (ankle), G Tyler Booker OUT (ankle), S Locke Q (concussion), LB Winters Q (knee, DNP Mon) || Thu AM update: PHI OUT Arnold Ebiketie (LB, oblique), Jonathan Jones (CB, ankle); Goedert/Barkley/McKee/Mondon no longer listed. DAL OUT Jake Ferguson (TE, knee), Jonathan Mingo (WR, ankle), P.J. Locke (S, concussion), Tyler Booker (G, ankle); Q Jalen Thompson (S, hamstring). Milton QB / Lamb, Smith WR1 unchanged. || Final: PHI 39, DAL 38 (closing line DAL -9.5).",
         "edges": "Top 3 edges vs season avg: DAL protection +0.433; PHI protection -0.244; DAL 3rd down +0.229. Combined pass+rush gap -0.290 favors DAL; biggest lane Protection. PHI P/R/3/Pr +0.013/+0.013/+0.147/-0.244; DAL +0.176/+0.140/+0.229/+0.433. Total 47.5.",
         "sources": [
           "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
@@ -393,7 +395,8 @@
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
           "PFF / Next Gen position grades: not freely available (UNKNOWN)",
-          "ESPN injuries API (Thu Nov 26 AM CT)"
+          "ESPN injuries API (Thu Nov 26 AM CT)",
+          "ESPN scoreboard final (Sun Nov 29 AM CT)"
         ],
         "tables": {
           "matchup": {
@@ -562,7 +565,7 @@
       "type": "BASE",
       "money_flag": true,
       "summary": "This is the best game on the slate and the data says it's closer than the records. Buffalo's 9-1 mark and home field are real, but Kansas City is just as efficient on offense and has the better defense, especially against the run, and it protects Mahomes better than almost anyone. Josh Allen has been slightly less efficient through the air this season, and Buffalo's offense leans on the ground game. The health picture is thin on both sides, with Kenneth Walker out and Kincaid questionable. If the wind and rain show up, the team with the cleaner pocket and run defense benefits. Season numbers give Kansas City a small edge.",
-      "final_score": null,
+      "final_score": "KC 10 - BUF 13",
       "picker": {
         "winner": null,
         "ats": null,
@@ -570,7 +573,7 @@
       },
       "details": {
         "scheme": "The two best offenses in the AFC meet: KC +0.140/play (#3), BUF +0.130 (#5). Kansas City's defense is the better unit (-0.082, #3; run D -0.101) and its line allows only 3.5% sacks, so the protection lane (KC +0.388) is the biggest edge. Buffalo's key advantage is its rush offense (+0.068, #2) and home field, with some weather risk (rain/wind forecast).",
-        "injuries": "KC: QB Patrick Mahomes ACTIVE (+0.194/db) / WR1 Rashee Rice ACTIVE (+0.297/tgt); RB Kenneth Walker III Q (groin, DNP Mon), TE Noah Gray Q (ribs), G Trey Smith Q (concussion), OT Jaylon Moore Q (ankle) · BUF: QB Josh Allen ACTIVE (+0.171/db) / WR1 DJ Moore ACTIVE; TE Dalton Kincaid Q (thumb), OT Spencer Brown Q (back), G Torrence Q (ankle), CB Benford Q (groin, non-participant Mon), DE Rousseau Q (back) || Thu AM update: KC OUT Kenneth Walker III (RB, groin), Jaylon Moore (OT, ankle), Omarr Norman-Lott (DT, knee); Q Noah Gray (TE, ribs), Peter Woods (DT, neck); Trey Smith active. BUF Q Kincaid (TE, thumb), Benford (CB, groin), Torrence (G, ankle), T.J. Sanders (DT, shoulder), Dorian Williams (LB, calf); Spencer Brown, Rousseau active. Mahomes/Rice/Allen/Moore active. Line still BUF -3; $ KC +3 kept.",
+        "injuries": "KC: QB Patrick Mahomes ACTIVE (+0.194/db) / WR1 Rashee Rice ACTIVE (+0.297/tgt); RB Kenneth Walker III Q (groin, DNP Mon), TE Noah Gray Q (ribs), G Trey Smith Q (concussion), OT Jaylon Moore Q (ankle) · BUF: QB Josh Allen ACTIVE (+0.171/db) / WR1 DJ Moore ACTIVE; TE Dalton Kincaid Q (thumb), OT Spencer Brown Q (back), G Torrence Q (ankle), CB Benford Q (groin, non-participant Mon), DE Rousseau Q (back) || Thu AM update: KC OUT Kenneth Walker III (RB, groin), Jaylon Moore (OT, ankle), Omarr Norman-Lott (DT, knee); Q Noah Gray (TE, ribs), Peter Woods (DT, neck); Trey Smith active. BUF Q Kincaid (TE, thumb), Benford (CB, groin), Torrence (G, ankle), T.J. Sanders (DT, shoulder), Dorian Williams (LB, calf); Spencer Brown, Rousseau active. Mahomes/Rice/Allen/Moore active. Line still BUF -3; $ KC +3 kept. || Final: BUF 13, KC 10; $ flag KC +3 pushed at the closing BUF -3.",
         "edges": "Top 3 edges vs season avg: KC protection +0.388; BUF protection +0.181; KC rush +0.098. Combined pass+rush gap +0.112 favors KC; biggest lane Protection. KC P/R/3/Pr +0.082/+0.098/-0.005/+0.388; BUF +0.025/+0.043/+0.076/+0.181. Total 47.5. $: KC +3. Small but real: KC leads on the combined gap (+0.112), has the better defense (-0.082 vs -0.030), and its line allows 3.5% sacks vs 6.0% for BUF. Mahomes (+0.194/db) is as efficient as Allen (+0.171). Risk: Walker (groin), Trey Smith (concussion) and Moore are all Q, and home field plus wind/rain could favor Buffalo's run game.",
         "sources": [
           "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
@@ -579,7 +582,8 @@
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
           "PFF / Next Gen position grades: not freely available (UNKNOWN)",
-          "ESPN injuries API (Thu Nov 26 AM CT)"
+          "ESPN injuries API (Thu Nov 26 AM CT)",
+          "ESPN scoreboard final (Sun Nov 29 AM CT)"
         ],
         "tables": {
           "matchup": {
@@ -741,7 +745,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Strip away the 8-2 record and this is a close, low-scoring game. Denver has been good at winning but its underlying numbers are about average, while Pittsburgh's running game is the best in the league by EPA and its run defense is a top-five unit. Denver's pass rush against a Steelers line that gives up sacks is the counterpunch, and Alex Highsmith likely being out hurts Pittsburgh's own rush. Rodgers hasn't been efficient (-0.057/db), and Bo Nix isn't much better. This is a game where the team with the better run game and a defensive floor has a small structural edge, and that's Pittsburgh, by a hair.",
-      "final_score": null,
+      "final_score": "DEN 5 - PIT 27",
       "picker": {
         "winner": null,
         "ats": null,
@@ -749,7 +753,7 @@
       },
       "details": {
         "scheme": "Pittsburgh has the league's best rushing offense (+0.081/play) and a top-four run defense (-0.101) against a Denver run defense ranked 27th. Denver's best asset is a pass rush that sacks at 7.3% against a Pittsburgh line allowing 7.7%, so the Steelers' protection (-0.195) is the weak link. Both offenses sit near the bottom half; the 38.5 total is the lowest on the board.",
-        "injuries": "DEN: QB Bo Nix ACTIVE / WR1 Jaylen Waddle ACTIVE (+0.097/tgt); TE Lohner IR (foot), S Brandon Jones Q (hamstring); RB Jonah Coleman (24 carries, 111 yards, 3 TDs last week) · PIT: QB Aaron Rodgers ACTIVE / WR1 DK Metcalf ACTIVE (ejected last week, no suspension but discipline under review); WR Michael Pittman Jr. IR (McCarthy 'very confident' he plays), LB Highsmith DOUBTFUL (ankle), LB Herbig Q (hip) || Thu AM update: DEN OUT Taylor Rapp (S, quad), Sai'vion Jones (DE, hamstring); Brandon Jones active. PIT Q DeShon Elliott (S, knee), Cole Holcomb (LB, heel), Nick Herbig (LB, hip), Ben Skowronek (WR, calf); Highsmith still doubtful (ankle). Nix/Waddle and Metcalf active; Rodgers not on ESPN list, verify QB.",
+        "injuries": "DEN: QB Bo Nix ACTIVE / WR1 Jaylen Waddle ACTIVE (+0.097/tgt); TE Lohner IR (foot), S Brandon Jones Q (hamstring); RB Jonah Coleman (24 carries, 111 yards, 3 TDs last week) · PIT: QB Aaron Rodgers ACTIVE / WR1 DK Metcalf ACTIVE (ejected last week, no suspension but discipline under review); WR Michael Pittman Jr. IR (McCarthy 'very confident' he plays), LB Highsmith DOUBTFUL (ankle), LB Herbig Q (hip) || Thu AM update: DEN OUT Taylor Rapp (S, quad), Sai'vion Jones (DE, hamstring); Brandon Jones active. PIT Q DeShon Elliott (S, knee), Cole Holcomb (LB, heel), Nick Herbig (LB, hip), Ben Skowronek (WR, calf); Highsmith still doubtful (ankle). Nix/Waddle and Metcalf active; Rodgers not on ESPN list, verify QB. || Final: PIT 27, DEN 5 (closing line DEN -4.5); PIT QB Mason Rudolph started (9-of-15, 142 yds, 1 TD per ESPN).",
         "edges": "Top 3 edges vs season avg: DEN 3rd down -0.333; PIT protection -0.195; DEN protection +0.175. Combined pass+rush gap -0.092 favors PIT; biggest lane Rush. DEN P/R/3/Pr -0.040/-0.046/-0.333/+0.175; PIT -0.149/+0.155/-0.147/-0.195. Total 38.5.",
         "sources": [
           "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
@@ -758,7 +762,8 @@
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
           "PFF / Next Gen position grades: not freely available (UNKNOWN)",
-          "ESPN injuries API (Thu Nov 26 AM CT)"
+          "ESPN injuries API (Thu Nov 26 AM CT)",
+          "ESPN scoreboard final (Sun Nov 29 AM CT)"
         ],
         "tables": {
           "matchup": {
@@ -914,7 +919,7 @@
       "away": "NO",
       "home": "CIN",
       "kickoff": "Sun Nov 29 12:00 PM CT",
-      "spread": "CIN -10",
+      "spread": "CIN -9.5",
       "pick": null,
       "why": null,
       "type": "BASE",
@@ -927,16 +932,20 @@
         "why": null
       },
       "details": {
-        "scheme": "Cincinnati's pass offense is second in the league (+0.246/db, Burrow) and runs into a Saints pass defense ranked 19th with a protection problem of its own (6.7% sacks allowed). The run game is the opposite: CIN rush O is -0.057 and NO's rush D is 26th (-0.002), so there is little to attack on the ground. Third-down offense (+0.263 vs average) is the cleanest edge for Cincinnati.",
-        "injuries": "NO: QB Tyler Shough ACTIVE / WR1 Chris Olave ACTIVE (+0.328/tgt); TE Juwan Johnson Q (hamstring), OT Asim Richards DOUBTFUL (knee), OT Fuaga Q (knee), C McCoy Q (biceps), CB Emerson Q (concussion) · CIN: QB Joe Burrow ACTIVE (28/40, 300 yards Monday) / WR1 Ja'Marr Chase ACTIVE (+0.473/tgt); WR Iosivas IR (thumb), G Risner Q (knee), S Dugger Q (quad)",
-        "edges": "Top 3 edges vs season avg: CIN 3rd down +0.263; CIN pass +0.219; NO protection -0.105. Combined pass+rush gap -0.343 favors CIN; biggest lane Pass. NO P/R/3/Pr -0.054/-0.053/+0.083/-0.105; CIN +0.219/+0.017/+0.263/+0.066. Total 50.5.",
+        "scheme": "Cincinnati's pass offense is second in the league (+0.246/db, Burrow) and runs into a Saints pass defense ranked 19th with a protection problem of its own (6.7% sacks allowed). The run game is the opposite: CIN rush O is -0.057 and NO's rush D is 26th (-0.002), so there is little to attack on the ground. Third-down offense (+0.263 vs average) is the cleanest edge for Cincinnati. Sunday final: CIN pass edge holds (+0.223 vs avg) and third down (+0.264) is still the top lane; Higgins (Q, +0.700/tgt) is the swing piece if he sits. Line CIN -10 to -9.5.",
+        "injuries": "NO: QB Tyler Shough ACTIVE / WR1 Chris Olave ACTIVE (+0.328/tgt); TE Juwan Johnson Q (hamstring), OT Asim Richards DOUBTFUL (knee), OT Fuaga Q (knee), C McCoy Q (biceps), CB Emerson Q (concussion) · CIN: QB Joe Burrow ACTIVE (28/40, 300 yards Monday) / WR1 Ja'Marr Chase ACTIVE (+0.473/tgt); WR Iosivas IR (thumb), G Risner Q (knee), S Dugger Q (quad) || Sun AM final (ESPN): NO: QB Tyler Shough ACTIVE / WR1 Chris Olave ACTIVE; TE Juwan Johnson OUT (hamstring), TE Noah Fant Q (calf), OTs Richards and Fuaga Q (knee) · CIN: QB Joe Burrow ACTIVE / WR1 Ja'Marr Chase ACTIVE; WR Tee Higgins Q (hamstring, did not practice Fri), WR Iosivas activated from IR but Q (thumb), G Risner OUT (knee), CB Jalen Davis OUT (hamstring)",
+        "edges": "Top 3 edges vs season avg: CIN 3rd down +0.264; CIN pass +0.223; NO protection -0.099. Combined pass+rush gap -0.343 favors CIN; biggest lane Pass. NO P/R/3/Pr -0.050/-0.054/+0.084/-0.099; CIN +0.223/+0.016/+0.264/+0.072. Total 48.5. Line: Tue CIN -10 -> Sun CIN -9.5 (DraftKings via ESPN; CBS CIN -9).",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
-          "PFF / Next Gen position grades: not freely available (UNKNOWN)"
+          "PFF / Next Gen position grades: not freely available (UNKNOWN)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -951,49 +960,49 @@
                 "NO pass O vs CIN pass D",
                 "+0.004",
                 "+0.025",
-                "-0.054"
+                "-0.050"
               ],
               [
                 "NO rush O vs CIN rush D",
                 "-0.127",
                 "-0.001",
-                "-0.053"
+                "-0.054"
               ],
               [
                 "NO 3rd down vs CIN",
                 "-0.055",
                 "+0.091",
-                "+0.083"
+                "+0.084"
               ],
               [
                 "NO sacks allowed vs CIN sack rate",
                 "6.7%",
                 "7.4%",
-                "-0.105"
+                "-0.099"
               ],
               [
                 "CIN pass O vs NO pass D",
                 "+0.246",
                 "+0.057",
-                "+0.219"
+                "+0.223"
               ],
               [
                 "CIN rush O vs NO rush D",
                 "-0.057",
                 "-0.002",
-                "+0.017"
+                "+0.016"
               ],
               [
                 "CIN 3rd down vs NO",
                 "+0.206",
                 "+0.010",
-                "+0.263"
+                "+0.264"
               ],
               [
                 "CIN sacks allowed vs NO sack rate",
                 "4.6%",
                 "7.7%",
-                "+0.066"
+                "+0.072"
               ]
             ]
           },
@@ -1008,23 +1017,23 @@
             "rows": [
               [
                 "NO",
-                "Juwan Johnson (TE)",
+                "Noah Fant (TE)",
                 "Questionable",
+                "Calf",
+                "-0.220/tgt (n=24) vs rest of targets +0.149 = +0.368"
+              ],
+              [
+                "NO",
+                "Juwan Johnson (TE)",
+                "Out",
                 "Hamstring",
                 "+0.242/tgt (n=43) vs rest of targets +0.109 = -0.133"
               ],
               [
                 "NO",
                 "Asim Richards (OT)",
-                "Doubtful",
-                "Knee",
-                "Qualitative only"
-              ],
-              [
-                "NO",
-                "Erik McCoy (C)",
                 "Questionable",
-                "Biceps",
+                "Knee",
                 "Qualitative only"
               ],
               [
@@ -1035,38 +1044,24 @@
                 "Qualitative only"
               ],
               [
-                "NO",
-                "Pete Werner (LB)",
-                "Questionable",
-                "Hamstring",
-                "Qualitative only"
-              ],
-              [
-                "NO",
-                "Martin Emerson Jr. (CB)",
-                "Questionable",
-                "Concussion",
-                "Qualitative only"
-              ],
-              [
                 "CIN",
                 "Andrei Iosivas (WR)",
-                "Out (IR)",
+                "Questionable",
                 "Thumb",
                 "Qualitative only"
               ],
               [
                 "CIN",
-                "Dalton Risner (G)",
+                "Tee Higgins (WR)",
                 "Questionable",
-                "Knee",
-                "Qualitative only"
+                "Hamstring",
+                "+0.700/tgt (n=77) vs rest of targets +0.239 = -0.461"
               ],
               [
                 "CIN",
-                "Kyle Dugger (S)",
-                "Questionable",
-                "Quadriceps",
+                "Dalton Risner (G)",
+                "Out",
+                "Knee",
                 "Qualitative only"
               ]
             ]
@@ -1078,7 +1073,7 @@
       "away": "NYG",
       "home": "IND",
       "kickoff": "Sun Nov 29 12:00 PM CT",
-      "spread": "NYG -6.5",
+      "spread": "NYG -4.5",
       "pick": null,
       "why": null,
       "type": "BASE",
@@ -1091,16 +1086,20 @@
         "why": null
       },
       "details": {
-        "scheme": "Indianapolis now has Anthony Richardson Sr. as the named starter after waiving Daniel Jones, and the Colts' pass offense is dead last (-0.207). New York's defense is middling (-0.014 EPA/play, #13), but its pass rush is not a strength (5.3% sacks). The Giants' own protection is the soft spot: 7.5% sacks allowed vs a Colts front generating 6.3%.",
-        "injuries": "NYG: QB J.J. McCarthy ACTIVE / WR1 Malik Nabers ACTIVE; CB Greg Newsome II OUT (ankle), RB Tracy IR (eligible Week 13) · IND: QB Anthony Richardson Sr. named starter (Jones waived; 6 dropbacks this season) / no established WR1 (Alec Pierce IR heel; Treadwell leads on +0.067/tgt); TE Mallory Q, OT Raimann Q (concussion) and Travis Q (knee), RB McGowan OUT (hamstring), CBs Charvarius Ward and Sauce Gardner Q",
-        "edges": "Top 3 edges vs season avg: IND 3rd down -0.177; IND pass -0.176; NYG protection -0.080. Combined pass+rush gap +0.174 favors NYG; biggest lane 3rd down. NYG P/R/3/Pr +0.048/-0.003/+0.055/-0.080; IND -0.176/+0.047/-0.177/+0.068. Total 41.5.",
+        "scheme": "Indianapolis now has Anthony Richardson Sr. as the named starter after waiving Daniel Jones, and the Colts' pass offense is dead last (-0.207). New York's defense is middling (-0.014 EPA/play, #13), but its pass rush is not a strength (5.3% sacks). The Giants' own protection is the soft spot: 7.5% sacks allowed vs a Colts front generating 6.3%. Sunday final: IND loses CB Ward and OT Travis on top of the TE/RB outs; NYG's 3rd-down lane (+0.056 vs IND -0.176) and IND's pass gap (-0.174) are unchanged. Line moved two points toward IND (NYG -6.5 to -4.5).",
+        "injuries": "NYG: QB J.J. McCarthy ACTIVE / WR1 Malik Nabers ACTIVE; CB Greg Newsome II OUT (ankle), RB Tracy IR (eligible Week 13) · IND: QB Anthony Richardson Sr. named starter (Jones waived; 6 dropbacks this season) / no established WR1 (Alec Pierce IR heel; Treadwell leads on +0.067/tgt); TE Mallory Q, OT Raimann Q (concussion) and Travis Q (knee), RB McGowan OUT (hamstring), CBs Charvarius Ward and Sauce Gardner Q || Sun AM final (ESPN): NYG: QB J.J. McCarthy ACTIVE / WR1 Malik Nabers ACTIVE; S Elijah Campbell OUT (hamstring), DT Shelby Harris OUT (illness), CB Dru Phillips Q (neck), CB Newsome IR · IND: QB Anthony Richardson Sr. starts / WR1 Laquon Treadwell (no designation); CB Charvarius Ward OUT (knee), OT Jalen Travis OUT (knee), TE Mallory OUT (hamstring), RB McGowan OUT (hamstring), DT Tillery OUT (calf), TE Ogletree Q (knee), CB Taylor-Britt Q (groin, activated from IR)",
+        "edges": "Top 3 edges vs season avg: IND 3rd down -0.176; IND pass -0.174; NYG protection -0.074. Combined pass+rush gap +0.175 favors NYG; biggest lane 3rd down. NYG P/R/3/Pr +0.051/-0.003/+0.056/-0.074; IND -0.174/+0.047/-0.176/+0.074. Total 41.5. Line: Tue NYG -6.5 -> Sun NYG -4.5 (DraftKings via ESPN; CBS NYG -4.5). NYG QB overlay: McCarthy +0.077/db n=159 (starter), shrunk; blended pass O +0.057 | IND QB overlay: Richardson -1.000/db n=6 (named starter; tiny sample), shrunk; blended pass O -0.099.",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
-          "PFF / Next Gen position grades: not freely available (UNKNOWN)"
+          "PFF / Next Gen position grades: not freely available (UNKNOWN)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -1113,9 +1112,9 @@
             "rows": [
               [
                 "NYG pass O vs IND pass D",
-                "+0.058",
+                "+0.057",
                 "+0.074",
-                "+0.048"
+                "+0.051"
               ],
               [
                 "NYG rush O vs IND rush D",
@@ -1127,19 +1126,19 @@
                 "NYG 3rd down vs IND",
                 "+0.017",
                 "-0.009",
-                "+0.055"
+                "+0.056"
               ],
               [
                 "NYG sacks allowed vs IND sack rate",
                 "7.5%",
                 "6.3%",
-                "-0.080"
+                "-0.074"
               ],
               [
                 "IND pass O vs NYG pass D",
-                "-0.098",
+                "-0.099",
                 "+0.006",
-                "-0.176"
+                "-0.174"
               ],
               [
                 "IND rush O vs NYG rush D",
@@ -1151,13 +1150,13 @@
                 "IND 3rd down vs NYG",
                 "-0.190",
                 "-0.034",
-                "-0.177"
+                "-0.176"
               ],
               [
                 "IND sacks allowed vs NYG sack rate",
                 "7.0%",
                 "5.3%",
-                "+0.068"
+                "+0.074"
               ]
             ]
           },
@@ -1172,16 +1171,23 @@
             "rows": [
               [
                 "NYG",
-                "Tyrone Tracy Jr. (RB)",
-                "Out (IR)",
+                "Elijah Campbell (S)",
+                "Out",
                 "Hamstring",
-                "-0.181/car (n=19) vs other carries -0.084 = +0.096"
+                "Qualitative only"
               ],
               [
                 "NYG",
-                "Greg Newsome II (CB)",
+                "Dru Phillips (CB)",
+                "Questionable",
+                "Neck",
+                "Qualitative only"
+              ],
+              [
+                "NYG",
+                "Shelby Harris (DT)",
                 "Out",
-                "Ankle",
+                "Illness",
                 "Qualitative only"
               ],
               [
@@ -1193,8 +1199,15 @@
               ],
               [
                 "IND",
-                "Will Mallory (TE)",
+                "Drew Ogletree (TE)",
                 "Questionable",
+                "Knee",
+                "Qualitative only"
+              ],
+              [
+                "IND",
+                "Will Mallory (TE)",
+                "Out",
                 "Hamstring",
                 "Qualitative only"
               ],
@@ -1207,22 +1220,22 @@
               ],
               [
                 "IND",
-                "Bernhard Raimann (OT)",
-                "Questionable",
-                "Concussion",
-                "Qualitative only"
-              ],
-              [
-                "IND",
                 "Jalen Travis (OT)",
-                "Questionable",
+                "Out",
                 "Knee",
                 "Qualitative only"
               ],
               [
                 "IND",
-                "Jerry Tillery (DT)",
+                "Cam Taylor-Britt (CB)",
                 "Questionable",
+                "Groin",
+                "Qualitative only"
+              ],
+              [
+                "IND",
+                "Jerry Tillery (DT)",
+                "Out",
                 "Calf",
                 "Qualitative only"
               ]
@@ -1235,7 +1248,7 @@
       "away": "NYJ",
       "home": "MIA",
       "kickoff": "Sun Nov 29 12:00 PM CT",
-      "spread": "NYJ -3.5",
+      "spread": "NYJ -6",
       "pick": null,
       "why": null,
       "type": "BASE",
@@ -1248,16 +1261,20 @@
         "why": null
       },
       "details": {
-        "scheme": "Two of the league's worst pass defenses (NYJ 27th at +0.136, MIA 28th at +0.142) meet, so the key difference is the quarterback and protection. Miami's line allows 8.7% sacks against a Jets rush generating 7.9%, a -0.368 protection lane for the Dolphins. Kyle McCord (two starts, -0.364/db) is the weakest QB on the slate; Geno Smith (+0.070) was 17-of-21 with three scores last week.",
-        "injuries": "NYJ: QB Geno Smith ACTIVE / WR1 Garrett Wilson ACTIVE (+0.149/tgt); WR Isaiah Williams Q (ribs), WR Omar Cooper Jr. Q (ankle; +0.670/tgt), LB Wallace Q · MIA: QB Kyle McCord starts (Willis IR, core) / WR1 Malik Washington ACTIVE; WR Wayne Q (quad), CB Brents Q (shoulder), S Simpson Q and Trader Q",
-        "edges": "Top 3 edges vs season avg: MIA protection -0.368; MIA 3rd down +0.154; NYJ pass +0.109. Combined pass+rush gap +0.161 favors NYJ; biggest lane Protection. NYJ P/R/3/Pr +0.109/+0.020/+0.105/-0.060; MIA -0.018/-0.014/+0.154/-0.368. Total 40.5.",
+        "scheme": "Two of the league's worst pass defenses (NYJ 27th at +0.136, MIA 28th at +0.142) meet, so the key difference is the quarterback and protection. Miami's line allows 8.7% sacks against a Jets rush generating 7.9%, a -0.368 protection lane for the Dolphins. Kyle McCord (two starts, -0.364/db) is the weakest QB on the slate; Geno Smith (+0.070) was 17-of-21 with three scores last week. Sunday final: MIA protection (-0.362) remains the widest lane; NYJ without Cooper (+0.670/tgt, n=24). Line moved 2.5 toward NYJ (-3.5 to -6).",
+        "injuries": "NYJ: QB Geno Smith ACTIVE / WR1 Garrett Wilson ACTIVE (+0.149/tgt); WR Isaiah Williams Q (ribs), WR Omar Cooper Jr. Q (ankle; +0.670/tgt), LB Wallace Q · MIA: QB Kyle McCord starts (Willis IR, core) / WR1 Malik Washington ACTIVE; WR Wayne Q (quad), CB Brents Q (shoulder), S Simpson Q and Trader Q || Sun AM final (ESPN): NYJ: QB Geno Smith ACTIVE / WR1 Garrett Wilson ACTIVE; WR Omar Cooper Jr. OUT (ankle), DT Harrison Phillips Q (ankle) · MIA: QB Kyle McCord starts (Willis IR, abdomen) / WR1 Malik Washington ACTIVE; WR Jared Wayne OUT (quad), CB JuJu Brents OUT (neck), P Pinion OUT (groin), LB Ronnie Harrison Jr. Q (hamstring, activated from IR)",
+        "edges": "Top 3 edges vs season avg: MIA protection -0.362; MIA 3rd down +0.156; NYJ pass +0.113. Combined pass+rush gap +0.162 favors NYJ; biggest lane Protection. NYJ P/R/3/Pr +0.113/+0.019/+0.106/-0.054; MIA -0.015/-0.015/+0.156/-0.362. Total 39.5. Line: Tue NYJ -3.5 -> Sun NYJ -6 (DraftKings via ESPN; CBS NYJ -6). MIA QB overlay: McCord -0.364/db n=74 (starts; Willis IR), shrunk; blended pass O -0.072.",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
-          "PFF / Next Gen position grades: not freely available (UNKNOWN)"
+          "PFF / Next Gen position grades: not freely available (UNKNOWN)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -1272,49 +1289,49 @@
                 "NYJ pass O vs MIA pass D",
                 "+0.051",
                 "+0.142",
-                "+0.109"
+                "+0.113"
               ],
               [
                 "NYJ rush O vs MIA rush D",
                 "-0.036",
                 "-0.019",
-                "+0.020"
+                "+0.019"
               ],
               [
                 "NYJ 3rd down vs MIA",
                 "-0.089",
                 "+0.148",
-                "+0.105"
+                "+0.106"
               ],
               [
                 "NYJ sacks allowed vs MIA sack rate",
                 "8.6%",
                 "5.0%",
-                "-0.060"
+                "-0.054"
               ],
               [
                 "MIA pass O vs NYJ pass D",
-                "-0.071",
+                "-0.072",
                 "+0.136",
-                "-0.018"
+                "-0.015"
               ],
               [
                 "MIA rush O vs NYJ rush D",
                 "-0.087",
                 "-0.002",
-                "-0.014"
+                "-0.015"
               ],
               [
                 "MIA 3rd down vs NYJ",
                 "+0.032",
                 "+0.076",
-                "+0.154"
+                "+0.156"
               ],
               [
                 "MIA sacks allowed vs NYJ sack rate",
                 "8.7%",
                 "7.9%",
-                "-0.368"
+                "-0.362"
               ]
             ]
           },
@@ -1329,23 +1346,16 @@
             "rows": [
               [
                 "NYJ",
-                "Isaiah Williams (WR)",
-                "Questionable",
-                "Ribs",
-                "+0.277/tgt (n=22) vs rest of targets +0.217 = -0.061"
-              ],
-              [
-                "NYJ",
                 "Omar Cooper Jr. (WR)",
-                "Questionable",
+                "Out",
                 "Ankle",
                 "+0.670/tgt (n=24) vs rest of targets +0.184 = -0.485"
               ],
               [
                 "NYJ",
-                "Trevin Wallace (LB)",
+                "Harrison Phillips (DT)",
                 "Questionable",
-                "Groin",
+                "Ankle",
                 "Qualitative only"
               ],
               [
@@ -1358,29 +1368,22 @@
               [
                 "MIA",
                 "Jared Wayne (WR)",
-                "Questionable",
+                "Out",
                 "Quadriceps",
                 "Qualitative only"
               ],
               [
                 "MIA",
-                "Jaylin Simpson (S)",
+                "Ronnie Harrison Jr. (LB)",
                 "Questionable",
-                "Knee",
-                "Qualitative only"
-              ],
-              [
-                "MIA",
-                "Dante Trader Jr. (S)",
-                "Questionable",
-                "Shoulder",
+                "Hamstring",
                 "Qualitative only"
               ],
               [
                 "MIA",
                 "JuJu Brents (CB)",
-                "Questionable",
-                "Shoulder",
+                "Out",
+                "Neck",
                 "Qualitative only"
               ]
             ]
@@ -1392,7 +1395,7 @@
       "away": "ATL",
       "home": "MIN",
       "kickoff": "Sun Nov 29 12:00 PM CT",
-      "spread": "MIN -7",
+      "spread": "MIN -6.5",
       "pick": null,
       "why": null,
       "type": "BASE",
@@ -1405,16 +1408,20 @@
         "why": null
       },
       "details": {
-        "scheme": "Minnesota's defense is sixth-best in the league (-0.077; pass D #3) and generates the league's highest sack rate (11.3%), which puts Atlanta's protection (-0.402) and third-down offense (-0.267) in jeopardy. The Vikings' offense is the problem: -0.090 EPA/play (#29) after a 35-10 loss to San Francisco, and Cousins, not Murray (Q hamstring), is the expected starter.",
-        "injuries": "ATL: QB Michael Penix Jr. ACTIVE / WR1 Drake London ACTIVE (+0.296/tgt); WR Zachariah Branch Q (hamstring), LB Deablo Q (forearm) · MIN: QB Kirk Cousins expected (Kyler Murray Q, hamstring) / WR1 Justin Jefferson ACTIVE (+0.107/tgt); WR Jordan Addison DOUBTFUL (thumb surgery), CB Isaiah Rodgers Q, S Jay Ward Q",
-        "edges": "Top 3 edges vs season avg: ATL protection -0.402; ATL 3rd down -0.267; ATL pass -0.238. Combined pass+rush gap -0.147 favors MIN; biggest lane Protection. ATL P/R/3/Pr -0.238/+0.019/-0.267/-0.402; MIN -0.013/-0.059/-0.003/-0.031. Total 42.5.",
+        "scheme": "Minnesota's defense is sixth-best in the league (-0.077; pass D #3) and generates the league's highest sack rate (11.3%), which puts Atlanta's protection (-0.402) and third-down offense (-0.267) in jeopardy. The Vikings' offense is the problem: -0.090 EPA/play (#29) after a 35-10 loss to San Francisco, and Cousins, not Murray (Q hamstring), is the expected starter. Sunday final: Cousins confirmed starter; MIN without Darrisaw (LT) and Addison. ATL protection (-0.396) vs MIN's 11%+ sack rate is still the biggest lane, and ATL is down two WRs. Line MIN -7 to -6.5.",
+        "injuries": "ATL: QB Michael Penix Jr. ACTIVE / WR1 Drake London ACTIVE (+0.296/tgt); WR Zachariah Branch Q (hamstring), LB Deablo Q (forearm) · MIN: QB Kirk Cousins expected (Kyler Murray Q, hamstring) / WR1 Justin Jefferson ACTIVE (+0.107/tgt); WR Jordan Addison DOUBTFUL (thumb surgery), CB Isaiah Rodgers Q, S Jay Ward Q || Sun AM final (ESPN): ATL: QB Michael Penix Jr. ACTIVE / WR1 Drake London ACTIVE; WRs Zachariah Branch and Jahan Dotson OUT (hamstring), G Bergeron OUT (back), S Hellams OUT (foot), CB Bowman OUT (hamstring) · MIN: QB Kirk Cousins starts (Kyler Murray off the injury report, likely backup) / WR1 Justin Jefferson ACTIVE; WR Jordan Addison OUT (thumb), LT Christian Darrisaw OUT (shoulder), CB Isaiah Rodgers OUT (thigh), S Harrison Smith Q (thigh), LB Cashman Q (back)",
+        "edges": "Top 3 edges vs season avg: ATL protection -0.396; ATL 3rd down -0.266; ATL pass -0.235. Combined pass+rush gap -0.148 favors MIN; biggest lane Protection. ATL P/R/3/Pr -0.235/+0.018/-0.266/-0.396; MIN -0.009/-0.060/-0.002/-0.025. Total 41.5. Line: Tue MIN -7 -> Sun MIN -6.5 (DraftKings via ESPN; CBS MIN -6.5). ATL QB overlay: Penix -0.043/db n=266 (starter), shrunk; blended pass O -0.074 | MIN QB overlay: Cousins +0.078/db n=408 (LV+MIN; starts, Murray backup), shrunk; blended pass O -0.005.",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
-          "PFF / Next Gen position grades: not freely available (UNKNOWN)"
+          "PFF / Next Gen position grades: not freely available (UNKNOWN)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -1429,49 +1436,49 @@
                 "ATL pass O vs MIN pass D",
                 "-0.074",
                 "-0.081",
-                "-0.238"
+                "-0.235"
               ],
               [
                 "ATL rush O vs MIN rush D",
                 "+0.015",
                 "-0.071",
-                "+0.019"
+                "+0.018"
               ],
               [
                 "ATL 3rd down vs MIN",
                 "-0.105",
                 "-0.208",
-                "-0.267"
+                "-0.266"
               ],
               [
                 "ATL sacks allowed vs MIN sack rate",
                 "5.7%",
                 "11.3%",
-                "-0.402"
+                "-0.396"
               ],
               [
                 "MIN pass O vs ATL pass D",
-                "-0.004",
+                "-0.005",
                 "+0.076",
-                "-0.013"
+                "-0.009"
               ],
               [
                 "MIN rush O vs ATL rush D",
                 "-0.114",
                 "-0.021",
-                "-0.059"
+                "-0.060"
               ],
               [
                 "MIN 3rd down vs ATL",
                 "-0.078",
                 "+0.028",
-                "-0.003"
+                "-0.002"
               ],
               [
                 "MIN sacks allowed vs ATL sack rate",
                 "7.8%",
                 "5.5%",
-                "-0.031"
+                "-0.025"
               ]
             ]
           },
@@ -1487,43 +1494,71 @@
               [
                 "ATL",
                 "Zachariah Branch (WR)",
-                "Questionable",
+                "Out",
                 "Hamstring",
                 "Qualitative only"
               ],
               [
                 "ATL",
-                "Divine Deablo (LB)",
-                "Questionable",
-                "Forearm",
+                "Jahan Dotson (WR)",
+                "Out",
+                "Hamstring",
+                "-0.043/tgt (n=38) vs rest of targets -0.064 = -0.021"
+              ],
+              [
+                "ATL",
+                "Matthew Bergeron (G)",
+                "Out",
+                "Back",
+                "Qualitative only"
+              ],
+              [
+                "ATL",
+                "DeMarcco Hellams (S)",
+                "Out",
+                "Foot",
+                "Qualitative only"
+              ],
+              [
+                "ATL",
+                "Billy Bowman Jr. (CB)",
+                "Out",
+                "Hamstring",
                 "Qualitative only"
               ],
               [
                 "MIN",
-                "Kyler Murray (QB)",
-                "Questionable",
-                "Hamstring",
-                "Cousins +0.078/db (n=408, LV+MIN) vs Murray -0.031 (n=185) = +0.109 (upgrade if Murray sits)"
-              ],
-              [
-                "MIN",
                 "Jordan Addison (WR)",
-                "Doubtful",
+                "Out",
                 "Thumb",
                 "-0.148/tgt (n=37) vs rest of targets +0.036 = +0.184"
               ],
               [
                 "MIN",
-                "Isaiah Rodgers (CB)",
-                "Questionable",
-                "Quadriceps",
+                "Christian Darrisaw (OT)",
+                "Out",
+                "Shoulder",
                 "Qualitative only"
               ],
               [
                 "MIN",
-                "Jay Ward (S)",
+                "Blake Cashman (LB)",
                 "Questionable",
-                "Knee",
+                "Back",
+                "Qualitative only"
+              ],
+              [
+                "MIN",
+                "Harrison Smith (S)",
+                "Questionable",
+                "Thigh",
+                "Qualitative only"
+              ],
+              [
+                "MIN",
+                "Isaiah Rodgers (CB)",
+                "Out",
+                "Thigh",
                 "Qualitative only"
               ]
             ]
@@ -1535,12 +1570,12 @@
       "away": "TEN",
       "home": "JAX",
       "kickoff": "Sun Nov 29 12:00 PM CT",
-      "spread": "JAX -14.5",
+      "spread": "JAX -13.5",
       "pick": null,
       "why": null,
       "type": "BASE",
       "money_flag": false,
-      "summary": "Jacksonville has the best defense in football and Tennessee has the worst, and that's the whole story. The Titans' secondary has been torched all season, Lawrence has been efficient, and Jacksonville's third-down offense should keep drives alive against a unit that can't get off the field. Tennessee just scored 30 against Dallas in a loss, and the Cowboys put up 51, so the defense is the more serious issue. The Jaguars' injury list is long (Tuten, Hainsey, Little, two ends and a corner), but the depth chart can absorb it. This is the biggest mismatch on the slate by a wide margin.",
+      "summary": "Jacksonville has the best defense in football and Tennessee has the worst, and that's the whole story. The Titans' secondary has been torched all season, Lawrence has been efficient, and Jacksonville's third-down offense should keep drives alive against a unit that can't get off the field. Tennessee just scored 30 against Dallas in a loss, and the Cowboys put up 51, so the defense is the more serious issue. The Jaguars' injury list is long (Tuten, Hainsey, Little, two ends and a corner), but the depth chart can absorb it. This is the biggest mismatch on the slate by a wide margin. Final injury update: Jacksonville is without WR1 Parker Washington (shoulder) and RB Bhayshul Tuten (ankle).",
       "final_score": null,
       "picker": {
         "winner": null,
@@ -1548,16 +1583,20 @@
         "why": null
       },
       "details": {
-        "scheme": "The largest combined gap on the slate. Jacksonville's defense is the league's best (-0.099 EPA/play; run D -0.143, #1) and Tennessee's defense is the worst (+0.121, #32; pass D +0.227, #31). Lawrence is +0.207/db, JAX's third-down offense is +0.376 vs average, and TEN's own third-down offense is -0.291 against that stout defense.",
-        "injuries": "TEN: QB Cam Ward ACTIVE / WR1 Carnell Tate ACTIVE (+0.186/tgt); RB Tyjae Spears IR (knee), OT Dan Moore Jr. Q, CB Flott Q (neck), S Burgess Q (knee), S Adams Q (illness) · JAX: QB Trevor Lawrence ACTIVE (301 yards, 2 INT last week) / WR1 Parker Washington ACTIVE (+0.346/tgt); RB Bhayshul Tuten Q (ankle), C Hainsey Q (knee), OT Little Q (knee), DE Striggow Q (concussion), DE Dickerson Q (neck), CB Jarrian Jones Q (chest)",
-        "edges": "Top 3 edges vs season avg: JAX 3rd down +0.376; JAX pass +0.345; TEN 3rd down -0.291. Combined pass+rush gap -0.719 favors JAX; biggest lane 3rd down. TEN P/R/3/Pr -0.223/-0.092/-0.291/+0.290; JAX +0.345/+0.059/+0.376/+0.240. Total 47.5.",
+        "scheme": "The largest combined gap on the slate. Jacksonville's defense is the league's best (-0.099 EPA/play; run D -0.143, #1) and Tennessee's defense is the worst (+0.121, #32; pass D +0.227, #31). Lawrence is +0.207/db, JAX's third-down offense is +0.376 vs average, and TEN's own third-down offense is -0.291 against that stout defense. Sunday final: still the largest combined gap (-0.719), but JAX is without WR1 Parker Washington (+0.346/tgt; rest of targets +0.292, small drop) and RB Tuten. Line JAX -14.5 to -13.5.",
+        "injuries": "TEN: QB Cam Ward ACTIVE / WR1 Carnell Tate ACTIVE (+0.186/tgt); RB Tyjae Spears IR (knee), OT Dan Moore Jr. Q, CB Flott Q (neck), S Burgess Q (knee), S Adams Q (illness) · JAX: QB Trevor Lawrence ACTIVE (301 yards, 2 INT last week) / WR1 Parker Washington ACTIVE (+0.346/tgt); RB Bhayshul Tuten Q (ankle), C Hainsey Q (knee), OT Little Q (knee), DE Striggow Q (concussion), DE Dickerson Q (neck), CB Jarrian Jones Q (chest) || Sun AM final (ESPN): TEN: QB Cam Ward ACTIVE / WR1 Carnell Tate ACTIVE; CB Flott OUT (neck), S Burgess OUT (knee), G Carmona OUT (ankle) · JAX: QB Trevor Lawrence ACTIVE / WR1 Parker Washington OUT (shoulder, week-to-week); RB Bhayshul Tuten OUT (ankle), G Mekari OUT (back), DE B.J. Green OUT (forearm), C Hainsey Q (knee)",
+        "edges": "Top 3 edges vs season avg: JAX 3rd down +0.377; JAX pass +0.349; TEN protection +0.295. Combined pass+rush gap -0.719 favors JAX; biggest lane 3rd down. TEN P/R/3/Pr -0.219/-0.093/-0.290/+0.295; JAX +0.349/+0.058/+0.377/+0.245. Total 47.5. Line: Tue JAX -14.5 -> Sun JAX -13.5 (DraftKings via ESPN; CBS JAX -13.5).",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
-          "PFF / Next Gen position grades: not freely available (UNKNOWN)"
+          "PFF / Next Gen position grades: not freely available (UNKNOWN)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -1572,49 +1611,49 @@
                 "TEN pass O vs JAX pass D",
                 "-0.065",
                 "-0.074",
-                "-0.223"
+                "-0.219"
               ],
               [
                 "TEN rush O vs JAX rush D",
                 "-0.025",
                 "-0.143",
-                "-0.092"
+                "-0.093"
               ],
               [
                 "TEN 3rd down vs JAX",
                 "-0.142",
                 "-0.196",
-                "-0.291"
+                "-0.290"
               ],
               [
                 "TEN sacks allowed vs JAX sack rate",
                 "5.3%",
                 "4.8%",
-                "+0.290"
+                "+0.295"
               ],
               [
                 "JAX pass O vs TEN pass D",
                 "+0.202",
                 "+0.227",
-                "+0.345"
+                "+0.349"
               ],
               [
                 "JAX rush O vs TEN rush D",
                 "+0.006",
                 "-0.023",
-                "+0.059"
+                "+0.058"
               ],
               [
                 "JAX 3rd down vs TEN",
                 "+0.177",
                 "+0.152",
-                "+0.376"
+                "+0.377"
               ],
               [
                 "JAX sacks allowed vs TEN sack rate",
                 "5.0%",
                 "5.5%",
-                "+0.240"
+                "+0.245"
               ]
             ]
           },
@@ -1629,43 +1668,29 @@
             "rows": [
               [
                 "TEN",
-                "Tyjae Spears (RB)",
-                "Out (IR)",
-                "Knee",
-                "-0.206/car (n=22) vs other carries -0.004 = +0.202"
-              ],
-              [
-                "TEN",
-                "Dan Moore Jr. (OT)",
-                "Questionable",
-                "Knee",
-                "Qualitative only"
-              ],
-              [
-                "TEN",
                 "Terrell Burgess (S)",
-                "Questionable",
+                "Out",
                 "Knee",
                 "Qualitative only"
               ],
               [
                 "TEN",
                 "Cor'Dale Flott (CB)",
-                "Questionable",
+                "Out",
                 "Neck",
                 "Qualitative only"
               ],
               [
-                "TEN",
-                "Tony Adams (S)",
-                "Questionable",
-                "Illness",
-                "Qualitative only"
+                "JAX",
+                "Parker Washington (WR)",
+                "Out",
+                "Shoulder",
+                "+0.346/tgt (n=81) vs rest of targets +0.292 = -0.054"
               ],
               [
                 "JAX",
                 "Bhayshul Tuten (RB)",
-                "Questionable",
+                "Out",
                 "Ankle",
                 "-0.033/car (n=158) vs other carries +0.062 = +0.095"
               ],
@@ -1674,34 +1699,6 @@
                 "Robert Hainsey (C)",
                 "Questionable",
                 "Knee",
-                "Qualitative only"
-              ],
-              [
-                "JAX",
-                "Walker Little (OT)",
-                "Questionable",
-                "Knee",
-                "Qualitative only"
-              ],
-              [
-                "JAX",
-                "Danny Striggow (DE)",
-                "Questionable",
-                "Concussion",
-                "Qualitative only"
-              ],
-              [
-                "JAX",
-                "Matt Dickerson (DE)",
-                "Questionable",
-                "Neck",
-                "Qualitative only"
-              ],
-              [
-                "JAX",
-                "Jarrian Jones (CB)",
-                "Questionable",
-                "Chest",
                 "Qualitative only"
               ]
             ]
@@ -1726,16 +1723,20 @@
         "why": null
       },
       "details": {
-        "scheme": "Houston's front generates 8.9% sacks, against a Baltimore line allowing 7.1%, a -0.307 protection lane for the Ravens. Houston's own protection is excellent (4.7% allowed, +0.261) and its pass game (+0.144, #8) outclasses Baltimore's (+0.021, Brissett). Baltimore's offense is one that can keep scoring (33 points last week), so the pressure matters.",
-        "injuries": "BAL: QB Jacoby Brissett ACTIVE (Lamar Jackson IR, thumb; 'a chance' to return Week 16) / WR1 Zay Flowers ACTIVE (+0.196/tgt); RB Derrick Henry cleared concussion protocol, DT Madubuike Q (hamstring), CB Humphrey Q (coach's decision), S Hawkins Q (knee) · HOU: QB C.J. Stroud ACTIVE / WR1 Nico Collins ACTIVE (+0.419/tgt); WR Marvin Harrison Jr. Q (hamstring), WR Boutte Q (hip), RB Woody Marks Q (concussion), DE Danielle Hunter Q (hamstring), G Teller Q (back), G Rutledge Q",
-        "edges": "Top 3 edges vs season avg: BAL protection -0.307; HOU protection +0.261; HOU pass +0.115. Combined pass+rush gap -0.154 favors HOU; biggest lane Protection. BAL P/R/3/Pr -0.079/+0.007/-0.098/-0.307; HOU +0.115/-0.033/+0.106/+0.261. Total 46.5.",
+        "scheme": "Houston's front generates 8.9% sacks, against a Baltimore line allowing 7.1%, a -0.307 protection lane for the Ravens. Houston's own protection is excellent (4.7% allowed, +0.261) and its pass game (+0.144, #8) outclasses Baltimore's (+0.021, Brissett). Baltimore's offense is one that can keep scoring (33 points last week), so the pressure matters. Sunday final: HOU without Danielle Hunter, so the BAL protection lane (-0.302) may be overstated; HOU protection (+0.267) is unchanged. Line holds at HOU -6.5.",
+        "injuries": "BAL: QB Jacoby Brissett ACTIVE (Lamar Jackson IR, thumb; 'a chance' to return Week 16) / WR1 Zay Flowers ACTIVE (+0.196/tgt); RB Derrick Henry cleared concussion protocol, DT Madubuike Q (hamstring), CB Humphrey Q (coach's decision), S Hawkins Q (knee) · HOU: QB C.J. Stroud ACTIVE / WR1 Nico Collins ACTIVE (+0.419/tgt); WR Marvin Harrison Jr. Q (hamstring), WR Boutte Q (hip), RB Woody Marks Q (concussion), DE Danielle Hunter Q (hamstring), G Teller Q (back), G Rutledge Q || Sun AM final (ESPN): BAL: QB Jacoby Brissett starts (Lamar Jackson IR) / WR1 Zay Flowers ACTIVE; RB Derrick Henry no designation; DT Madubuike OUT (hamstring), G Ioane OUT (hand), S Hawkins OUT (knee) · HOU: QB C.J. Stroud ACTIVE / WR1 Nico Collins ACTIVE; Marvin Harrison Jr. active (expanded role); WR Boutte OUT (hip), DE Danielle Hunter OUT (hamstring), G Rutledge OUT (neck), TE Brevin Jordan OUT",
+        "edges": "Top 3 edges vs season avg: BAL protection -0.302; HOU protection +0.267; HOU pass +0.119. Combined pass+rush gap -0.156 favors HOU; biggest lane Protection. BAL P/R/3/Pr -0.076/+0.006/-0.096/-0.302; HOU +0.119/-0.033/+0.107/+0.267. Total 47.5. Line: Tue HOU -6.5 -> Sun HOU -6.5 (DraftKings via ESPN; CBS HOU -6.5). BAL QB overlay: Brissett -0.042/db n=420 (ARI+BAL), shrunk; blended pass O +0.003.",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
-          "PFF / Next Gen position grades: not freely available (UNKNOWN)"
+          "PFF / Next Gen position grades: not freely available (UNKNOWN)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -1750,31 +1751,31 @@
                 "BAL pass O vs HOU pass D",
                 "+0.003",
                 "+0.001",
-                "-0.079"
+                "-0.076"
               ],
               [
                 "BAL rush O vs HOU rush D",
                 "-0.026",
                 "-0.043",
-                "+0.007"
+                "+0.006"
               ],
               [
                 "BAL 3rd down vs HOU",
                 "-0.073",
                 "-0.072",
-                "-0.098"
+                "-0.096"
               ],
               [
                 "BAL sacks allowed vs HOU sack rate",
                 "7.1%",
                 "8.9%",
-                "-0.307"
+                "-0.302"
               ],
               [
                 "HOU pass O vs BAL pass D",
                 "+0.144",
                 "+0.055",
-                "+0.115"
+                "+0.119"
               ],
               [
                 "HOU rush O vs BAL rush D",
@@ -1786,13 +1787,13 @@
                 "HOU 3rd down vs BAL",
                 "+0.070",
                 "-0.011",
-                "+0.106"
+                "+0.107"
               ],
               [
                 "HOU sacks allowed vs BAL sack rate",
                 "4.7%",
                 "5.7%",
-                "+0.261"
+                "+0.267"
               ]
             ]
           },
@@ -1807,65 +1808,58 @@
             "rows": [
               [
                 "BAL",
-                "Lamar Jackson (QB)",
-                "Out (IR)",
-                "Thumb",
-                "Brissett -0.042/db (n=420, ARI+BAL) vs Jackson +0.316 (n=112) = -0.358"
+                "Olaivavega Ioane (G)",
+                "Out",
+                "Hand",
+                "Qualitative only"
               ],
               [
                 "BAL",
                 "Nnamdi Madubuike (DT)",
-                "Questionable",
+                "Out",
                 "Hamstring",
                 "Qualitative only"
               ],
               [
                 "BAL",
                 "Jaylinn Hawkins (S)",
-                "Questionable",
+                "Out",
                 "Knee",
                 "Qualitative only"
               ],
               [
                 "HOU",
-                "Marvin Harrison Jr. (WR)",
-                "Questionable",
-                "Hamstring",
-                "Qualitative only"
-              ],
-              [
-                "HOU",
                 "Kayshon Boutte (WR)",
-                "Questionable",
+                "Out",
                 "Hip",
                 "+0.525/tgt (n=31) vs rest of targets +0.227 = -0.298"
               ],
               [
                 "HOU",
                 "Brevin Jordan (TE)",
-                "Questionable",
-                "Foot",
-                "Qualitative only"
-              ],
-              [
-                "HOU",
-                "Woody Marks (RB)",
-                "Questionable",
-                "Concussion",
-                "-0.082/car (n=107) vs other carries -0.111 = -0.029"
-              ],
-              [
-                "HOU",
-                "Wyatt Teller (G)",
-                "Questionable",
-                "Back",
+                "Out",
+                "Finger",
                 "Qualitative only"
               ],
               [
                 "HOU",
                 "Keylan Rutledge (G)",
+                "Out",
+                "Neck",
+                "Qualitative only"
+              ],
+              [
+                "HOU",
+                "Danielle Hunter (DE)",
+                "Out",
+                "Hamstring",
+                "Qualitative only"
+              ],
+              [
+                "HOU",
+                "Jake Hummel (LB)",
                 "Questionable",
-                "Undisclosed",
+                "Abdomen",
                 "Qualitative only"
               ]
             ]
@@ -1877,12 +1871,12 @@
       "away": "NE",
       "home": "LAC",
       "kickoff": "Sun Nov 29 3:05 PM CT",
-      "spread": "LAC -1.5",
+      "spread": "NE -3",
       "pick": null,
       "why": null,
       "type": "BASE",
-      "money_flag": true,
-      "summary": "This game is about two quarterbacks nobody can fully trust: Tommy DeVito for New England, with Drake Maye out, and Justin Herbert, who is in the concussion protocol. Even with that uncertainty, the season data points one way. The Chargers' offense is the league's worst, and their offensive line has allowed 11 percent sacks, which is the single widest lane in this matchup. New England's offense isn't good either, and with A.J. Brown doubtful and DeVito's small sample, it's likely a low-scoring game where one big mistake decides it. The Patriots' pass rush against the Chargers' line is the one structural edge.",
+      "money_flag": false,
+      "summary": "This game is about two quarterbacks nobody can fully trust: Tommy DeVito for New England, with Drake Maye out, and Justin Herbert, who is in the concussion protocol. Even with that uncertainty, the season data points one way. The Chargers' offense is the league's worst, and their offensive line has allowed 11 percent sacks, which is the single widest lane in this matchup. New England's offense isn't good either, and with A.J. Brown doubtful and DeVito's small sample, it's likely a low-scoring game where one big mistake decides it. The Patriots' pass rush against the Chargers' line is the one structural edge. Final injury update: Justin Herbert has been ruled out (concussion), so DJ Uiagalelei starts for Los Angeles, and A.J. Brown went on injured reserve Saturday.",
       "final_score": null,
       "picker": {
         "winner": null,
@@ -1890,16 +1884,20 @@
         "why": null
       },
       "details": {
-        "scheme": "The league's worst offense (LAC -0.135/play, #32; pass O -0.154) and the worst-protecting line (11.0% sacks allowed) host a Patriots team that gets to the passer (7.6%). Both quarterbacks are in flux: DeVito (-0.314/db, n=41) starts for New England with Maye out (fibula), and Herbert is in the concussion protocol. The 35.5 total is the lowest of the week.",
-        "injuries": "NE: QB Tommy DeVito starts (Maye OUT, fibula) / WR1 A.J. Brown DOUBTFUL (hamstring, off field Monday); WR Doubs IR (shoulder), C Ben Brown Q, CB Carlton Davis III Q, OL Walter Rouse Q (concussion) · LAC: QB Justin Herbert Q (concussion protocol; DJ Uiagalelei backup, 7 dropbacks) / WR1 Ladd McConkey ACTIVE (+0.379/tgt, n=32); WR Brenen Thompson Q (hamstring), RB Keaton Mitchell Q (knee), CB Tarheeb Still Q, LB Henley Q",
-        "edges": "Top 3 edges vs season avg: LAC protection -0.557; NE protection +0.127; NE 3rd down -0.097. Combined pass+rush gap +0.172 favors NE; biggest lane Protection. NE P/R/3/Pr +0.034/-0.011/-0.097/+0.127; LAC -0.088/-0.061/-0.013/-0.557. Total 35.5. $: NE +1.5. The data favors the road team (+0.172): LAC has the league's worst offense (-0.135) and 11.0% sacks allowed, and Herbert is in the concussion protocol. Conditional: DeVito is only -0.314/db on 41 dropbacks and A.J. Brown is doubtful. If Herbert sits, expect the market to move.",
+        "scheme": "The league's worst offense (LAC -0.135/play, #32; pass O -0.154) and the worst-protecting line (11.0% sacks allowed) host a Patriots team that gets to the passer (7.6%). Both quarterbacks are in flux: DeVito (-0.314/db, n=41) starts for New England with Maye out (fibula), and Herbert is in the concussion protocol. The 35.5 total is the lowest of the week. Sunday final: Herbert OUT; Uiagalelei has 7 dropbacks, so LAC pass O is held at the team mean (-0.154). LAC protection (-0.551) is still the widest lane on the slate. The market moved 4.5 points to NE (LAC -1.5 to NE -3).",
+        "injuries": "NE: QB Tommy DeVito starts (Maye OUT, fibula) / WR1 A.J. Brown DOUBTFUL (hamstring, off field Monday); WR Doubs IR (shoulder), C Ben Brown Q, CB Carlton Davis III Q, OL Walter Rouse Q (concussion) · LAC: QB Justin Herbert Q (concussion protocol; DJ Uiagalelei backup, 7 dropbacks) / WR1 Ladd McConkey ACTIVE (+0.379/tgt, n=32); WR Brenen Thompson Q (hamstring), RB Keaton Mitchell Q (knee), CB Tarheeb Still Q, LB Henley Q || Sun AM final (ESPN): NE: QB Tommy DeVito starts (Maye OUT, fibula) / WR1 A.J. Brown placed on IR Sat (hamstring); WR Doubs IR, CB Carlton Davis III OUT (knee), G Vera-Tucker Q (activated from IR), DT Barmore Q (knee), OL Rouse Q (concussion) · LAC: QB Justin Herbert OUT (concussion), DJ Uiagalelei starts / WR1 Ladd McConkey ACTIVE; WR Brenen Thompson DOUBTFUL (hamstring), RB Keaton Mitchell OUT (knee), LB Henley OUT (knee), LB Mesidor DOUBTFUL (ankle), TE Njoku Q (shoulder), CB Still Q (ankle)",
+        "edges": "Top 3 edges vs season avg: LAC protection -0.551; NE protection +0.133; LAC pass -0.118. Combined pass+rush gap +0.205 favors NE; biggest lane Protection. NE P/R/3/Pr +0.037/-0.012/-0.095/+0.133; LAC -0.118/-0.062/-0.012/-0.551. Total 36.5. Line: Tue LAC -1.5 -> Sun NE -3 (DraftKings via ESPN; CBS NE -3). $ flag DROPPED Sun: the NE +1.5 case was conditional on Herbert sitting; he is OUT and the line moved 4.5 points to NE -3 (CBS same), so the market has caught up to the edge. NE QB overlay: DeVito -0.314/db n=41 (starts; Maye OUT fibula), shrunk; blended pass O +0.031 | LAC QB overlay: Uiagalelei +0.113/db n=7 (Herbert OUT concussion); sample too small, team pass O kept; blended pass O -0.154.",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
-          "PFF / Next Gen position grades: not freely available (UNKNOWN)"
+          "PFF / Next Gen position grades: not freely available (UNKNOWN)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -1912,51 +1910,51 @@
             "rows": [
               [
                 "NE pass O vs LAC pass D",
-                "+0.033",
+                "+0.031",
                 "+0.085",
-                "+0.034"
+                "+0.037"
               ],
               [
                 "NE rush O vs LAC rush D",
                 "-0.083",
                 "-0.004",
-                "-0.011"
+                "-0.012"
               ],
               [
                 "NE 3rd down vs LAC",
                 "-0.080",
                 "-0.064",
-                "-0.097"
+                "-0.095"
               ],
               [
                 "NE sacks allowed vs LAC sack rate",
                 "6.8%",
                 "4.9%",
-                "+0.127"
+                "+0.133"
               ],
               [
                 "LAC pass O vs NE pass D",
-                "-0.120",
+                "-0.154",
                 "+0.116",
-                "-0.088"
+                "-0.118"
               ],
               [
                 "LAC rush O vs NE rush D",
                 "-0.108",
                 "-0.029",
-                "-0.061"
+                "-0.062"
               ],
               [
                 "LAC 3rd down vs NE",
                 "-0.089",
                 "+0.029",
-                "-0.013"
+                "-0.012"
               ],
               [
                 "LAC sacks allowed vs NE sack rate",
                 "11.0%",
                 "7.6%",
-                "-0.557"
+                "-0.551"
               ]
             ]
           },
@@ -1979,7 +1977,7 @@
               [
                 "NE",
                 "A.J. Brown (WR)",
-                "Doubtful",
+                "Out (IR)",
                 "Hamstring",
                 "-0.165/tgt (n=26) vs rest of targets +0.245 = +0.410"
               ],
@@ -1992,43 +1990,57 @@
               ],
               [
                 "NE",
-                "Ben Brown (C)",
-                "Questionable",
-                "Knee",
-                "Qualitative only"
-              ],
-              [
-                "NE",
-                "Brenden Schooler (S)",
+                "Alijah Vera-Tucker (G)",
                 "Questionable",
                 "Hamstring",
                 "Qualitative only"
               ],
               [
                 "NE",
-                "Carlton Davis III (CB)",
+                "Christian Barmore (DT)",
                 "Questionable",
                 "Knee",
                 "Qualitative only"
               ],
               [
+                "NE",
+                "Carlton Davis III (CB)",
+                "Out",
+                "Knee",
+                "Qualitative only"
+              ],
+              [
+                "NE",
+                "Walter Rouse (OL)",
+                "Questionable",
+                "Concussion",
+                "Qualitative only"
+              ],
+              [
                 "LAC",
                 "Justin Herbert (QB)",
-                "Questionable",
+                "Out",
                 "Concussion",
                 "Uiagalelei +0.113/db (n=7) vs Herbert -0.159 (n=347) = tiny sample, qualitative"
               ],
               [
                 "LAC",
                 "Brenen Thompson (WR)",
-                "Questionable",
+                "Doubtful",
                 "Hamstring",
                 "Qualitative only"
               ],
               [
                 "LAC",
-                "Keaton Mitchell (RB)",
+                "David Njoku (TE)",
                 "Questionable",
+                "Shoulder",
+                "Qualitative only"
+              ],
+              [
+                "LAC",
+                "Keaton Mitchell (RB)",
+                "Out",
                 "Knee",
                 "-0.193/car (n=49) vs other carries -0.087 = +0.106"
               ],
@@ -2041,16 +2053,16 @@
               ],
               [
                 "LAC",
-                "Tarheeb Still (CB)",
+                "Tuli Tuipulotu (LB)",
                 "Questionable",
                 "Ankle",
                 "Qualitative only"
               ],
               [
                 "LAC",
-                "Daiyan Henley (LB)",
+                "Tarheeb Still (CB)",
                 "Questionable",
-                "Knee",
+                "Ankle",
                 "Qualitative only"
               ]
             ]
@@ -2062,12 +2074,12 @@
       "away": "WSH",
       "home": "ARI",
       "kickoff": "Sun Nov 29 3:25 PM CT",
-      "spread": "WSH -7.5",
+      "spread": "WSH -6.5",
       "pick": null,
       "why": null,
       "type": "BASE",
       "money_flag": false,
-      "summary": "Arizona's pass defense is the worst in the league, and Washington has a quarterback in Jayden Daniels who can exploit it. The Commanders' offense is average, but against this Cardinals secondary that's enough to move the ball. Arizona is down a quarterback (Beck's back is a question, and Josh Johnson played last week), has lost its top receiver and running back, and was beaten 34-7 by Kansas City. The only reasons for caution are Washington's shortened week after Monday night and the travel. The pass and third-down numbers still lean clearly to Washington.",
+      "summary": "Arizona's pass defense is the worst in the league, and Washington has a quarterback in Jayden Daniels who can exploit it. The Commanders' offense is average, but against this Cardinals secondary that's enough to move the ball. Arizona is down a quarterback (Beck's back is a question, and Josh Johnson played last week), has lost its top receiver and running back, and was beaten 34-7 by Kansas City. The only reasons for caution are Washington's shortened week after Monday night and the travel. The pass and third-down numbers still lean clearly to Washington. Final injury update: Carson Beck is out (back) and Josh Johnson starts for Arizona.",
       "final_score": null,
       "picker": {
         "winner": null,
@@ -2075,16 +2087,20 @@
         "why": null
       },
       "details": {
-        "scheme": "Arizona's defense is 31st (+0.116) and last against the pass (+0.261), while Washington's offense is average (-0.004) with Jayden Daniels (+0.055/db; 289 yards Monday night). Arizona's offense is -0.052 (#25), with Carson Beck (Q, back) or Josh Johnson at QB, WR Michael Wilson on IR and RB Love on IR. Washington is on a shortened week after Monday night's game and has to travel.",
-        "injuries": "WSH: QB Jayden Daniels ACTIVE / WR1 Stefon Diggs ACTIVE (+0.125/tgt); CB Amik Robertson Q (ankle) · ARI: QB Carson Beck Q (back; Josh Johnson played last week) / WR1 Simi Fehoko ACTIVE (small sample), WR Michael Wilson IR (season); RB Jeremiyah Love IR (ankle), G Gaines Q (ankle), LB Cody Simon Q (calf)",
-        "edges": "Top 3 edges vs season avg: WSH pass +0.205; WSH 3rd down +0.142; ARI 3rd down -0.141. Combined pass+rush gap +0.235 favors WSH; biggest lane 3rd down. WSH P/R/3/Pr +0.205/-0.035/+0.142/+0.076; ARI -0.051/-0.014/-0.141/+0.098. Total 42.5.",
+        "scheme": "Arizona's defense is 31st (+0.116) and last against the pass (+0.261), while Washington's offense is average (-0.004) with Jayden Daniels (+0.055/db; 289 yards Monday night). Arizona's offense is -0.052 (#25), with Carson Beck (Q, back) or Josh Johnson at QB, WR Michael Wilson on IR and RB Love on IR. Washington is on a shortened week after Monday night's game and has to travel. Sunday final: Beck OUT, Josh Johnson starts (-0.121/db, n=35). WSH pass (+0.209) and 3rd down (+0.143) edges unchanged. Line WSH -7.5 to -6.5.",
+        "injuries": "WSH: QB Jayden Daniels ACTIVE / WR1 Stefon Diggs ACTIVE (+0.125/tgt); CB Amik Robertson Q (ankle) · ARI: QB Carson Beck Q (back; Josh Johnson played last week) / WR1 Simi Fehoko ACTIVE (small sample), WR Michael Wilson IR (season); RB Jeremiyah Love IR (ankle), G Gaines Q (ankle), LB Cody Simon Q (calf) || Sun AM final (ESPN): WSH: QB Jayden Daniels ACTIVE / WR1 Stefon Diggs ACTIVE (off report Thu); CB Amik Robertson OUT (ankle) · ARI: QB Carson Beck OUT (back), Josh Johnson starts / WR1 Simi Fehoko ACTIVE; RB Jeremiyah Love IR (ankle), G Gaines OUT (ankle), TE Hunter Long Q (ankle)",
+        "edges": "Top 3 edges vs season avg: WSH pass +0.209; WSH 3rd down +0.143; ARI 3rd down -0.140. Combined pass+rush gap +0.210 favors WSH; biggest lane 3rd down. WSH P/R/3/Pr +0.209/-0.036/+0.143/+0.082; ARI -0.022/-0.015/-0.140/+0.104. Total 41.5. Line: Tue WSH -7.5 -> Sun WSH -6.5 (DraftKings via ESPN; CBS WSH -6.5). ARI QB overlay: Johnson -0.121/db n=35 (starts; Beck OUT back), shrunk; blended pass O -0.022.",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
-          "PFF / Next Gen position grades: not freely available (UNKNOWN)"
+          "PFF / Next Gen position grades: not freely available (UNKNOWN)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -2099,49 +2115,49 @@
                 "WSH pass O vs ARI pass D",
                 "+0.028",
                 "+0.261",
-                "+0.205"
+                "+0.209"
               ],
               [
                 "WSH rush O vs ARI rush D",
                 "-0.060",
                 "-0.050",
-                "-0.035"
+                "-0.036"
               ],
               [
                 "WSH 3rd down vs ARI",
                 "-0.206",
                 "+0.300",
-                "+0.142"
+                "+0.143"
               ],
               [
                 "WSH sacks allowed vs ARI sack rate",
                 "6.1%",
                 "6.1%",
-                "+0.076"
+                "+0.082"
               ],
               [
                 "ARI pass O vs WSH pass D",
-                "-0.047",
+                "-0.022",
                 "+0.080",
-                "-0.051"
+                "-0.022"
               ],
               [
                 "ARI rush O vs WSH rush D",
                 "-0.038",
                 "-0.051",
-                "-0.014"
+                "-0.015"
               ],
               [
                 "ARI 3rd down vs WSH",
                 "-0.209",
                 "+0.021",
-                "-0.141"
+                "-0.140"
               ],
               [
                 "ARI sacks allowed vs WSH sack rate",
                 "7.0%",
                 "5.0%",
-                "+0.098"
+                "+0.104"
               ]
             ]
           },
@@ -2157,16 +2173,23 @@
               [
                 "WSH",
                 "Amik Robertson (CB)",
-                "Questionable",
+                "Out",
                 "Ankle",
                 "Qualitative only"
               ],
               [
                 "ARI",
                 "Carson Beck (QB)",
-                "Questionable",
+                "Out",
                 "Back",
                 "J. Johnson -0.121/db (n=35) vs Beck -0.668 (n=24) = +0.547 (tiny samples either way)"
+              ],
+              [
+                "ARI",
+                "Hunter Long (TE)",
+                "Questionable",
+                "Ankle",
+                "Qualitative only"
               ],
               [
                 "ARI",
@@ -2178,15 +2201,15 @@
               [
                 "ARI",
                 "Jon Gaines II (G)",
-                "Questionable",
+                "Out",
                 "Ankle",
                 "Qualitative only"
               ],
               [
                 "ARI",
-                "Cody Simon (LB)",
+                "Karson Sharar (LB)",
                 "Questionable",
-                "Calf",
+                "Groin",
                 "Qualitative only"
               ]
             ]
@@ -2198,12 +2221,12 @@
       "away": "SEA",
       "home": "SF",
       "kickoff": "Sun Nov 29 3:25 PM CT",
-      "spread": "SF -3",
+      "spread": "SEA -1.5",
       "pick": null,
       "why": null,
       "type": "BASE",
-      "money_flag": true,
-      "summary": "San Francisco has the league's best offense and a quarterback playing at an elite level, and it just beat Minnesota 35-10. Seattle's strength is a top-five pass defense, and Jaxon Smith-Njigba is the most productive receiver on that side, but the Seahawks' run game ranks near the bottom and their offensive line is thin (Nelson doubtful, Cross and Lucas questionable). If Darnold can't go, Drew Lock has been more efficient than Darnold, which narrows the gap. San Francisco's loss of McKivitz at right tackle is the one real structural concern. The matchup still leans San Francisco by one of the bigger margins this week.",
+      "money_flag": false,
+      "summary": "San Francisco has the league's best offense and a quarterback playing at an elite level, and it just beat Minnesota 35-10. Seattle's strength is a top-five pass defense, and Jaxon Smith-Njigba is the most productive receiver on that side, but the Seahawks' run game ranks near the bottom and their offensive line is thin (Nelson doubtful, Cross and Lucas questionable). If Darnold can't go, Drew Lock has been more efficient than Darnold, which narrows the gap. San Francisco's loss of McKivitz at right tackle is the one real structural concern. The matchup still leans San Francisco by one of the bigger margins this week. Final injury update: Brock Purdy is out with an ankle injury and Mac Jones starts; Mike Evans is questionable (Achilles) but expected to play, and Seattle is without guard Quenton Nelson and right tackle Abraham Lucas.",
       "final_score": null,
       "picker": {
         "winner": null,
@@ -2211,16 +2234,20 @@
         "why": null
       },
       "details": {
-        "scheme": "San Francisco's offense is the league's best (+0.209/play; pass +0.333, Purdy +0.336/db), with 4.3% sacks allowed. Seattle's offense is bottom-three on the ground (-0.132) and Drew Lock (+0.320/db, n=102) has been more efficient than Darnold (Q), so QB health matters. SF's own risks: RT McKivitz is out (fractured ankle), and Seattle's pass defense is fourth-best (-0.079).",
-        "injuries": "SEA: QB Sam Darnold Q (quad/ribs; practiced Monday; Lock +0.320/db fallback) / WR1 Jaxon Smith-Njigba ACTIVE (+0.555/tgt); RB Holani IR (MCL), G Quenton Nelson DOUBTFUL (knee), OT Charles Cross Q (ankle), OT Abraham Lucas Q (ankle), DT Leonard Williams Q (shoulder) · SF: QB Brock Purdy ACTIVE / WR1 Mike Evans (no injury designation; +0.893/tgt, n=47); OT Colton McKivitz OUT (ankle), CB Lenoir Q (foot), LB Greenlaw Q (neck), DE Kareem Q (ankle)",
-        "edges": "Top 3 edges vs season avg: SEA 3rd down +0.288; SEA protection +0.225; SF pass +0.170. Combined pass+rush gap -0.397 favors SF; biggest lane Pass. SEA P/R/3/Pr -0.037/-0.141/+0.288/+0.225; SF +0.170/+0.049/-0.006/+0.114. Total 46.5. $: SF -3. Second-largest combined gap on the slate (+0.397) for a game priced at a field goal. Purdy is +0.336/db with the #1 pass offense (+0.333), and Seattle's rush offense is -0.132 (#30). Risk: RT McKivitz is out, Seattle's pass defense is top-five, and a Lock start (+0.320/db) would narrow it.",
+        "scheme": "San Francisco's offense is the league's best (+0.209/play; pass +0.333, Purdy +0.336/db), with 4.3% sacks allowed. Seattle's offense is bottom-three on the ground (-0.132) and Drew Lock (+0.320/db, n=102) has been more efficient than Darnold (Q), so QB health matters. SF's own risks: RT McKivitz is out (fractured ankle), and Seattle's pass defense is fourth-best (-0.079). Sunday final: Purdy OUT; Mac Jones starts (2025 SF +0.123/db on 312 dropbacks vs Purdy +0.336). With the blended overlay, SF pass edge drops from +0.170 to +0.053, but SEA's rush lane (-0.142) still tilts the combined gap to SF (-0.277). SEA is without Nelson and Lucas up front. Line flipped from SF -3 to SEA -1.5.",
+        "injuries": "SEA: QB Sam Darnold Q (quad/ribs; practiced Monday; Lock +0.320/db fallback) / WR1 Jaxon Smith-Njigba ACTIVE (+0.555/tgt); RB Holani IR (MCL), G Quenton Nelson DOUBTFUL (knee), OT Charles Cross Q (ankle), OT Abraham Lucas Q (ankle), DT Leonard Williams Q (shoulder) · SF: QB Brock Purdy ACTIVE / WR1 Mike Evans (no injury designation; +0.893/tgt, n=47); OT Colton McKivitz OUT (ankle), CB Lenoir Q (foot), LB Greenlaw Q (neck), DE Kareem Q (ankle) || Sun AM final (ESPN): SEA: QB Sam Darnold ACTIVE (starts; team not switching to Lock per ESPN) / WR1 Jaxon Smith-Njigba ACTIVE (no designation); G Quenton Nelson OUT (knee), RT Abraham Lucas OUT (ankle), DT Jarran Reed OUT (toe) · SF: QB Brock Purdy OUT (ankle), Mac Jones starts / WR1 Mike Evans Q (Achilles tendinitis; expected to play per ESPN); WR Jordan Watkins OUT (groin), RT McKivitz IR (ankle), LB Greenlaw Q (neck)",
+        "edges": "Top 3 edges vs season avg: SEA 3rd down +0.289; SEA protection +0.231; SEA rush -0.142. Combined pass+rush gap -0.277 favors SF; biggest lane Rush. SEA P/R/3/Pr -0.034/-0.142/+0.289/+0.231; SF +0.053/+0.048/-0.005/+0.120. Total 41.5. Line: Tue SF -3 -> Sun SEA -1.5 (DraftKings via ESPN; CBS SEA -1.5). $ flag DROPPED Sun: the SF -3 case rested on Purdy (+0.336/db), who is OUT; the line flipped to SEA -1.5 (CBS same). Data still leans SF (-0.277 combined) but now on a backup-QB prior, so no flag. SEA QB overlay: Darnold -0.024/db n=237 (active; starts), shrunk; blended pass O +0.043 | SF QB overlay: Jones +0.123/db n=312 in 2025 with SF (1 dropback in 2026; Purdy OUT ankle), shrunk; blended pass O +0.212.",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
-          "PFF / Next Gen position grades: not freely available (UNKNOWN)"
+          "PFF / Next Gen position grades: not freely available (UNKNOWN)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -2233,51 +2260,51 @@
             "rows": [
               [
                 "SEA pass O vs SF pass D",
-                "+0.044",
+                "+0.043",
                 "+0.003",
-                "-0.037"
+                "-0.034"
               ],
               [
                 "SEA rush O vs SF rush D",
                 "-0.132",
                 "-0.085",
-                "-0.141"
+                "-0.142"
               ],
               [
                 "SEA 3rd down vs SF",
                 "+0.102",
                 "+0.139",
-                "+0.288"
+                "+0.289"
               ],
               [
                 "SEA sacks allowed vs SF sack rate",
                 "6.5%",
                 "4.3%",
-                "+0.225"
+                "+0.231"
               ],
               [
                 "SF pass O vs SEA pass D",
-                "+0.333",
+                "+0.212",
                 "-0.079",
-                "+0.170"
+                "+0.053"
               ],
               [
                 "SF rush O vs SEA rush D",
                 "+0.050",
                 "-0.077",
-                "+0.049"
+                "+0.048"
               ],
               [
                 "SF 3rd down vs SEA",
                 "+0.221",
                 "-0.274",
-                "-0.006"
+                "-0.005"
               ],
               [
                 "SF sacks allowed vs SEA sack rate",
                 "4.3%",
                 "7.5%",
-                "+0.114"
+                "+0.120"
               ]
             ]
           },
@@ -2292,13 +2319,6 @@
             "rows": [
               [
                 "SEA",
-                "Sam Darnold (QB)",
-                "Questionable",
-                "Quadriceps",
-                "Lock +0.320/db (n=102) vs Darnold -0.024 (n=237) = +0.344 (upgrade if Darnold sits)"
-              ],
-              [
-                "SEA",
                 "George Holani (RB)",
                 "Out (IR)",
                 "Knee - MCL",
@@ -2307,42 +2327,49 @@
               [
                 "SEA",
                 "Quenton Nelson (G)",
-                "Doubtful",
+                "Out",
                 "Knee",
                 "Qualitative only"
               ],
               [
                 "SEA",
-                "Charles Cross (OT)",
-                "Questionable",
-                "Ankle",
-                "Qualitative only"
-              ],
-              [
-                "SEA",
                 "Abraham Lucas (OT)",
-                "Questionable",
-                "Ankle",
-                "Qualitative only"
-              ],
-              [
-                "SEA",
-                "Leonard Williams (DT)",
-                "Questionable",
-                "Shoulder",
-                "Qualitative only"
-              ],
-              [
-                "SF",
-                "Colton McKivitz (OT)",
                 "Out",
                 "Ankle",
                 "Qualitative only"
               ],
               [
+                "SEA",
+                "Jarran Reed (DT)",
+                "Out",
+                "Toe",
+                "Qualitative only"
+              ],
+              [
                 "SF",
-                "Khalid Kareem (DE)",
+                "Brock Purdy (QB)",
+                "Out",
+                "Ankle",
+                "Mac Jones +0.123/db (n=312, 2025 SF) vs Purdy +0.336 (n=325) = -0.213"
+              ],
+              [
+                "SF",
+                "Mike Evans (WR)",
                 "Questionable",
+                "Achilles",
+                "+0.893/tgt (n=47) vs rest of targets +0.305 = -0.588"
+              ],
+              [
+                "SF",
+                "Jordan Watkins (WR)",
+                "Out",
+                "Groin",
+                "+0.810/tgt (n=17) vs rest of targets +0.376 = -0.434"
+              ],
+              [
+                "SF",
+                "De'Zhaun Stribling (WR)",
+                "Out (IR)",
                 "Ankle",
                 "Qualitative only"
               ],
@@ -2355,9 +2382,16 @@
               ],
               [
                 "SF",
-                "Deommodore Lenoir (CB)",
+                "Upton Stout (CB)",
                 "Questionable",
-                "Foot",
+                "Shoulder",
+                "Qualitative only"
+              ],
+              [
+                "SF",
+                "Siran Neal (S)",
+                "Questionable",
+                "Knee",
                 "Qualitative only"
               ]
             ]
@@ -2369,12 +2403,12 @@
       "away": "LV",
       "home": "CLE",
       "kickoff": "Sun Nov 29 7:20 PM CT",
-      "spread": "CLE -4.5",
+      "spread": "CLE -6",
       "pick": null,
       "why": null,
       "type": "BASE",
       "money_flag": false,
-      "summary": "Neither team is efficient on offense, so this is a game of who gives it away less. Cleveland's offense is below average and its line allows a lot of sacks, but Las Vegas' defense is one of the league's worst against both pass and run and doesn't rush the passer well enough to take advantage. Mendoza has produced some big games as a rookie, but his season numbers are below average, and the Raiders' offense will depend on whether Brock Bowers is healthy. The Browns have the better defense and a small structural edge, but it's close.",
+      "summary": "Neither team is efficient on offense, so this is a game of who gives it away less. Cleveland's offense is below average and its line allows a lot of sacks, but Las Vegas' defense is one of the league's worst against both pass and run and doesn't rush the passer well enough to take advantage. Mendoza has produced some big games as a rookie, but his season numbers are below average, and the Raiders' offense will depend on whether Brock Bowers is healthy. The Browns have the better defense and a small structural edge, but it's close. Final injury update: Denzel Boston is questionable (quad) and considered a long shot to play.",
       "final_score": null,
       "picker": {
         "winner": null,
@@ -2382,17 +2416,21 @@
         "why": null
       },
       "details": {
-        "scheme": "Cleveland's offense is inefficient (-0.051/play; run -0.135, #31) and its line allows 10.5% sacks, but Las Vegas' defense is 29th (+0.096; pass D +0.163, rush D +0.013) and has little pass rush (6.1%). The key lane is the Browns' protection (-0.368), which a middling Raiders front may not exploit. Mendoza (rookie) is below average so far (-0.091/db), and Bowers is questionable.",
-        "injuries": "LV: QB Fernando Mendoza ACTIVE (18-of-37, 267, 3 TD last week) / WR1 Tre Tucker ACTIVE (2 of 10 targets last week); TE Brock Bowers Q (ankle; +0.468/tgt), WR Dareke Young Q (neck), DTs Butler and Keenan hurt in Week 11 · CLE: QB Deshaun Watson ACTIVE / WR1 Denzel Boston ACTIVE (+0.116/tgt); S Ronnie Hickman Q (concussion) || Thu AM update: LV Q Brock Bowers (TE, ankle), Adam Butler (DT, concussion), Tim Keenan III (DT, knee), Tonka Hemingway (DT, upper body); Dareke Young active. CLE WR1 Denzel Boston now Q (quadriceps); Q Harold Fannin Jr. (TE, groin), Elgton Jenkins (C, knee), Austin Barber (OT, knee), Quincy Williams (LB, knee), Ronnie Hickman (S, concussion). Mendoza/Watson active.",
-        "edges": "Top 3 edges vs season avg: CLE protection -0.368; LV 3rd down +0.156; CLE 3rd down +0.108. Combined pass+rush gap -0.162 favors CLE; biggest lane Pass. LV P/R/3/Pr -0.057/-0.078/+0.156/+0.067; CLE +0.073/-0.046/+0.108/-0.368. Total 41.5.",
+        "scheme": "Cleveland's offense is inefficient (-0.051/play; run -0.135, #31) and its line allows 10.5% sacks, but Las Vegas' defense is 29th (+0.096; pass D +0.163, rush D +0.013) and has little pass rush (6.1%). The key lane is the Browns' protection (-0.368), which a middling Raiders front may not exploit. Mendoza (rookie) is below average so far (-0.091/db), and Bowers is questionable. Sunday final: CLE WR1 Boston is a long shot; CLE protection (-0.362) remains the top lane; LV's DT room is thin (Butler, Hemingway out; Keenan IR). Line CLE -4.5 to -6.",
+        "injuries": "LV: QB Fernando Mendoza ACTIVE (18-of-37, 267, 3 TD last week) / WR1 Tre Tucker ACTIVE (2 of 10 targets last week); TE Brock Bowers Q (ankle; +0.468/tgt), WR Dareke Young Q (neck), DTs Butler and Keenan hurt in Week 11 · CLE: QB Deshaun Watson ACTIVE / WR1 Denzel Boston ACTIVE (+0.116/tgt); S Ronnie Hickman Q (concussion) || Thu AM update: LV Q Brock Bowers (TE, ankle), Adam Butler (DT, concussion), Tim Keenan III (DT, knee), Tonka Hemingway (DT, upper body); Dareke Young active. CLE WR1 Denzel Boston now Q (quadriceps); Q Harold Fannin Jr. (TE, groin), Elgton Jenkins (C, knee), Austin Barber (OT, knee), Quincy Williams (LB, knee), Ronnie Hickman (S, concussion). Mendoza/Watson active. || Sun AM final (ESPN): LV: QB Fernando Mendoza ACTIVE / WR1 Tre Tucker ACTIVE; TE Brock Bowers Q (ankle), CB Luter OUT (knee), DTs Butler OUT (concussion) and Hemingway OUT (stinger), DT Keenan and G Powers-Johnson to IR Sat · CLE: QB Deshaun Watson ACTIVE / WR1 Denzel Boston Q (quad) but a 'long shot' to play per ESPN Sun AM; DE Barnett OUT (hamstring), OT Barber Q (knee)",
+        "edges": "Top 3 edges vs season avg: CLE protection -0.362; LV 3rd down +0.158; CLE 3rd down +0.109. Combined pass+rush gap -0.163 favors CLE; biggest lane Pass. LV P/R/3/Pr -0.054/-0.078/+0.158/+0.073; CLE +0.077/-0.046/+0.109/-0.362. Total 37.5. Line: Tue CLE -4.5 -> Sun CLE -6 (DraftKings via ESPN; CBS CLE -6). LV QB overlay: Mendoza -0.091/db n=92 (rookie), shrunk; blended pass O +0.033.",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
           "PFF / Next Gen position grades: not freely available (UNKNOWN)",
-          "ESPN injuries API (Thu Nov 26 AM CT)"
+          "ESPN injuries API (Thu Nov 26 AM CT)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -2405,9 +2443,9 @@
             "rows": [
               [
                 "LV pass O vs CLE pass D",
-                "+0.034",
+                "+0.033",
                 "-0.007",
-                "-0.057"
+                "-0.054"
               ],
               [
                 "LV rush O vs CLE rush D",
@@ -2419,19 +2457,19 @@
                 "LV 3rd down vs CLE",
                 "+0.203",
                 "-0.094",
-                "+0.156"
+                "+0.158"
               ],
               [
                 "LV sacks allowed vs CLE sack rate",
                 "5.2%",
                 "7.1%",
-                "+0.067"
+                "+0.073"
               ],
               [
                 "CLE pass O vs LV pass D",
                 "-0.006",
                 "+0.163",
-                "+0.073"
+                "+0.077"
               ],
               [
                 "CLE rush O vs LV rush D",
@@ -2443,13 +2481,13 @@
                 "CLE 3rd down vs LV",
                 "-0.080",
                 "+0.141",
-                "+0.108"
+                "+0.109"
               ],
               [
                 "CLE sacks allowed vs LV sack rate",
                 "10.5%",
                 "6.1%",
-                "-0.368"
+                "-0.362"
               ]
             ]
           },
@@ -2471,8 +2509,29 @@
               ],
               [
                 "LV",
-                "Tonka Hemingway (DT)",
+                "Darrell Luter Jr. (CB)",
+                "Out",
+                "Knee",
+                "Qualitative only"
+              ],
+              [
+                "LV",
+                "Patrick Johnson (DE)",
                 "Questionable",
+                "Neck",
+                "Qualitative only"
+              ],
+              [
+                "LV",
+                "Adam Butler (DT)",
+                "Out",
+                "Concussion",
+                "Qualitative only"
+              ],
+              [
+                "LV",
+                "Tonka Hemingway (DT)",
+                "Out",
                 "Upper Body",
                 "Qualitative only"
               ],
@@ -2480,28 +2539,7 @@
                 "LV",
                 "JJ Pegues (DT)",
                 "Questionable",
-                "Forearm",
-                "Qualitative only"
-              ],
-              [
-                "LV",
-                "Tim Keenan III (DT)",
-                "Questionable",
-                "Knee",
-                "Qualitative only"
-              ],
-              [
-                "LV",
-                "Adam Butler (DT)",
-                "Questionable",
-                "Concussion",
-                "Qualitative only"
-              ],
-              [
-                "CLE",
-                "Ronnie Hickman (S)",
-                "Questionable",
-                "Concussion",
+                "Elbow",
                 "Qualitative only"
               ],
               [
@@ -2509,21 +2547,7 @@
                 "Denzel Boston (WR)",
                 "Questionable",
                 "Quadriceps",
-                "Qualitative only"
-              ],
-              [
-                "CLE",
-                "Harold Fannin Jr. (TE)",
-                "Questionable",
-                "Groin",
-                "Qualitative only"
-              ],
-              [
-                "CLE",
-                "Elgton Jenkins (C)",
-                "Questionable",
-                "Knee",
-                "Qualitative only"
+                "+0.116/tgt (n=64) vs rest of targets +0.147 = +0.032"
               ],
               [
                 "CLE",
@@ -2534,9 +2558,9 @@
               ],
               [
                 "CLE",
-                "Quincy Williams (LB)",
-                "Questionable",
-                "Knee",
+                "Derek Barnett (DE)",
+                "Out",
+                "Hamstring",
                 "Qualitative only"
               ]
             ]
@@ -2561,17 +2585,21 @@
         "why": null
       },
       "details": {
-        "scheme": "The closest game on the board (TB +0.022 combined). Tampa Bay's pass defense is the league's best (-0.093) but its offense is 26th, with Mayfield at -0.137/db blended and a line allowing 9.3% sacks. Carolina's offense is above average (+0.034, #10), but its third-down offense is -0.363 against Tampa's defense, and its pass rush is 4.4%, the lowest on the board.",
-        "injuries": "CAR: QB Bryce Young ACTIVE (22-of-30, 254, 2 TD last week) / WR1 Tetairoa McMillan ACTIVE (+0.232/tgt); RB Jonathon Brooks IR (groin), LB Bobby Okereke Q (foot) · TB: QB Baker Mayfield ACTIVE (foot/thumb, played last week) / WR1 Emeka Egbuka ACTIVE (-0.180/tgt); S Antoine Winfield Jr. Q (ankle), DT Simmons Q (concussion), CB Morrison Q (hamstring, MRI), CB Parrish Q (back, MRI) || Thu AM update: CAR WR1 Tetairoa McMillan now Q (foot); Q Bobby Okereke (LB, foot). TB Q Winfield Jr. (S, ankle), Simmons (DT, concussion), Morrison (CB, hamstring), Parrish (CB, back). Young/Mayfield active.",
-        "edges": "Top 3 edges vs season avg: CAR 3rd down -0.363; TB pass -0.127; CAR pass -0.125. Combined pass+rush gap -0.022 favors TB; biggest lane 3rd down. CAR P/R/3/Pr -0.125/+0.021/-0.363/+0.034; TB -0.127/+0.045/-0.052/-0.063. Total 43.5.",
+        "scheme": "The closest game on the board (TB +0.022 combined). Tampa Bay's pass defense is the league's best (-0.093) but its offense is 26th, with Mayfield at -0.137/db blended and a line allowing 9.3% sacks. Carolina's offense is above average (+0.034, #10), but its third-down offense is -0.363 against Tampa's defense, and its pass rush is 4.4%, the lowest on the board. Sunday final: still the closest game (TB -0.023); TB secondary thinner (Winfield out, Morrison IR). CAR 3rd down (-0.362) is the top lane. Line holds TB -3.",
+        "injuries": "CAR: QB Bryce Young ACTIVE (22-of-30, 254, 2 TD last week) / WR1 Tetairoa McMillan ACTIVE (+0.232/tgt); RB Jonathon Brooks IR (groin), LB Bobby Okereke Q (foot) · TB: QB Baker Mayfield ACTIVE (foot/thumb, played last week) / WR1 Emeka Egbuka ACTIVE (-0.180/tgt); S Antoine Winfield Jr. Q (ankle), DT Simmons Q (concussion), CB Morrison Q (hamstring, MRI), CB Parrish Q (back, MRI) || Thu AM update: CAR WR1 Tetairoa McMillan now Q (foot); Q Bobby Okereke (LB, foot). TB Q Winfield Jr. (S, ankle), Simmons (DT, concussion), Morrison (CB, hamstring), Parrish (CB, back). Young/Mayfield active. || Sun AM final (ESPN): CAR: QB Bryce Young ACTIVE / WR1 Tetairoa McMillan ACTIVE (no designation); LBs Okereke OUT (foot) and Patrick Jones II OUT (ankle), TE Franks Q (wrist) · TB: QB Baker Mayfield ACTIVE / WR1 Emeka Egbuka ACTIVE; S Antoine Winfield Jr. OUT (ankle), CB Benjamin Morrison to IR Sat (hamstring), CB Josh Hayes OUT, WR Tez Johnson Q (illness)",
+        "edges": "Top 3 edges vs season avg: CAR 3rd down -0.362; TB pass -0.123; CAR pass -0.121. Combined pass+rush gap -0.023 favors TB; biggest lane 3rd down. CAR P/R/3/Pr -0.121/+0.020/-0.362/+0.039; TB -0.123/+0.045/-0.050/-0.058. Total 43.5. Line: Tue TB -3 -> Sun TB -3 (DraftKings via ESPN; CBS TB -3). TB QB overlay: Mayfield -0.137/db n=212 (active), shrunk; blended pass O -0.088.",
         "sources": [
-          "nflverse play_by_play_2026 (Weeks 1–11, through MNF Nov 23)",
           "ESPN scoreboard + DraftKings odds via ESPN (Tue Nov 24, 2026 AM CT)",
           "ESPN injuries API + team depth charts (Tue Nov 24 AM CT)",
           "Cross-check: bet365 via FOX Sports (Nov 23), BetMGM via azcentral (Nov 24), SportsJaw consensus (Nov 24), Covers (Nov 24)",
           "CBS Sports odds page (free)",
           "PFF / Next Gen position grades: not freely available (UNKNOWN)",
-          "ESPN injuries API (Thu Nov 26 AM CT)"
+          "ESPN injuries API (Thu Nov 26 AM CT)",
+          "nflverse play_by_play_2026 (Weeks 1–12, through Fri Nov 27 DEN-PIT) + play_by_play_2025 (Mac Jones prior)",
+          "ESPN scoreboard + DraftKings odds via ESPN (Sun Nov 29, 10:00 AM CT)",
+          "CBS Sports NFL odds page (Sun Nov 29, 10:00 AM CT)",
+          "ESPN injuries API (pulled Sun Nov 29, 10:02 AM CT)",
+          "NBC Sports/ProFootballTalk + AP (MIN QB, Nov 27–29)"
         ],
         "tables": {
           "matchup": {
@@ -2586,31 +2614,31 @@
                 "CAR pass O vs TB pass D",
                 "+0.052",
                 "-0.093",
-                "-0.125"
+                "-0.121"
               ],
               [
                 "CAR rush O vs TB rush D",
                 "+0.004",
                 "-0.059",
-                "+0.021"
+                "+0.020"
               ],
               [
                 "CAR 3rd down vs TB",
                 "-0.164",
                 "-0.245",
-                "-0.363"
+                "-0.362"
               ],
               [
                 "CAR sacks allowed vs TB sack rate",
                 "7.7%",
                 "4.9%",
-                "+0.034"
+                "+0.039"
               ],
               [
                 "TB pass O vs CAR pass D",
                 "-0.088",
                 "+0.045",
-                "-0.127"
+                "-0.123"
               ],
               [
                 "TB rush O vs CAR rush D",
@@ -2622,13 +2650,13 @@
                 "TB 3rd down vs CAR",
                 "-0.145",
                 "+0.046",
-                "-0.052"
+                "-0.050"
               ],
               [
                 "TB sacks allowed vs CAR sack rate",
                 "9.3%",
                 "4.4%",
-                "-0.063"
+                "-0.058"
               ]
             ]
           },
@@ -2643,6 +2671,13 @@
             "rows": [
               [
                 "CAR",
+                "Feleipe Franks (TE)",
+                "Questionable",
+                "Wrist",
+                "Qualitative only"
+              ],
+              [
+                "CAR",
                 "Jonathon Brooks (RB)",
                 "Out (IR)",
                 "Groin",
@@ -2650,16 +2685,58 @@
               ],
               [
                 "CAR",
+                "Patrick Jones II (LB)",
+                "Out",
+                "Ankle",
+                "Qualitative only"
+              ],
+              [
+                "CAR",
                 "Bobby Okereke (LB)",
-                "Questionable",
+                "Out",
                 "Foot",
+                "Qualitative only"
+              ],
+              [
+                "CAR",
+                "Jackson Kuwatch (LB)",
+                "Questionable",
+                "Illness",
+                "Qualitative only"
+              ],
+              [
+                "TB",
+                "Tez Johnson (WR)",
+                "Questionable",
+                "Illness",
+                "+0.398/tgt (n=23) vs rest of targets -0.045 = -0.444"
+              ],
+              [
+                "TB",
+                "Jalen McMillan (WR)",
+                "Out (IR)",
+                "Knee - PCL",
+                "Qualitative only"
+              ],
+              [
+                "TB",
+                "Benjamin Morrison (CB)",
+                "Out (IR)",
+                "Hamstring",
                 "Qualitative only"
               ],
               [
                 "TB",
                 "Antoine Winfield Jr. (S)",
-                "Questionable",
+                "Out",
                 "Ankle",
+                "Qualitative only"
+              ],
+              [
+                "TB",
+                "SirVocea Dennis (LB)",
+                "Questionable",
+                "Back",
                 "Qualitative only"
               ],
               [
@@ -2668,27 +2745,6 @@
                 "Questionable",
                 "Concussion",
                 "Qualitative only"
-              ],
-              [
-                "TB",
-                "Benjamin Morrison (CB)",
-                "Questionable",
-                "Hamstring",
-                "Qualitative only"
-              ],
-              [
-                "TB",
-                "Jacob Parrish (CB)",
-                "Questionable",
-                "Back",
-                "Qualitative only"
-              ],
-              [
-                "CAR",
-                "Tetairoa McMillan (WR)",
-                "Questionable",
-                "Foot",
-                "Qualitative only"
               ]
             ]
           }
@@ -2696,6 +2752,6 @@
       }
     }
   ],
-  "status": "Week 12 Tuesday mismatch preview (pre-lock; pick/why null until the card is set). Week 11 final (MNF CIN 20, WSH 22).",
+  "status": "Week 12 Sunday final report (Sun Nov 29, 10 AM CT). Locked card PENDING: no lock posted, so pick/why and picker stay null. Finals: GB 13 - LAR 26, CHI 39 - DET 35, PHI 39 - DAL 38, KC 10 - BUF 13, DEN 5 - PIT 27. $ flags: SF -3 dropped (Purdy out, line now SEA -1.5); NE +1.5 dropped (Herbert out, line now NE -3); KC +3 pushed (BUF won by 3).",
   "byes": []
 }
