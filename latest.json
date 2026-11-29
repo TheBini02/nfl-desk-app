@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "generated_at": "2026-11-29T10:06:11-06:00",
+  "generated_at": "2026-11-29T16:45:00-06:00",
   "games": [
     {
       "away": "GB",
@@ -925,7 +925,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Cincinnati has the clearer advantage in the air. Joe Burrow and Ja'Marr Chase are one of the most efficient pairings in football, and they face a Saints defense that doesn't pressure or cover well. New Orleans' offense can generate pass yardage through Olave, but its run game is bottom-five and its offensive line is banged up (Richards doubtful, Fuaga and McCoy questionable). Cincinnati is coming off a two-point Monday-night loss in Washington, and its defense is only average, so the Saints can score some. Overall the passing and third-down gaps are well past average, which is why this reads as one of the larger mismatches.",
-      "final_score": null,
+      "final_score": "NO 9 - CIN 19",
       "picker": {
         "winner": null,
         "ats": null,
@@ -1079,7 +1079,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Indianapolis is in a quarterback transition with Richardson replacing the waived Daniel Jones, and the offense around him has been the league's worst through the air. The Giants are an average team on paper, but average is a big step up here: their pass defense and third-down numbers are better than Indianapolis' offense, and the Colts' receiver room has no clear lead after the deadline moves and Pierce's injury. New York's own weakness is protection, and that matters if McCarthy has to throw against pressure. Richardson's tiny sample (six dropbacks) is the wildcard, but the gap points to the Giants.",
-      "final_score": null,
+      "final_score": "NYG 34 - IND 30",
       "picker": {
         "winner": null,
         "ats": null,
@@ -1254,7 +1254,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Neither team's defense is anything to fear, so this comes down to who has an offense that can function. The Jets do: Geno Smith has been steady, Garrett Wilson is the reliable top target, and the Jets were 17-of-21 against the Chargers. Miami's offense is last-tier, with Kyle McCord behind a line giving up almost nine percent sacks and a lineup that managed 102 passing yards in a 26-9 loss to Buffalo. Both teams struggle to stop the pass, so volume will be there; the question is who can turn it into points. The numbers give the Jets a clear but not overwhelming edge.",
-      "final_score": null,
+      "final_score": "NYJ 23 - MIA 12",
       "picker": {
         "winner": null,
         "ats": null,
@@ -1401,7 +1401,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Minnesota's defense is the reason to lean this way. The Vikings sack opposing quarterbacks more than anyone and cover the pass well, and Atlanta's offense is bottom-five through the air with a line that struggles to hold up on third down. Minnesota's offense, on the other hand, has been poor all season and just got beaten 35-10 by San Francisco, so the Falcons can hang around if Drake London gets room. Cousins is probably the starter, and whether Murray plays barely changes the efficiency numbers. This is a defensive-structure edge more than a glaring gap.",
-      "final_score": null,
+      "final_score": "ATL 14 - MIN 28",
       "picker": {
         "winner": null,
         "ats": null,
@@ -1576,7 +1576,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Jacksonville has the best defense in football and Tennessee has the worst, and that's the whole story. The Titans' secondary has been torched all season, Lawrence has been efficient, and Jacksonville's third-down offense should keep drives alive against a unit that can't get off the field. Tennessee just scored 30 against Dallas in a loss, and the Cowboys put up 51, so the defense is the more serious issue. The Jaguars' injury list is long (Tuten, Hainsey, Little, two ends and a corner), but the depth chart can absorb it. This is the biggest mismatch on the slate by a wide margin. Final injury update: Jacksonville is without WR1 Parker Washington (shoulder) and RB Bhayshul Tuten (ankle).",
-      "final_score": null,
+      "final_score": "TEN 20 - JAX 37",
       "picker": {
         "winner": null,
         "ats": null,
@@ -1716,7 +1716,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Houston has the cleaner roster and the better quarterback situation. Stroud is efficient behind one of the league's best pass-blocking lines, Nico Collins is a legitimate No. 1, and Houston's pass rush gets home against a Baltimore line that has let Brissett get hit. The Ravens are without Lamar Jackson, though their offense scored 33 against Carolina last week. Baltimore's defense is average, which is enough to keep this competitive, but Houston's protection and pass efficiency are clear edges. The Texans' health list (Harrison, Boutte, Marks, Hunter) is the only reason to hold back.",
-      "final_score": null,
+      "final_score": "BAL 23 - HOU 26 (OT)",
       "picker": {
         "winner": null,
         "ats": null,
@@ -2752,6 +2752,6 @@
       }
     }
   ],
-  "status": "Week 12 Sunday final report (Sun Nov 29, 10 AM CT). Locked card PENDING: no lock posted, so pick/why and picker stay null. Finals: GB 13 - LAR 26, CHI 39 - DET 35, PHI 39 - DAL 38, KC 10 - BUF 13, DEN 5 - PIT 27. $ flags: SF -3 dropped (Purdy out, line now SEA -1.5); NE +1.5 dropped (Herbert out, line now NE -3); KC +3 pushed (BUF won by 3).",
+  "status": "Week 12 early Sunday window finals (Sun Nov 29, 4:45 PM CT). Locked card still PENDING: no lock posted, so pick/why and picker stay null. New finals: NYG 34 - IND 30, NYJ 23 - MIA 12, NO 9 - CIN 19, ATL 14 - MIN 28, TEN 20 - JAX 37, BAL 23 - HOU 26 (OT). Earlier finals: GB 13 - LAR 26, CHI 39 - DET 35, PHI 39 - DAL 38, KC 10 - BUF 13, DEN 5 - PIT 27. Still outstanding: NE@LAC, WSH@ARI, SEA@SF (afternoon), LV@CLE (SNF), CAR@TB (MNF). $ flags: SF -3 dropped (Purdy out, line now SEA -1.5); NE +1.5 dropped (Herbert out, line now NE -3); KC +3 pushed (BUF won by 3).",
   "byes": []
 }
