@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "generated_at": "2026-11-29T19:04:00-06:00",
+  "generated_at": "2026-11-29T23:42:00-06:00",
   "games": [
     {
       "away": "GB",
@@ -2463,7 +2463,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Neither team is efficient on offense, so this is a game of who gives it away less. Cleveland's offense is below average and its line allows a lot of sacks, but Las Vegas' defense is one of the league's worst against both pass and run and doesn't rush the passer well enough to take advantage. Mendoza has produced some big games as a rookie, but his season numbers are below average, and the Raiders' offense will depend on whether Brock Bowers is healthy. The Browns have the better defense and a small structural edge, but it's close. Final injury update: Denzel Boston is questionable (quad) and considered a long shot to play.",
-      "final_score": null,
+      "final_score": "LV 16 - CLE 13",
       "picker": {
         "winner": "CLE",
         "ats": "LV +4.5",
@@ -2619,6 +2619,13 @@
               ]
             ]
           }
+        },
+        "official_grade": {
+          "winner": "CLE",
+          "winner_result": "MISS",
+          "ats": "LV +4.5",
+          "ats_result": "HIT",
+          "note": "official late lock"
         }
       }
     },
@@ -2806,6 +2813,6 @@
       }
     }
   ],
-  "status": "Week 12 official lock is the 2 late games only (2 BASE, 0 UPSET; Wed-Fri ungraded). Unofficial Sunday grades vs line favorites (no lock before kickoff): 8-1. Official pending: LV at CLE (SNF, CLE / CLE -4.5; ATS lean LV +4.5) and CAR at TB (MNF, TB / TB -3; ATS lean CAR +3). 4 PM finals: NE 35 - LAC 10 (HIT), WSH 27 - ARI 17 (HIT), SEA 17 - SF 20 (MISS). Earlier unofficial HITs: NO 9 - CIN 19, NYG 34 - IND 30, NYJ 23 - MIA 12, ATL 14 - MIN 28, TEN 20 - JAX 37, BAL 23 - HOU 26 (OT). Wed-Fri off the card: GB 13 - LAR 26, CHI 39 - DET 35, PHI 39 - DAL 38, KC 10 - BUF 13, DEN 5 - PIT 27. $ flags: SF -3 dropped (Purdy out, line flipped to SEA -1.5); NE +1.5 dropped (Herbert out, line flipped to NE -3); KC +3 pushed (BUF won by 3).",
+  "status": "Week 12 official lock is the 2 late games only (2 BASE, 0 UPSET; Wed-Fri ungraded). Official through SNF: 0-1 SU, 1-0 ATS (LV 16 - CLE 13; CLE winner miss, LV +4.5 hit). Official pending: CAR at TB (MNF, TB / TB -3; ATS lean CAR +3). Unofficial Sunday grades vs line favorites (no lock before kickoff): 8-1. Unofficial HITs: NO 9 - CIN 19, NYG 34 - IND 30, NYJ 23 - MIA 12, ATL 14 - MIN 28, TEN 20 - JAX 37, BAL 23 - HOU 26 (OT), NE 35 - LAC 10, WSH 27 - ARI 17. Unofficial MISS: SEA 17 - SF 20. Wed-Fri off the card: GB 13 - LAR 26, CHI 39 - DET 35, PHI 39 - DAL 38, KC 10 - BUF 13, DEN 5 - PIT 27. $ flags: SF -3 dropped (Purdy out, line flipped to SEA -1.5); NE +1.5 dropped (Herbert out, line flipped to NE -3); KC +3 pushed (BUF won by 3).",
   "byes": []
 }
