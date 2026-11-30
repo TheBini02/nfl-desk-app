@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "generated_at": "2026-11-29T16:45:00-06:00",
+  "generated_at": "2026-11-29T19:04:00-06:00",
   "games": [
     {
       "away": "GB",
@@ -9,7 +9,7 @@
       "spread": "LAR -2.5",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "This is a defense-versus-offense-in-flux game, and the Rams' side of it is sturdier. Los Angeles has a top-two defense against both the pass and the run and keeps Stafford clean, while Green Bay's rushing attack has been the worst in the league by EPA and its third-down offense has been brutal. The wrinkle is the Rams' receiver room: with Nacua and Adams both on injured reserve, Konata Mumpfield is the nominal WR1 on a small sample, and Stafford will lean on tight ends and the run game. Green Bay's best path is a pass rush that finishes plays, especially if Micah Parsons is cleared. The structure still tilts to Los Angeles, mainly in the trenches and on third down.",
       "final_score": "GB 13 - LAR 26",
@@ -202,7 +202,7 @@
       "spread": "CHI -2.5",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "Both teams are 8-2 and this is really two different games: Detroit's offense against Chicago's pass rush, and Chicago's passing game against a defense that has lost its best rusher. The Lions' offense is among the best in the league, but the Bears get to the quarterback about as often as anyone, and that will test a Detroit line allowing 6.1% sacks. Chicago's offense is closer to average, but Detroit's pass defense has been bottom-eight without Aidan Hutchinson, and Caleb Williams has had stretches of real efficiency. The combined numbers are close, with a slight tilt to Detroit's rushing attack and home field. If anything is glaring here, it's how even this is.",
       "final_score": "CHI 39 - DET 35",
@@ -375,7 +375,7 @@
       "spread": "DAL -8.5",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "Dallas can't stop anybody, but Philadelphia may not be able to take advantage. The Cowboys' defense is dead last against the run and 30th against the pass, yet the Eagles' offense is bottom-three, built around Joe Milton and a line that allows nearly nine percent sacks. Dallas goes the other way with Prescott and Lamb on a heater and a protection edge that's the biggest single lane on this card. The risk is Barkley: if he's healthy and the Eagles keep the ball on the ground, they can keep this closer than the passing numbers suggest. The structure still leans Cowboys by a wide margin.",
       "final_score": "PHI 39 - DAL 38",
@@ -562,7 +562,7 @@
       "spread": "BUF -3",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": true,
       "summary": "This is the best game on the slate and the data says it's closer than the records. Buffalo's 9-1 mark and home field are real, but Kansas City is just as efficient on offense and has the better defense, especially against the run, and it protects Mahomes better than almost anyone. Josh Allen has been slightly less efficient through the air this season, and Buffalo's offense leans on the ground game. The health picture is thin on both sides, with Kenneth Walker out and Kincaid questionable. If the wind and rain show up, the team with the cleaner pocket and run defense benefits. Season numbers give Kansas City a small edge.",
       "final_score": "KC 10 - BUF 13",
@@ -742,7 +742,7 @@
       "spread": "DEN -3",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "Strip away the 8-2 record and this is a close, low-scoring game. Denver has been good at winning but its underlying numbers are about average, while Pittsburgh's running game is the best in the league by EPA and its run defense is a top-five unit. Denver's pass rush against a Steelers line that gives up sacks is the counterpunch, and Alex Highsmith likely being out hurts Pittsburgh's own rush. Rodgers hasn't been efficient (-0.057/db), and Bo Nix isn't much better. This is a game where the team with the better run game and a defensive floor has a small structural edge, and that's Pittsburgh, by a hair.",
       "final_score": "DEN 5 - PIT 27",
@@ -922,7 +922,7 @@
       "spread": "CIN -9.5",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "Cincinnati has the clearer advantage in the air. Joe Burrow and Ja'Marr Chase are one of the most efficient pairings in football, and they face a Saints defense that doesn't pressure or cover well. New Orleans' offense can generate pass yardage through Olave, but its run game is bottom-five and its offensive line is banged up (Richards doubtful, Fuaga and McCoy questionable). Cincinnati is coming off a two-point Monday-night loss in Washington, and its defense is only average, so the Saints can score some. Overall the passing and third-down gaps are well past average, which is why this reads as one of the larger mismatches.",
       "final_score": "NO 9 - CIN 19",
@@ -1066,6 +1066,12 @@
               ]
             ]
           }
+        },
+        "unofficial_grade": {
+          "favorite": "CIN",
+          "line": "CIN -9.5",
+          "result": "HIT",
+          "note": "unofficial: no lock before kickoff"
         }
       }
     },
@@ -1076,7 +1082,7 @@
       "spread": "NYG -4.5",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "Indianapolis is in a quarterback transition with Richardson replacing the waived Daniel Jones, and the offense around him has been the league's worst through the air. The Giants are an average team on paper, but average is a big step up here: their pass defense and third-down numbers are better than Indianapolis' offense, and the Colts' receiver room has no clear lead after the deadline moves and Pierce's injury. New York's own weakness is protection, and that matters if McCarthy has to throw against pressure. Richardson's tiny sample (six dropbacks) is the wildcard, but the gap points to the Giants.",
       "final_score": "NYG 34 - IND 30",
@@ -1241,6 +1247,12 @@
               ]
             ]
           }
+        },
+        "unofficial_grade": {
+          "favorite": "NYG",
+          "line": "NYG -5.5",
+          "result": "HIT",
+          "note": "unofficial: no lock before kickoff"
         }
       }
     },
@@ -1251,7 +1263,7 @@
       "spread": "NYJ -6",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "Neither team's defense is anything to fear, so this comes down to who has an offense that can function. The Jets do: Geno Smith has been steady, Garrett Wilson is the reliable top target, and the Jets were 17-of-21 against the Chargers. Miami's offense is last-tier, with Kyle McCord behind a line giving up almost nine percent sacks and a lineup that managed 102 passing yards in a 26-9 loss to Buffalo. Both teams struggle to stop the pass, so volume will be there; the question is who can turn it into points. The numbers give the Jets a clear but not overwhelming edge.",
       "final_score": "NYJ 23 - MIA 12",
@@ -1388,6 +1400,12 @@
               ]
             ]
           }
+        },
+        "unofficial_grade": {
+          "favorite": "NYJ",
+          "line": "NYJ -5.5",
+          "result": "HIT",
+          "note": "unofficial: no lock before kickoff"
         }
       }
     },
@@ -1398,7 +1416,7 @@
       "spread": "MIN -6.5",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "Minnesota's defense is the reason to lean this way. The Vikings sack opposing quarterbacks more than anyone and cover the pass well, and Atlanta's offense is bottom-five through the air with a line that struggles to hold up on third down. Minnesota's offense, on the other hand, has been poor all season and just got beaten 35-10 by San Francisco, so the Falcons can hang around if Drake London gets room. Cousins is probably the starter, and whether Murray plays barely changes the efficiency numbers. This is a defensive-structure edge more than a glaring gap.",
       "final_score": "ATL 14 - MIN 28",
@@ -1563,6 +1581,12 @@
               ]
             ]
           }
+        },
+        "unofficial_grade": {
+          "favorite": "MIN",
+          "line": "MIN -7",
+          "result": "HIT",
+          "note": "unofficial: no lock before kickoff"
         }
       }
     },
@@ -1573,7 +1597,7 @@
       "spread": "JAX -13.5",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "Jacksonville has the best defense in football and Tennessee has the worst, and that's the whole story. The Titans' secondary has been torched all season, Lawrence has been efficient, and Jacksonville's third-down offense should keep drives alive against a unit that can't get off the field. Tennessee just scored 30 against Dallas in a loss, and the Cowboys put up 51, so the defense is the more serious issue. The Jaguars' injury list is long (Tuten, Hainsey, Little, two ends and a corner), but the depth chart can absorb it. This is the biggest mismatch on the slate by a wide margin. Final injury update: Jacksonville is without WR1 Parker Washington (shoulder) and RB Bhayshul Tuten (ankle).",
       "final_score": "TEN 20 - JAX 37",
@@ -1703,6 +1727,12 @@
               ]
             ]
           }
+        },
+        "unofficial_grade": {
+          "favorite": "JAX",
+          "line": "JAX -14",
+          "result": "HIT",
+          "note": "unofficial: no lock before kickoff"
         }
       }
     },
@@ -1713,7 +1743,7 @@
       "spread": "HOU -6.5",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "Houston has the cleaner roster and the better quarterback situation. Stroud is efficient behind one of the league's best pass-blocking lines, Nico Collins is a legitimate No. 1, and Houston's pass rush gets home against a Baltimore line that has let Brissett get hit. The Ravens are without Lamar Jackson, though their offense scored 33 against Carolina last week. Baltimore's defense is average, which is enough to keep this competitive, but Houston's protection and pass efficiency are clear edges. The Texans' health list (Harrison, Boutte, Marks, Hunter) is the only reason to hold back.",
       "final_score": "BAL 23 - HOU 26 (OT)",
@@ -1864,6 +1894,12 @@
               ]
             ]
           }
+        },
+        "unofficial_grade": {
+          "favorite": "HOU",
+          "line": "HOU -6.5",
+          "result": "HIT",
+          "note": "unofficial: no lock before kickoff"
         }
       }
     },
@@ -1874,10 +1910,10 @@
       "spread": "NE -3",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "This game is about two quarterbacks nobody can fully trust: Tommy DeVito for New England, with Drake Maye out, and Justin Herbert, who is in the concussion protocol. Even with that uncertainty, the season data points one way. The Chargers' offense is the league's worst, and their offensive line has allowed 11 percent sacks, which is the single widest lane in this matchup. New England's offense isn't good either, and with A.J. Brown doubtful and DeVito's small sample, it's likely a low-scoring game where one big mistake decides it. The Patriots' pass rush against the Chargers' line is the one structural edge. Final injury update: Justin Herbert has been ruled out (concussion), so DJ Uiagalelei starts for Los Angeles, and A.J. Brown went on injured reserve Saturday.",
-      "final_score": null,
+      "final_score": "NE 35 - LAC 10",
       "picker": {
         "winner": null,
         "ats": null,
@@ -2067,6 +2103,12 @@
               ]
             ]
           }
+        },
+        "unofficial_grade": {
+          "favorite": "NE",
+          "line": "NE -3",
+          "result": "HIT",
+          "note": "unofficial: no lock before kickoff"
         }
       }
     },
@@ -2077,10 +2119,10 @@
       "spread": "WSH -6.5",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "Arizona's pass defense is the worst in the league, and Washington has a quarterback in Jayden Daniels who can exploit it. The Commanders' offense is average, but against this Cardinals secondary that's enough to move the ball. Arizona is down a quarterback (Beck's back is a question, and Josh Johnson played last week), has lost its top receiver and running back, and was beaten 34-7 by Kansas City. The only reasons for caution are Washington's shortened week after Monday night and the travel. The pass and third-down numbers still lean clearly to Washington. Final injury update: Carson Beck is out (back) and Josh Johnson starts for Arizona.",
-      "final_score": null,
+      "final_score": "WSH 27 - ARI 17",
       "picker": {
         "winner": null,
         "ats": null,
@@ -2214,6 +2256,12 @@
               ]
             ]
           }
+        },
+        "unofficial_grade": {
+          "favorite": "WSH",
+          "line": "WSH -6.5",
+          "result": "HIT",
+          "note": "unofficial: no lock before kickoff"
         }
       }
     },
@@ -2224,10 +2272,10 @@
       "spread": "SEA -1.5",
       "pick": null,
       "why": null,
-      "type": "BASE",
+      "type": null,
       "money_flag": false,
       "summary": "San Francisco has the league's best offense and a quarterback playing at an elite level, and it just beat Minnesota 35-10. Seattle's strength is a top-five pass defense, and Jaxon Smith-Njigba is the most productive receiver on that side, but the Seahawks' run game ranks near the bottom and their offensive line is thin (Nelson doubtful, Cross and Lucas questionable). If Darnold can't go, Drew Lock has been more efficient than Darnold, which narrows the gap. San Francisco's loss of McKivitz at right tackle is the one real structural concern. The matchup still leans San Francisco by one of the bigger margins this week. Final injury update: Brock Purdy is out with an ankle injury and Mac Jones starts; Mike Evans is questionable (Achilles) but expected to play, and Seattle is without guard Quenton Nelson and right tackle Abraham Lucas.",
-      "final_score": null,
+      "final_score": "SEA 17 - SF 20",
       "picker": {
         "winner": null,
         "ats": null,
@@ -2396,6 +2444,12 @@
               ]
             ]
           }
+        },
+        "unofficial_grade": {
+          "favorite": "SEA",
+          "line": "SEA -1.5",
+          "result": "MISS",
+          "note": "unofficial: no lock before kickoff"
         }
       }
     },
@@ -2403,17 +2457,17 @@
       "away": "LV",
       "home": "CLE",
       "kickoff": "Sun Nov 29 7:20 PM CT",
-      "spread": "CLE -6",
-      "pick": null,
-      "why": null,
+      "spread": "CLE -4.5",
+      "pick": "CLE",
+      "why": "LV's only item is its W2-W3 road-dog wins, and there is no LV lean, so it's one item",
       "type": "BASE",
       "money_flag": false,
       "summary": "Neither team is efficient on offense, so this is a game of who gives it away less. Cleveland's offense is below average and its line allows a lot of sacks, but Las Vegas' defense is one of the league's worst against both pass and run and doesn't rush the passer well enough to take advantage. Mendoza has produced some big games as a rookie, but his season numbers are below average, and the Raiders' offense will depend on whether Brock Bowers is healthy. The Browns have the better defense and a small structural edge, but it's close. Final injury update: Denzel Boston is questionable (quad) and considered a long shot to play.",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "CLE",
+        "ats": "LV +4.5",
+        "why": "CLE is a short home favorite with a bottom offense, and LV's passing works well enough to keep it inside the number."
       },
       "details": {
         "scheme": "Cleveland's offense is inefficient (-0.051/play; run -0.135, #31) and its line allows 10.5% sacks, but Las Vegas' defense is 29th (+0.096; pass D +0.163, rush D +0.013) and has little pass rush (6.1%). The key lane is the Browns' protection (-0.368), which a middling Raiders front may not exploit. Mendoza (rookie) is below average so far (-0.091/db), and Bowers is questionable. Sunday final: CLE WR1 Boston is a long shot; CLE protection (-0.362) remains the top lane; LV's DT room is thin (Butler, Hemingway out; Keenan IR). Line CLE -4.5 to -6.",
@@ -2573,16 +2627,16 @@
       "home": "TB",
       "kickoff": "Mon Nov 30 7:15 PM CT",
       "spread": "TB -3",
-      "pick": null,
-      "why": null,
+      "pick": "TB",
+      "why": "It's a coin flip with no lean, and there is no live CAR item, so it's zero items",
       "type": "BASE",
       "money_flag": false,
       "summary": "This is the most even game on the slate. Tampa Bay has the best pass defense in the league, but its offense has been poor, and a line that allows nine percent sacks is a problem against any pass rush. Carolina has the stronger offense on paper, with Bryce Young and Tetairoa McMillan playing well, but the Panthers don't get to the quarterback much and their third-down offense is poor against this kind of defense. Tampa Bay's secondary is banged up (Winfield, Morrison and Parrish all questionable), which could swing it. It's a game that comes down to a few plays.",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "CAR",
+        "ats": "CAR +3",
+        "why": "TB is a short home favorite with a bottom offense, and CAR's offense is functional."
       },
       "details": {
         "scheme": "The closest game on the board (TB +0.022 combined). Tampa Bay's pass defense is the league's best (-0.093) but its offense is 26th, with Mayfield at -0.137/db blended and a line allowing 9.3% sacks. Carolina's offense is above average (+0.034, #10), but its third-down offense is -0.363 against Tampa's defense, and its pass rush is 4.4%, the lowest on the board. Sunday final: still the closest game (TB -0.023); TB secondary thinner (Winfield out, Morrison IR). CAR 3rd down (-0.362) is the top lane. Line holds TB -3.",
@@ -2752,6 +2806,6 @@
       }
     }
   ],
-  "status": "Week 12 early Sunday window finals (Sun Nov 29, 4:45 PM CT). Locked card still PENDING: no lock posted, so pick/why and picker stay null. New finals: NYG 34 - IND 30, NYJ 23 - MIA 12, NO 9 - CIN 19, ATL 14 - MIN 28, TEN 20 - JAX 37, BAL 23 - HOU 26 (OT). Earlier finals: GB 13 - LAR 26, CHI 39 - DET 35, PHI 39 - DAL 38, KC 10 - BUF 13, DEN 5 - PIT 27. Still outstanding: NE@LAC, WSH@ARI, SEA@SF (afternoon), LV@CLE (SNF), CAR@TB (MNF). $ flags: SF -3 dropped (Purdy out, line now SEA -1.5); NE +1.5 dropped (Herbert out, line now NE -3); KC +3 pushed (BUF won by 3).",
+  "status": "Week 12 official lock is the 2 late games only (2 BASE, 0 UPSET; Wed-Fri ungraded). Unofficial Sunday grades vs line favorites (no lock before kickoff): 8-1. Official pending: LV at CLE (SNF, CLE / CLE -4.5; ATS lean LV +4.5) and CAR at TB (MNF, TB / TB -3; ATS lean CAR +3). 4 PM finals: NE 35 - LAC 10 (HIT), WSH 27 - ARI 17 (HIT), SEA 17 - SF 20 (MISS). Earlier unofficial HITs: NO 9 - CIN 19, NYG 34 - IND 30, NYJ 23 - MIA 12, ATL 14 - MIN 28, TEN 20 - JAX 37, BAL 23 - HOU 26 (OT). Wed-Fri off the card: GB 13 - LAR 26, CHI 39 - DET 35, PHI 39 - DAL 38, KC 10 - BUF 13, DEN 5 - PIT 27. $ flags: SF -3 dropped (Purdy out, line flipped to SEA -1.5); NE +1.5 dropped (Herbert out, line flipped to NE -3); KC +3 pushed (BUF won by 3).",
   "byes": []
 }
