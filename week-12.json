@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "generated_at": "2026-11-29T23:42:00-06:00",
+  "generated_at": "2026-11-30T23:32:00-06:00",
   "games": [
     {
       "away": "GB",
@@ -2639,7 +2639,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "This is the most even game on the slate. Tampa Bay has the best pass defense in the league, but its offense has been poor, and a line that allows nine percent sacks is a problem against any pass rush. Carolina has the stronger offense on paper, with Bryce Young and Tetairoa McMillan playing well, but the Panthers don't get to the quarterback much and their third-down offense is poor against this kind of defense. Tampa Bay's secondary is banged up (Winfield, Morrison and Parrish all questionable), which could swing it. It's a game that comes down to a few plays.",
-      "final_score": null,
+      "final_score": "CAR 38 - TB 20",
       "picker": {
         "winner": "CAR",
         "ats": "CAR +3",
@@ -2809,10 +2809,17 @@
               ]
             ]
           }
+        },
+        "official_grade": {
+          "winner": "TB",
+          "winner_result": "MISS",
+          "ats": "CAR +3",
+          "ats_result": "HIT",
+          "note": "official late lock"
         }
       }
     }
   ],
-  "status": "Week 12 official lock is the 2 late games only (2 BASE, 0 UPSET; Wed-Fri ungraded). Official through SNF: 0-1 SU, 1-0 ATS (LV 16 - CLE 13; CLE winner miss, LV +4.5 hit). Official pending: CAR at TB (MNF, TB / TB -3; ATS lean CAR +3). Unofficial Sunday grades vs line favorites (no lock before kickoff): 8-1. Unofficial HITs: NO 9 - CIN 19, NYG 34 - IND 30, NYJ 23 - MIA 12, ATL 14 - MIN 28, TEN 20 - JAX 37, BAL 23 - HOU 26 (OT), NE 35 - LAC 10, WSH 27 - ARI 17. Unofficial MISS: SEA 17 - SF 20. Wed-Fri off the card: GB 13 - LAR 26, CHI 39 - DET 35, PHI 39 - DAL 38, KC 10 - BUF 13, DEN 5 - PIT 27. $ flags: SF -3 dropped (Purdy out, line flipped to SEA -1.5); NE +1.5 dropped (Herbert out, line flipped to NE -3); KC +3 pushed (BUF won by 3).",
+  "status": "Week 12 official lock is the 2 late games only (2 BASE, 0 UPSET; Wed-Fri ungraded). Official Week 12 final: 0-2 SU, 2-0 ATS (LV 16 - CLE 13: CLE winner miss, LV +4.5 hit; CAR 38 - TB 20 on MNF: TB winner miss, CAR +3 hit). Unofficial Sunday grades vs line favorites (no lock before kickoff): 8-1. Unofficial HITs: NO 9 - CIN 19, NYG 34 - IND 30, NYJ 23 - MIA 12, ATL 14 - MIN 28, TEN 20 - JAX 37, BAL 23 - HOU 26 (OT), NE 35 - LAC 10, WSH 27 - ARI 17. Unofficial MISS: SEA 17 - SF 20. Wed-Fri off the card: GB 13 - LAR 26, CHI 39 - DET 35, PHI 39 - DAL 38, KC 10 - BUF 13, DEN 5 - PIT 27. $ flags: SF -3 dropped (Purdy out, line flipped to SEA -1.5); NE +1.5 dropped (Herbert out, line flipped to NE -3); KC +3 pushed (BUF won by 3).",
   "byes": []
 }
