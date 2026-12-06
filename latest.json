@@ -1,6 +1,6 @@
 {
   "week": 13,
-  "generated_at": "2026-12-06T10:12:00-06:00",
+  "generated_at": "2026-12-06T16:50:00-06:00",
   "games": [
     {
       "away": "KC",
@@ -190,7 +190,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Detroit wins and covers -6.5. The Lions have a top-four offense (.136 EPA), and Atlanta's passing game (-.140) is bad enough to sputter even against Detroit's soft secondary, especially with Penix questionable.",
-      "final_score": null,
+      "final_score": "DET 20 - ATL 12",
       "picker": {
         "winner": "DET",
         "ats": "DET -6.5",
@@ -412,7 +412,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Jacksonville wins outright and covers +3. The Jags' run defense (-.148) is elite, so Chicago can't lean on the ground game, and Jacksonville just won by 17 without Parker Washington. Getting points with what looks like the better team is a gift.",
-      "final_score": null,
+      "final_score": "JAX 9 - CHI 27",
       "picker": {
         "winner": "JAX",
         "ats": "JAX +3",
@@ -620,7 +620,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Cincinnati wins, but Cleveland covers +7. Burrow is questionable, and even if he plays, the Bengals' passing runs into a good Browns pass defense (.010). Sanders is stuck throwing for Cleveland, so expect a grind that stays inside a touchdown.",
-      "final_score": null,
+      "final_score": "CIN 10 - CLE 27",
       "picker": {
         "winner": "CIN",
         "ats": "CLE +7",
@@ -772,7 +772,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Washington wins, but Tennessee covers +3.5. The Commanders' offense is dead average (-.002), and that isn't enough to lay points on the road. They should still find enough against a bottom-tier Titans pass defense (.240) to get the win.",
-      "final_score": null,
+      "final_score": "WSH 20 - TEN 27",
       "picker": {
         "winner": "WSH",
         "ats": "TEN +3.5",
@@ -973,7 +973,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Green Bay wins and covers -5.5. Shough is out, so Rattler starts for the Saints, and a backup quarterback with no run game (-.152) is a dog not worth backing.",
-      "final_score": null,
+      "final_score": "GB 33 - NO 20",
       "picker": {
         "winner": "GB",
         "ats": "GB -5.5",
@@ -1167,7 +1167,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "San Francisco wins, but the Giants cover +6.5. Purdy and Mac Jones are both questionable, so nobody knows who's throwing for the Niners. Their structure should still win, but that's too much uncertainty to lay a touchdown.",
-      "final_score": null,
+      "final_score": "SF 33 - NYG 23",
       "picker": {
         "winner": "SF",
         "ats": "SF -6.5",
@@ -1375,7 +1375,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Tampa wins and covers -6. The Chargers have the worst offense in the league (-.129), Herbert is questionable, and a dog can't cover without an offense that works.",
-      "final_score": null,
+      "final_score": "LAC 12 - TB 20",
       "picker": {
         "winner": "TB",
         "ats": "TB -6",
@@ -2780,7 +2780,7 @@
       }
     }
   ],
-  "status": "Week 13 Sunday final report (Dec 6, ~10 AM CT). Saturday lock unchanged (11 BASE, 2 UPSET: CAR, PIT). TNF KC 17 - LAR 10 final (off the card). Byes: BAL, IND, LV, NYJ. $ flag: HOU at PIT (PIT +2.5; Hunter OUT). Tuesday's JAX +3.5 flag dropped (JAX WR1/TE1/RB1 OUT, Williams cleared).",
+  "status": "Week 13 Sunday early grades (Dec 6, ~4:50 PM CT). Official early window (7 games): 5-2 SU, 6-1 ATS. SU HITs: DET 20 - ATL 12, JAX 9 - CHI 27, GB 33 - NO 20, SF 33 - NYG 23, LAC 12 - TB 20. SU MISSes: CIN 10 - CLE 27, WSH 20 - TEN 27. ATS MISS: JAX +3. ATS HITs: DET -6.5, CLE +7, TEN +3.5, GB -5.5, SF -6.5, TB -6. TNF KC 17 - LAR 10 off the card. Afternoon, SNF, and MNF still open. $ flag: HOU at PIT (PIT +2.5; Hunter OUT). Tuesday's JAX +3.5 flag dropped. Byes: BAL, IND, LV, NYJ.",
   "byes": [
     "BAL",
     "IND",
