@@ -1,6 +1,6 @@
 {
   "week": 13,
-  "generated_at": "2026-12-06T10:03:00-06:00",
+  "generated_at": "2026-12-06T10:12:00-06:00",
   "games": [
     {
       "away": "KC",
@@ -1170,7 +1170,7 @@
       "final_score": null,
       "picker": {
         "winner": "SF",
-        "ats": "NYG +6.5",
+        "ats": "SF -6.5",
         "why": "Purdy and Jones are both Q, and the QB situation is still UNKNOWN. SF's structure still wins."
       },
       "details": {
