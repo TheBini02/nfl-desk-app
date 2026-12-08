@@ -1,6 +1,6 @@
 {
   "week": 13,
-  "generated_at": "2026-12-06T23:50:00-06:00",
+  "generated_at": "2026-12-07T23:30:00-06:00",
   "games": [
     {
       "away": "KC",
@@ -2581,7 +2581,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Seattle wins, but Dallas covers +6.5. Dak's offense (.145) against Seattle's defense is strength on strength, and the Seahawks' below-average offense (-.020) isn't built to win by more than a touchdown.",
-      "final_score": null,
+      "final_score": "DAL 10 - SEA 36",
       "picker": {
         "winner": "SEA",
         "ats": "DAL +6.5",
@@ -2780,7 +2780,7 @@
       }
     }
   ],
-  "status": "Week 13 Sunday night grades (Dec 6, ~11:45 PM CT). Official SNF (HOU at PIT): 1-0 SU, 1-0 ATS. Final: HOU 10 - PIT 13. SU HIT (PIT UPSET), ATS HIT (PIT +1.5). $ flag HIT (PIT +2.5). Sunday so far (12 games, TNF off the card): 7-5 SU, 9-3 ATS. Early window 5-2 SU, 6-1 ATS; afternoon 1-3 SU, 2-2 ATS; SNF 1-0 SU, 1-0 ATS. MNF DAL at SEA still open. Byes: BAL, IND, LV, NYJ.",
+  "status": "Week 13 Monday night grades (Dec 7, ~11:30 PM CT). Official MNF (DAL at SEA): 1-0 SU, 0-1 ATS. Final: DAL 10 - SEA 36. SU HIT (SEA), ATS MISS (DAL +6.5). Full week locked card (13 games, TNF off the card): 8-5 SU, 9-4 ATS. Early window 5-2 SU, 6-1 ATS; afternoon 1-3 SU, 2-2 ATS; SNF 1-0 SU, 1-0 ATS; MNF 1-0 SU, 0-1 ATS. Byes: BAL, IND, LV, NYJ.",
   "byes": [
     "BAL",
     "IND",
