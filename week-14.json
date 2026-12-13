@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "generated_at": "2026-12-13T10:07:00-06:00",
+  "generated_at": "2026-12-13T16:36:31-06:00",
   "games": [
     {
       "away": "MIN",
@@ -197,7 +197,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Two top-five offenses, but only one of these teams also brings an elite defense. Kansas City has been the stingiest unit in football and has tightened up further over the last month, while Cincinnati's defense struggles to get off the field on third down. Burrow and Ja'Marr Chase can keep any game close, and whether Tee Higgins plays matters a lot for the Bengals' ceiling. The data leans Kansas City, mostly because the Chiefs can sustain drives and the Bengals can't stop them when it counts.",
-      "final_score": null,
+      "final_score": "KC 20 - CIN 30",
       "picker": {
         "winner": "KC",
         "ats": "KC -2.5",
@@ -329,7 +329,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Expect a defensive, low-scoring game. Atlanta loses Michael Penix Jr. and hands the job to Andy Dalton, who struggled in relief last week, and Cleveland's pass rush is one of the best in the league. The Browns' offense isn't much better: the line gives up sacks and the run game has stalled, so Shedeur Sanders has to make plays to Harold Fannin Jr. The edge sits with Cleveland's defense and home field, and it is a narrow one.",
-      "final_score": null,
+      "final_score": "ATL 13 - CLE 27",
       "picker": {
         "winner": "CLE",
         "ats": "CLE -3",
@@ -496,7 +496,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "This is the second-biggest mismatch on the board. Tennessee's defense has been one of the worst in football all year and has gotten worse lately, and Detroit's passing game is among the league's best. The Lions are dealing with real injury questions, with Jahmyr Gibbs nursing an ankle sprain and Penei Sewell out at right tackle, so the run game and protection may not be at full strength. Even so, Goff, Amon-Ra St. Brown and Jameson Williams against this secondary is a clear tilt toward Detroit.",
-      "final_score": null,
+      "final_score": "TEN 24 - DET 31",
       "picker": {
         "winner": "DET",
         "ats": "DET -10",
@@ -677,7 +677,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Every part of the matchup tilts to Chicago. The Bears get off the field on third down better than almost anyone and get after the quarterback, and Miami has the league's worst-protected passer in Kyle McCord unless Malik Willis is cleared to return. Caleb Williams has a sprained finger but played through it last week, and Rome Odunze has been one of the most efficient receivers in football. The only real question is whether Miami can lean on its run game against a soft Bears run defense long enough to keep the game close.",
-      "final_score": null,
+      "final_score": "CHI 29 - MIA 23",
       "picker": {
         "winner": "CHI",
         "ats": "MIA +15.5",
@@ -844,7 +844,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Denver is the better team, but the data says this is closer than the records suggest. The Broncos keep Bo Nix clean and have been stout on defense over the last month, while the Jets give up too many sacks and struggle to stop the pass. Denver's offense, though, is middle of the pack and stalls on third down, and New York's pass rush is one of the league's best. Expect a grinding game that leans Denver on protection.",
-      "final_score": null,
+      "final_score": "DEN 24 - NYJ 22",
       "picker": {
         "winner": "NYJ",
         "ats": "NYJ +3",
@@ -983,7 +983,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Neither offense has much going for it, so this one probably comes down to the ground game. Indianapolis can run the ball and Philadelphia has struggled to stop the run all year, which is the cleanest edge either team has. The Eagles have the home crowd and DeVonta Smith, but Joe Milton is working behind a line that gives up a lot of sacks. The data rates this as nearly even, with a slight lean to Indianapolis's run game over Philadelphia's home field.",
-      "final_score": null,
+      "final_score": "IND 27 - PHI 0",
       "picker": {
         "winner": "PHI",
         "ats": "PHI -3",
@@ -1178,7 +1178,7 @@
       "type": "UPSET",
       "money_flag": false,
       "summary": "Houston has the better quarterback play and the better receiver in Nico Collins, and Washington has trouble getting pressure. The Texans can't run the ball, though, and they managed just 10 points in Pittsburgh last week. Washington's biggest problem is third down, where it ranks near the bottom of the league, and that is exactly where Houston's pass rush shows up. The lean is Houston, with Daniels' ankle as the swing factor.",
-      "final_score": null,
+      "final_score": "HOU 19 - WSH 22",
       "picker": {
         "winner": "WSH",
         "ats": "WSH +3",
@@ -1345,7 +1345,7 @@
       "type": "BASE",
       "money_flag": true,
       "summary": "Carolina's path is straightforward: hand it to Chuba Hubbard against a run defense that has struggled, the same formula that blew open its win over Tampa Bay. New Orleans is down to Spencer Rattler at quarterback and can't run the ball, which leaves Chris Olave as its only consistent threat. The Panthers' third-down problems on both sides can keep the Saints in it longer than they should be. The run game and the quarterback gap both point to Carolina.",
-      "final_score": null,
+      "final_score": "NO 35 - CAR 52",
       "picker": {
         "winner": "CAR",
         "ats": "CAR -5.5",
@@ -1519,7 +1519,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Two 4-8 teams, and neither has a reliable offense. Baltimore is without Lamar Jackson, so Jacoby Brissett and Zay Flowers have to carry the passing game, while Tampa Bay's offense has sputtered all year behind a line that gives up sacks. Over the full season the Bucs' defense is the best unit on the field, especially on third down, but it has been gashed over the last month. The data leans narrowly to Tampa Bay, which runs against home field and the market. It's close to a coin flip.",
-      "final_score": null,
+      "final_score": "TB 33 - BAL 32",
       "picker": {
         "winner": "TB",
         "ats": "TB +2.5",
@@ -2498,7 +2498,7 @@
       }
     }
   ],
-  "status": "Week 14 Sunday final report (Dec 13, ~10 AM CT). Saturday lock unchanged (13 BASE, 1 UPSET: WSH). TNF MIN 10 - NE 9 final (off the card). Byes: ARI, DAL. $ flags kept: NO at CAR (CAR -5.5), BUF at GB (BUF -2.5); none added or dropped. Line moves: DET -10 → -9.5 (Gibbs expected inactive), CHI -15.5 → -16.5 (Swift not expected to play). Summaries are the Tuesday preview takes (no Week 14 Writer takes posted).",
+  "status": "Week 14 Sunday early-window grades (Dec 13, ~4:40 PM CT). Early window (9 games) final. Official locked card, early window: 6-3 SU, 6-3 ATS. Locked SU misses: KC (CIN 30-20), PHI (IND 27-0), BAL (TB 33-32). ATS misses: KC -2.5, DET -10 (DET won by 7), PHI -3. $ flag NO at CAR: CAR -5.5 hit (CAR 52-35). Locked SU picks DEN and BAL differ from the confirmed card's NYJ and TB; on the confirmed card NYJ missed SU and TB hit SU, also 6-3 SU, 6-3 ATS. Afternoon (LAC at LV, LAR at SF, NYG at SEA), SNF BUF at GB and MNF PIT at JAX still to play. TNF MIN 10 - NE 9 off the card. Byes: ARI, DAL.",
   "byes": [
     "ARI",
     "DAL"
