@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "generated_at": "2026-12-13T19:38:00-06:00",
+  "generated_at": "2026-12-13T23:50:00-06:00",
   "games": [
     {
       "away": "MIN",
@@ -2201,7 +2201,7 @@
       "type": "BASE",
       "money_flag": true,
       "summary": "Buffalo has the more complete team and a clear advantage in the trenches on the ground: the league's most efficient run game against a Packers run defense that has been below average. Green Bay can't run the ball at all, so everything falls on Jordan Love and his receivers against a Bills defense that is excellent on third down. The Packers have been sluggish on offense over the last month, even with last week's win over New Orleans. Lambeau in December is the equalizer, but the data leans Buffalo.",
-      "final_score": null,
+      "final_score": "BUF 40 - GB 37",
       "picker": {
         "winner": "BUF",
         "ats": "BUF -2.5",
@@ -2498,7 +2498,7 @@
       }
     }
   ],
-  "status": "Week 14 Sunday afternoon grades (Dec 13, ~7:38 PM CT). Afternoon window (3 games) final. Locked card, afternoon window: 2-1 SU, 2-1 ATS. SU miss: LV (LAC 41-18). ATS miss: LV -3. SF won 27-12 and SF -5.5 covered; SEA won 38-10 and SEA -9.5 covered. Locked card through Sunday afternoon (12 games): 8-4 SU, 8-4 ATS. Confirmed card matches the lock on all three afternoon games. SNF BUF at GB and MNF PIT at JAX still to play. TNF MIN 10 - NE 9 off the card. Byes: ARI, DAL.",
+  "status": "Week 14 Sunday night grades (Dec 13, ~11:50 PM CT). SNF BUF at GB final: BUF 40 - GB 37. Locked card, SNF: 1-0 SU, 1-0 ATS. BUF won by 3, so BUF hit straight up and BUF -2.5 covered. $ flag HIT (BUF -2.5). Confirmed card matches the lock on SNF. Locked card through Sunday night (13 games): 9-4 SU, 9-4 ATS. Early window 6-3 SU, 6-3 ATS; afternoon 2-1 SU, 2-1 ATS; SNF 1-0 SU, 1-0 ATS. MNF PIT at JAX still to play. TNF MIN 10 - NE 9 off the card. Byes: ARI, DAL.",
   "byes": [
     "ARI",
     "DAL"
