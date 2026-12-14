@@ -1,6 +1,6 @@
 {
   "week": 14,
-  "generated_at": "2026-12-13T16:36:31-06:00",
+  "generated_at": "2026-12-13T19:38:00-06:00",
   "games": [
     {
       "away": "MIN",
@@ -1686,7 +1686,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "This matchup is mostly about the Chargers' protection problem. Herbert has been sacked more often than any quarterback in football and has struggled all season, and even a middling Raiders front should get home. Las Vegas has its own issues with a rookie quarterback and a run game that has gone nowhere, so a lot depends on Brock Bowers' ankle. The data leans Las Vegas, but neither offense inspires much confidence.",
-      "final_score": null,
+      "final_score": "LAC 41 - LV 18",
       "picker": {
         "winner": "LV",
         "ats": "LV -3",
@@ -1846,7 +1846,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "The best offense in football against the defense that is built to slow it down. Purdy has been close to flawless lately, and with Mike Evans and George Kittle the 49ers create mismatches everywhere, but the Rams get off the field on third down better than anyone. The Rams' receiving corps is thin without Davante Adams, which puts more on Blake Corum and the run game. San Francisco is the better team at home, but this should be tighter than its 11-1 record suggests.",
-      "final_score": null,
+      "final_score": "LAR 12 - SF 27",
       "picker": {
         "winner": "SF",
         "ats": "SF -5.5",
@@ -2034,7 +2034,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Seattle's defense is the story. It ranks among the league's best against both the pass and the run and is especially tough on third down, which is where a Giants offense without much explosiveness tends to stall. Jaxon Smith-Njigba is one of the most efficient receivers in football and gives Seattle a reliable answer on money downs. The Giants have hung around all season with J.J. McCarthy, but the data clearly leans Seattle at home.",
-      "final_score": null,
+      "final_score": "NYG 10 - SEA 38",
       "picker": {
         "winner": "SEA",
         "ats": "SEA -9.5",
@@ -2498,7 +2498,7 @@
       }
     }
   ],
-  "status": "Week 14 Sunday early-window grades (Dec 13, ~4:40 PM CT). Early window (9 games) final. Official locked card, early window: 6-3 SU, 6-3 ATS. Locked SU misses: KC (CIN 30-20), PHI (IND 27-0), BAL (TB 33-32). ATS misses: KC -2.5, DET -10 (DET won by 7), PHI -3. $ flag NO at CAR: CAR -5.5 hit (CAR 52-35). Locked SU picks DEN and BAL differ from the confirmed card's NYJ and TB; on the confirmed card NYJ missed SU and TB hit SU, also 6-3 SU, 6-3 ATS. Afternoon (LAC at LV, LAR at SF, NYG at SEA), SNF BUF at GB and MNF PIT at JAX still to play. TNF MIN 10 - NE 9 off the card. Byes: ARI, DAL.",
+  "status": "Week 14 Sunday afternoon grades (Dec 13, ~7:38 PM CT). Afternoon window (3 games) final. Locked card, afternoon window: 2-1 SU, 2-1 ATS. SU miss: LV (LAC 41-18). ATS miss: LV -3. SF won 27-12 and SF -5.5 covered; SEA won 38-10 and SEA -9.5 covered. Locked card through Sunday afternoon (12 games): 8-4 SU, 8-4 ATS. Confirmed card matches the lock on all three afternoon games. SNF BUF at GB and MNF PIT at JAX still to play. TNF MIN 10 - NE 9 off the card. Byes: ARI, DAL.",
   "byes": [
     "ARI",
     "DAL"
