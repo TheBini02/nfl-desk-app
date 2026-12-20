@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "generated_at": "2026-12-20T10:05:00-06:00",
+  "generated_at": "2026-12-20T16:38:00-06:00",
   "games": [
     {
       "away": "SF",
@@ -649,7 +649,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Miami is 1-12, and its offense has gotten worse over the last month, with Kyle McCord under pressure behind a line that leaks sacks. Green Bay's passing game should find room against one of the league's worst pass defenses. The catch is that the Packers can't run, they just lost Tucker Kraft for the year, and their defense has been giving up points lately. Green Bay should win at home; whether the Packers can pull away by two touchdowns is less certain.",
-      "final_score": null,
+      "final_score": "MIA 7 - GB 28",
       "picker": {
         "winner": null,
         "ats": null,
@@ -908,7 +908,7 @@
       "type": "BASE",
       "money_flag": true,
       "summary": "This is a matchup of two bad teams, and the line is roughly a pick'em. Tennessee's pass defense is the worst in the league and has gotten worse, which suits a Colts offense that has looked better with Anthony Richardson, including a 27-0 win in Philadelphia last week. Losing Sauce Gardner hurts Indy against an improving Cam Ward and Carnell Tate. The data leans Indianapolis by a small margin, mostly on the passing matchup.",
-      "final_score": null,
+      "final_score": "IND 14 - TEN 20",
       "picker": {
         "winner": null,
         "ats": null,
@@ -1125,7 +1125,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "The data slightly favors the road team here. Cleveland's defense has been strong for a month and its pass rush lines up well against a Giants line that gives up sacks, while New York's defense just got run over in Seattle. The Browns have their own protection problems, and two of their skill players are in concussion protocol, so this isn't a clean edge. Expect a low-scoring game that comes down to which quarterback stays upright. It is close to a coin flip, with a slight lean to Cleveland.",
-      "final_score": null,
+      "final_score": "CLE 13 - NYG 21",
       "picker": {
         "winner": null,
         "ats": null,
@@ -1335,7 +1335,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Neither offense has much going for it, so this one should be decided by Pittsburgh's defense. The Steelers stop the run as well as anyone, which takes away Baltimore's best weapon, and the Ravens have struggled on third down all season. Pittsburgh's offense has been the worst in the league over the last month, though, and it is coming off a Monday night loss in Jacksonville. Expect a low-scoring game that leans Pittsburgh at home by a small margin.",
-      "final_score": null,
+      "final_score": "BAL 13 - PIT 13 (OT)",
       "picker": {
         "winner": null,
         "ats": null,
@@ -1552,7 +1552,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Tampa Bay has the better season-long profile, especially on defense on third down, and New Orleans can't run the ball. The Saints just gave up 52 points, and Tyler Shough is out again. The caution flag is Tampa's own defense, which has been bad over the last month, and the Bucs' line gives up sacks against a decent Saints pass rush. Baker Mayfield threw four touchdowns last week. Tampa should win at home, but it is not a game to expect a blowout.",
-      "final_score": null,
+      "final_score": "NO 32 - TB 20",
       "picker": {
         "winner": null,
         "ats": null,
@@ -1762,7 +1762,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Washington is the better team, but not by much. Atlanta can't throw the ball well with Andy Dalton, and the Commanders' run defense should keep Bijan Robinson in check. Washington doesn't get after the quarterback, though, so Dalton will have time, and Drake London has been one of the league's more efficient receivers. Washington's best path is Daniels and the run game, which carried it past Houston last week. The lean is Washington at home by a small margin.",
-      "final_score": null,
+      "final_score": "ATL 22 - WSH 21",
       "picker": {
         "winner": null,
         "ats": null,
@@ -2007,7 +2007,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "This is the closest game on the board by the numbers. Cincinnati's passing game is elite and should have time against Carolina's weak pass rush. Carolina's offense has been the hottest in football for a month, led by Chuba Hubbard and the league's best run game, and the Bengals have trouble getting off the field on third down. A shootout is the expected script (55.5 total). The data has these teams almost dead even, so the home underdog getting points has a real case.",
-      "final_score": null,
+      "final_score": "CIN 20 - CAR 45",
       "picker": {
         "winner": null,
         "ats": null,
@@ -2182,7 +2182,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Everything here depends on Trevor Lawrence. With him, Jacksonville has the better defense, the better passing game and a run defense that should make Houston one-dimensional, so the Jaguars would have a strong case as a road underdog. Without him, it's Quinn Ewers in his first real action, on a short week, against one of the league's better pass rushes. Houston's offensive line has three tackles questionable, which matters too. Hold off until Lawrence's status is clear.",
-      "final_score": null,
+      "final_score": "JAX 16 - HOU 10",
       "picker": {
         "winner": null,
         "ats": null,
@@ -3370,6 +3370,6 @@
       }
     }
   ],
-  "status": "Week 15 Sunday final report (ESPN Dec 20 10:00 AM CT); Thu/Sat finals filled (SF 31-21, SEA 25-17, BUF 34-28); pick/why null until Pool locks; $ flags on LAR -3.5 vs DAL and IND +1.5 at TEN.",
+  "status": "Week 15 Sunday early grades (ESPN Dec 20 ~4:40 PM CT): early finals filled (GB 28-MIA 7, TEN 20-IND 14, NYG 21-CLE 13, BAL 13-PIT 13 OT, NO 32-TB 20, ATL 22-WSH 21, CAR 45-CIN 20, JAX 16-HOU 10). Thu/Sat finals unchanged. pick/why still null \u2014 Pool/Picker have not locked the Week 15 card, so no hit/miss grades. $ flags: IND +1.5 at TEN did not cover (IND lost 20-14); LAR -3.5 vs DAL still in progress.",
   "byes": []
 }
