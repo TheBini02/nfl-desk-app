@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "generated_at": "2026-12-20T19:45:00-06:00",
+  "generated_at": "2026-12-20T23:50:00-06:00",
   "games": [
     {
       "away": "SF",
@@ -2980,7 +2980,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Minnesota wins, but Detroit covers +4.5. The Vikings' top-ranked defense (−.087) at home gives Cousins the edge against a soft Lions defense (.059), yet 4.5 is too many points to hand the league's second-best offense (.128) in a division game.",
-      "final_score": null,
+      "final_score": "DET 27 - MIN 24",
       "picker": {
         "winner": "MIN",
         "ats": "DET +4.5",
@@ -3370,6 +3370,6 @@
       }
     }
   ],
-  "status": "Week 15 Sunday afternoon slot (ESPN Dec 20 ~7:45 PM CT): afternoon finals filled — NYJ 35 - ARI 14, DEN 31 - LV 30, DAL 23 - LAR 30. Afternoon games were not on Pool lock (official lock remains SNF DET@MIN MIN BASE and MNF NE@KC KC BASE only), so pick stays null and there is no official afternoon grade. Against Picker confirmed card: NYJ winner hit and ARI +5.5 missed (NYJ won by 21); DEN winner hit and DEN -7 missed (DEN won by 1); LAR winner hit and LAR -3.5 hit (LAR won by 7). Afternoon 3-0 SU, 1-2 ATS vs Picker card. $ flag LAR -3.5 vs DAL covered (LAR won 30-23). SNF DET@MIN still in progress; MNF NE@KC Monday.",
+  "status": "Week 15 Sunday night grades (Dec 20, ~11:50 PM CT). SNF DET at MIN final: DET 27 - MIN 24. Locked card, SNF: 0-1 SU, 0-1 ATS. Pool locked MIN to win; Detroit won by 3, so MIN missed straight up and MIN -3.5 did not cover (DET +3.5 covered). Picker confirmed card on SNF: winner MIN missed; ATS DET +4.5 hit. Official lock through Sunday night is only SNF and MNF: 0-1 SU, 0-1 ATS, with MNF NE at KC still Monday. Earlier Sunday games were not on the Pool lock. Against Picker's confirmed Sunday card through SNF: 4-7-1 SU, 3-8-1 ATS (early 1-6-1 SU and 1-6-1 ATS; afternoon 3-0 SU and 1-2 ATS; SNF 0-1 SU and 1-0 ATS; BAL-PIT OT tie counted as neither). MNF NE at KC Monday.",
   "byes": []
 }
