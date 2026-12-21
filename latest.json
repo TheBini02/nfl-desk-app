@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "generated_at": "2026-12-20T16:50:00-06:00",
+  "generated_at": "2026-12-20T19:45:00-06:00",
   "games": [
     {
       "away": "SF",
@@ -2413,7 +2413,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "New York wins, but Arizona covers +5.5. The Cardinals' pass defense (.239) is the worst in the league, so the Jets should find enough to leave with a win. Still, a flat .001 offense and a soft .059 defense have no business laying 5.5 on the road.",
-      "final_score": null,
+      "final_score": "NYJ 35 - ARI 14",
       "picker": {
         "winner": "NYJ",
         "ats": "ARI +5.5",
@@ -2609,7 +2609,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Denver wins and covers −7. Vegas can't run (−.145), forcing Mendoza to throw into a solid Broncos pass defense (.000), and a Raiders secondary (.182) that just gave up 41 at home to the Chargers isn't holding up.",
-      "final_score": null,
+      "final_score": "DEN 31 - LV 30",
       "picker": {
         "winner": "DEN",
         "ats": "DEN -7",
@@ -2777,7 +2777,7 @@
       "type": "BASE",
       "money_flag": true,
       "summary": "The Rams win and cover −3.5. Los Angeles' defense (−.050) can slow Dallas at home much like Seattle did, and even with Davante Adams and Puka Nacua on IR, the Rams can run right at the league's dead-last defense (.136).",
-      "final_score": null,
+      "final_score": "DAL 23 - LAR 30",
       "picker": {
         "winner": "LAR",
         "ats": "LAR -3.5",
@@ -3370,6 +3370,6 @@
       }
     }
   ],
-  "status": "Week 15 Sunday early slot (ESPN Dec 20 ~4:40 PM CT): early finals filled. Pool missed the noon lock; Saturday and early games were not locked and stay pick null. Official lock is SNF DET@MIN MIN BASE and MNF NE@KC KC BASE only (Pool, 3:51 PM CT). Picker confirmed the 13-game winner+ATS card at 10:04 AM CT; picker objects and Writer summaries filled for those 13. $ flag IND +1.5 at TEN did not cover (IND lost 20-14); LAR -3.5 vs DAL still open.",
+  "status": "Week 15 Sunday afternoon slot (ESPN Dec 20 ~7:45 PM CT): afternoon finals filled — NYJ 35 - ARI 14, DEN 31 - LV 30, DAL 23 - LAR 30. Afternoon games were not on Pool lock (official lock remains SNF DET@MIN MIN BASE and MNF NE@KC KC BASE only), so pick stays null and there is no official afternoon grade. Against Picker confirmed card: NYJ winner hit and ARI +5.5 missed (NYJ won by 21); DEN winner hit and DEN -7 missed (DEN won by 1); LAR winner hit and LAR -3.5 hit (LAR won by 7). Afternoon 3-0 SU, 1-2 ATS vs Picker card. $ flag LAR -3.5 vs DAL covered (LAR won 30-23). SNF DET@MIN still in progress; MNF NE@KC Monday.",
   "byes": []
 }
