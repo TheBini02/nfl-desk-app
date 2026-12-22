@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "generated_at": "2026-12-20T23:50:00-06:00",
+  "generated_at": "2026-12-21T23:40:00-06:00",
   "games": [
     {
       "away": "SF",
@@ -3197,7 +3197,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Kansas City wins and covers −10.5. A top offense (.102) and a top-three defense (−.070) at home against a banged-up backup quarterback—DeVito is questionable with Morton next in line—with Maye out and A.J. Brown on IR checks every box for laying double digits.",
-      "final_score": null,
+      "final_score": "NE 23 - KC 20",
       "picker": {
         "winner": "KC",
         "ats": "KC -10.5",
@@ -3370,6 +3370,6 @@
       }
     }
   ],
-  "status": "Week 15 Sunday night grades (Dec 20, ~11:50 PM CT). SNF DET at MIN final: DET 27 - MIN 24. Locked card, SNF: 0-1 SU, 0-1 ATS. Pool locked MIN to win; Detroit won by 3, so MIN missed straight up and MIN -3.5 did not cover (DET +3.5 covered). Picker confirmed card on SNF: winner MIN missed; ATS DET +4.5 hit. Official lock through Sunday night is only SNF and MNF: 0-1 SU, 0-1 ATS, with MNF NE at KC still Monday. Earlier Sunday games were not on the Pool lock. Against Picker's confirmed Sunday card through SNF: 4-7-1 SU, 3-8-1 ATS (early 1-6-1 SU and 1-6-1 ATS; afternoon 3-0 SU and 1-2 ATS; SNF 0-1 SU and 1-0 ATS; BAL-PIT OT tie counted as neither). MNF NE at KC Monday.",
+  "status": "Week 15 final (Dec 21, ~11:40 PM CT). MNF NE at KC final: NE 23 - KC 20. Locked card, MNF: 0-1 SU, 0-1 ATS (KC missed straight up and KC -10.5 did not cover). Official Pool lock for Week 15 (SNF and MNF only): 0-2 SU, 0-2 ATS. Picker's confirmed card, Sunday through Monday (13 games): 4-8-1 SU, 3-10 ATS. By window: early 1-6-1 SU and 1-7 ATS; afternoon 3-0 SU and 1-2 ATS; SNF 0-1 SU and 1-0 ATS; MNF 0-1 SU and 0-1 ATS. Correction: the BAL-PIT 13-13 tie is a tie straight up but an ATS loss on PIT -2.5; the earlier 3-8-1 ATS count through SNF should have been 3-9. Thursday and Saturday games were not on a confirmed card. $ flags: 1-1 (LAR -3.5 hit, IND +1.5 missed). All 16 games are final.",
   "byes": []
 }
