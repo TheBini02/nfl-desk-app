@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "generated_at": "2026-12-24T09:05:00-06:00",
+  "generated_at": "2026-12-26T18:28:13-06:00",
   "games": [
     {
       "away": "HOU",
@@ -12,7 +12,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Christmas Eve opens with the second-biggest gap on the board. Philadelphia's season has bottomed out at quarterback: Jalen Hurts is on IR, Joe Milton III is doubtful with an ankle injury on a short week, and Tanner McKee is in line to start behind a line allowing sacks on 9.1% of dropbacks. Houston brings the fourth-best pass rush in the league and an above-average passing game that should feast on Philadelphia's 27th-ranked pass defense and 28th-ranked third-down unit. The Texans cannot run the ball consistently, ranking dead last in rush EPA, and their injury report carries questionable tags for Will Anderson Jr., Derek Stingley Jr., and Tank Dell. Even with those health checks, Houston is the cleaner side in every phase that moves the scoreboard, while the 7-point road line already prices in Philadelphia's quarterback crisis.",
-      "final_score": null,
+      "final_score": "HOU 17 - PHI 13",
       "picker": {
         "winner": null,
         "ats": null,
@@ -216,7 +216,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "This Christmas Day opener at Soldier Field is tighter than the standings suggest. Chicago is 11-3 largely because it owns money downs on both sides of the ball, ranking fourth offensively and third defensively on third down, and Caleb Williams faces a Green Bay unit that sits 25th there. Green Bay brings the sixth-ranked passing attack with Jordan Love, though, and Chicago's secondary is banged up entering Friday with Kyler Gordon, Cam Lewis, and Elijah Hicks all doubtful. If Josh Jacobs shakes off his illness, Green Bay can also test a Bears run defense that sits 26th in EPA allowed. Chicago deserves to be favored at home, but the thin margin in early-down passing and Chicago's secondary injuries keep Green Bay right inside the 3.5-point number.",
-      "final_score": null,
+      "final_score": "GB 19 - CHI 21",
       "picker": {
         "winner": null,
         "ats": null,
@@ -427,7 +427,7 @@
       "type": "BASE",
       "money_flag": true,
       "summary": "On paper this looks like a heavyweight 12-2 versus 11-3 showdown at Mile High, and the market treats it like one with Buffalo laying just a field goal. Under the hood, Buffalo is the far more complete offensive team. Josh Allen leads the second-ranked passing game and fifth-ranked ground attack, and Buffalo's third-down efficiency sits near the top of the league. Denver keeps Bo Nix upright better than almost anyone, allowing sacks on just 3.8% of dropbacks, and its defense is solid across the board. The problem for Denver is sustaining drives: the Broncos rank 31st in third-down EPA, and Buffalo's defense is eighth on money downs. Unless Denver's defensive front disrupts Allen without blitzing and Mike McGlinchey is healthy at tackle, Buffalo's offensive ceiling makes -3 look short.",
-      "final_score": null,
+      "final_score": "BUF 24 - DEN 20",
       "picker": {
         "winner": null,
         "ats": null,
@@ -610,7 +610,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "The season-long numbers barely separate these division rivals, leaning slightly toward Los Angeles because of its second-ranked rushing offense and league-best third-down defense. Context matters heavily here, though: both Puka Nacua and Davante Adams are on injured reserve, leaving Matthew Stafford throwing to Konata Mumpfield and secondary options against Seattle's fifth-ranked pass defense and third-ranked pass rush. Seattle has its own questions with Zach Charbonnet in concussion protocol and a pass protection unit that ranks 27th, though the Rams generate sacks at the 28th-lowest rate in football. Expect a physical, lower-scoring game matching the 40.5 total, where Seattle's defensive front and healthier receiver room justify being favored at Lumen Field even if the raw full-season EPA gap says coin flip.",
-      "final_score": null,
+      "final_score": "LAR 13 - SEA 20",
       "picker": {
         "winner": null,
         "ats": null,
@@ -780,17 +780,17 @@
       "away": "CIN",
       "home": "IND",
       "kickoff": "Sat Dec 26 3:30 PM CT",
-      "spread": "CIN -7.5",
-      "pick": null,
-      "why": null,
+      "spread": "CIN -9.5",
+      "pick": "CIN",
+      "why": "Burrow and Chase active vs IND .020 D and stale IND offense; no upset items",
       "type": "BASE",
       "money_flag": false,
-      "summary": "Saturday's opener in Indianapolis is a classic passing-ceiling mismatch. Joe Burrow and Ja'Marr Chase pilot the fourth-most efficient passing offense in football, and Indianapolis enters with defensive tackle Grover Stewart and linebacker CJ Allen both doubtful, which weakens the middle of an already 27th-ranked run defense. The Colts' path to keeping pace inside a 53.5 total is leaning on Jonathan Taylor and Anthony Richardson's legs against a Cincinnati defense that ranks 31st on third down. Even if Indianapolis moves the ball on the ground, asking the league's 32nd-ranked passing attack to trade touchdowns with Burrow for four quarters is a steep hill. Cincinnati -7 fits the structural gap cleanly.",
+      "summary": "Cincinnati wins, but Indianapolis covers +9.5. Burrow and Chase should do enough against an average Colts defense (.020 EPA) to leave with a win, yet a Bengals defense (.037) that just surrendered 45 points—paired with a weak run game (−.062)—has no business laying 9.5 on the road.",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "CIN",
+        "ats": "IND +9.5",
+        "why": "Burrow and Chase win it against IND's .020 D, but CIN's .037 D just gave up 45 and can't run (−.062) — too soft to lay −9.5 on the road."
       },
       "details": {
         "scheme": "Cincinnati's #4 passing offense (+0.174) and #7 overall offense (+0.097) create a +0.169 combined gap against Indianapolis's #32 passing offense (-0.161; Anthony Richardson -0.031/db, n=103, shrunk) and #27 rush defense (+0.004). Indianapolis's counter-lane is the ground game: IND ranks #8 rushing (+0.019) against Cincinnati's #19 rush defense (-0.021) and #31 third-down defense (+0.198).",
@@ -985,16 +985,16 @@
       "home": "MIN",
       "kickoff": "Sat Dec 26 7:00 PM CT",
       "spread": "MIN -7",
-      "pick": null,
-      "why": null,
+      "pick": "MIN",
+      "why": "Scout −7, MIN #2 D (−.079), and Team File MIN-Cousins item; WSH home-dog item doesn't travel",
       "type": "BASE",
       "money_flag": false,
-      "summary": "Minnesota's defense is built to make life miserable for opposing quarterbacks indoors, leading the NFL in both pass EPA allowed and sack rate at 10.2%. Jayden Daniels and a Washington offense that sits 25th on third down walk into a harsh environment without Treylon Burks and with a negative protection projection. On the other side, Washington's pass rush ranks dead last in the league at 4.6%, which should let Kirk Cousins operate cleanly to Justin Jefferson even though Minnesota's offense has been sluggish all season at 27th overall. The catch with laying seven points is that Minnesota's offense rarely blows teams out, and Washington's seventh-ranked run defense can limit Jordan Mason. Minnesota has the clear defensive edge to win, while the 7-point spread demands Cousins capitalize on clean pockets.",
+      "summary": "Minnesota wins and covers −7. The Vikings' second-ranked defense (−.079, #1 against the pass) at home should swallow Washington's flat .001 offense, while Cousins gets to attack a soft Commanders secondary (.084).",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "MIN",
+        "ats": "MIN −7",
+        "why": "MIN's #2 D (−.079, #1 pass D) at home swallows WSH's flat .001 offense, and Cousins gets WSH's soft .084 pass D."
       },
       "details": {
         "scheme": "Minnesota's #4 overall defense (-0.072/play) is the defining unit: #1 pass defense (-0.096), #1 pass rush (10.2% sack rate), and #5 third-down defense (-0.198). That directly attacks Washington's #20 passing offense (+0.022) and #25 third-down offense (-0.116), producing a -0.343 protection edge and -0.281 third-down edge for Washington. The brake on Minnesota is its own #27 offense (-0.063/play; Kirk Cousins +0.059/db across LV+MIN, shrunk) facing Washington's #7 rush defense (-0.068), though Washington's #32 pass rush (4.6% sack rate) gives Cousins clean pockets.",
@@ -1210,16 +1210,16 @@
       "home": "ATL",
       "kickoff": "Sun Dec 27 12:00 PM CT",
       "spread": "TB -3",
-      "pick": null,
-      "why": null,
+      "pick": "TB",
+      "why": "Scout −3 vs ATL 3rd QB Daniel Jones and London OUT against TB top-7 D (−.031); no upset items",
       "type": "BASE",
       "money_flag": false,
-      "summary": "Neither NFC South offense has moved the ball through the air this year, with Tampa Bay ranking 29th in passing EPA and Atlanta 31st. The separation comes on the other side of the ball: Tampa Bay's defense is legitimately good, ranking fourth against the pass and seventh on third down, while Atlanta sits 23rd defensively and 25th against the pass. Injury news will swing this one by Sunday. Atlanta has both Drake London (concussion) and Bijan Robinson (knee) listed as questionable, and without either weapon Andy Dalton has very little margin against Tampa Bay's secondary. Tampa Bay also has major names on the report in Tristan Wirfs, Antoine Winfield Jr., and Bucky Irving. If Atlanta's skill stars are limited or out, Tampa Bay's defense makes -3 a fair road number.",
+      "summary": "Tampa wins and covers −3. Atlanta just promoted Daniel Jones off the practice squad to start over Dalton and lost Drake London to a concussion, which is a brutal spot against Tampa's top-seven defense (−.031).",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "TB",
+        "ats": "TB −3",
+        "why": "ATL is starting practice-squad QB Daniel Jones with Drake London OUT against TB's top-7 defense (−.031)."
       },
       "details": {
         "scheme": "Tampa Bay holds a +0.128 combined gap driven by its #7 overall defense (-0.041/play; #4 pass D -0.053, #7 third-down D -0.181) against Atlanta's #28 offense (-0.070/play; #31 pass O -0.121, #29 third-down O -0.142). Both offenses struggle through the air (TB #29 pass O -0.089; ATL #31), while both can run moderately well (TB #9, ATL #11). Atlanta's biggest edge is pass protection (#9, 5.4% sacks allowed vs TB's #25 sack rate 5.4%), whereas TB's #28 protection (9.0% sacks allowed) faces ATL's #27 pass rush (5.3%).",
@@ -1407,16 +1407,16 @@
       "home": "MIA",
       "kickoff": "Sun Dec 27 12:00 PM CT",
       "spread": "LAC -4.5",
-      "pick": null,
-      "why": null,
+      "pick": "LAC",
+      "why": "Scout −4.5 with Herbert/McConkey active vs MIA bottom-5 pass D (.177); Tape no lean, no upset items",
       "type": "BASE",
       "money_flag": true,
-      "summary": "This is the ugliest efficiency matchup of Week 16, pairing the 32nd-ranked Chargers offense against the 31st-ranked Dolphins offense, with both offensive lines surrendering sacks on over 9% of dropbacks. Neither defense stops much either, though both pass rushes sit in the bottom ten, which might give Justin Herbert and Malik Willis slightly more breathing room than usual. What stands out is the point spread: Los Angeles is 2-12 and laying 4.5 points on the road across the country. Miami got Malik Willis back last week, and the adjusted numbers actually lean slightly to the Dolphins at home. Miami's running back room is banged up with Ollie Gordon II and Jaylen Wright questionable, so this isn't a vote of confidence in Miami's roster—just a recognition that a 2-12 team with the league's worst offense has no business laying 4.5 on the road.",
+      "summary": "Los Angeles wins, but Miami covers +4.5. The Dolphins' bottom-five pass defense (.177) gives Herbert enough room to escape with a victory, but the league's worst offense (−.098) and a soft defense (.052) shouldn't be laying 4.5 on the road against Willis.",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "LAC",
+        "ats": "MIA +4.5",
+        "why": "MIA's bottom-5 pass D (.177) lets LAC escape with a win, but the league's worst offense (−.098) and a soft .052 D have no business laying −4.5 on the road against starter Willis."
       },
       "details": {
         "scheme": "Bottom-of-the-league offensive matchup: Los Angeles ranks #32 overall (-0.118/play; #30 pass O, #30 rush O, #32 sacks allowed at 9.8%), while Miami ranks #31 overall (-0.094/play; #28 pass O, #26 rush O, #30 sacks allowed at 9.2%). Defensively both are bottom-seven (LAC #26, MIA #28). With Malik Willis back in Week 15 (-0.024/db, n=280, shrunk), Miami's adjusted pass offense edges slightly ahead, giving Miami a +0.026 combined lean at home.",
@@ -1597,16 +1597,16 @@
       "home": "NO",
       "kickoff": "Sun Dec 27 12:00 PM CT",
       "spread": "NO -6.5",
-      "pick": null,
-      "why": null,
+      "pick": "NO",
+      "why": "Scout −6.5 and NO D (.059) vs ARI league-worst pass D (.255); Shough OUT alone isn't two upset items",
       "type": "BASE",
       "money_flag": false,
-      "summary": "Both teams sit at 4-10, yet the underlying profile tilts sharply toward New Orleans in the Superdome. Arizona's defense ranks dead last in football against the pass and dead last on third down, and its offense also ranks 32nd on third down. Now the Cardinals are dealing with a decimated offensive line—center Hjalte Froholdt and tackle Jayden Williams are out, with Isaac Seumalo questionable—while Carson Beck tries to move the ball after a rough -0.301 EPA per dropback start to his sample. Spencer Rattler has been steady enough in relief of Tyler Shough to attack a secondary this porous, especially with Chris Olave healthy. Arizona's eighth-ranked run defense should keep Travis Etienne Jr. in check, which is the only thing keeping New Orleans -6 from looking even wider.",
+      "summary": "New Orleans wins and covers −6.5. Arizona drags the league's worst pass defense (.255) on the road with Beck returning at quarterback, while Rattler's Saints offense is coming off back-to-back 35- and 32-point outbursts.",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "NO",
+        "ats": "NO −6.5",
+        "why": "Applying my Week 15 lesson: no road points with ARI's league-worst pass D (.255) and a stale QB (Beck) against Rattler's NO offense coming off 35 and 32 points."
       },
       "details": {
         "scheme": "New Orleans holds a +0.108 combined gap driven by passing and third-down dominance over Arizona's #32 pass defense (+0.229) and #32 third-down defense (+0.265). Spencer Rattler (+0.031/db, n=113, shrunk) gets a +0.162 pass edge and +0.312 third-down edge at home. Arizona's offense is #26 overall (-0.062) and #32 on third down (-0.249) with Carson Beck (-0.301/db, n=47, shrunk) and three offensive linemen out or questionable, though Arizona's #8 rush defense (-0.052) can slow New Orleans's #27 rush offense (-0.107).",
@@ -1828,17 +1828,17 @@
       "away": "NE",
       "home": "NYJ",
       "kickoff": "Sun Dec 27 12:00 PM CT",
-      "spread": "NYJ -3",
-      "pick": null,
-      "why": null,
+      "spread": "NYJ -2.5",
+      "pick": "NYJ",
+      "why": "Overruling Picker: Team File NE-DeVito dog is only 1 item (Tape no lean, DeVito Q), so BASE stands",
       "type": "BASE",
       "money_flag": false,
-      "summary": "Fresh off a stunning Monday night upset in Kansas City, Tommy DeVito and the Patriots travel to MetLife Stadium on a short week to face a Jets defense that gets after the quarterback. New York ranks fifth in sack rate generated at 7.8%, while New England allows sacks on 8.0% of dropbacks and is still without Drake Maye, A.J. Brown, TreVeyon Henderson, and Harold Landry III. The overall data is essentially dead even, with a tiny lean to New England's slightly steadier defense and third-down numbers, while Geno Smith has Garrett Wilson and Breece Hall healthy at home. With both teams ranking in the top ten against the run and bottom eight in pass protection, expect a gritty, field-position game right around the 40.5 total where the Jets' pass rush makes -1.5 a coin flip.",
+      "summary": "New England wins outright and covers +2.5. DeVito (questionable with chest and rib issues, expected to start) has already beaten Buffalo and Kansas City as an underdog, and the Patriots bring the better defense (.009 vs .043) against a flat Jets offense (.007). Keep an eye on Sunday morning to make sure DeVito is active.",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "NE",
+        "ats": "NE +2.5",
+        "why": "Team File item: DeVito has already beaten BUF and KC as a dog. NE has the better D (.009 vs .043) against NYJ's flat .007 offense."
       },
       "details": {
         "scheme": "Near coin-flip (+0.015 to New England) between two low-scoring AFC East teams with identical 8.0% sack rates allowed (NE #24, NYJ #25). New England's defense is slightly stronger (#14 vs #20), and both rush defenses sit in the top ten (NE #9, NYJ #10), forcing this into a passing and protection battle. The Jets' #5 pass rush (7.8% sack rate) gives New York a clear protection advantage (-0.268 edge for NE) against Tommy DeVito (-0.023/db, n=177, shrunk).",
@@ -2033,16 +2033,16 @@
       "home": "PIT",
       "kickoff": "Sun Dec 27 12:00 PM CT",
       "spread": "CAR -3",
-      "pick": null,
-      "why": null,
+      "pick": "CAR",
+      "why": "Scout −3 with CAR #6 offense (.097) vs PIT 3rd QB Will Howard (Rudolph OUT); Tape no lean",
       "type": "BASE",
       "money_flag": false,
-      "summary": "This is one of the most fascinating matchups of Week 16. Carolina's offense has surged to fifth overall behind the league's top-ranked rushing attack and Bryce Young's eighth-ranked passing game, though losing left tackle Ikem Ekwonu to a knee injury hurts against Pittsburgh's front. Pittsburgh answers with the fifth-ranked defense in football—third against the run and fourth on third down—which is exactly the profile built to slow Carolina down. The massive wild card is Pittsburgh's quarterback: Mason Rudolph is out with a hamstring injury, thrusting rookie Will Howard into his first NFL dropbacks. The silver lining for Howard is that Carolina's defense ranks 29th against the run and 29th in sack rate, so Jaylen Warren and quick passes to DK Metcalf can keep him comfortable. With an unknown quarterback facing a weak defense and a great offense facing a great defense, Carolina -3 is priced right on the knife's edge.",
+      "summary": "Carolina wins and covers −3. Pittsburgh's home run defense (−.113) is legit, but Rudolph is out with a hamstring and third-stringer Will Howard is getting the nod against a red-hot Panthers offense (.097, #6 overall and #1 rushing).",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "CAR",
+        "ats": "CAR −3",
+        "why": "PIT's home run D (−.113) is real, but PIT is down to 3rd-string QB Will Howard against CAR's scorching #6 offense (.097, #1 rush)."
       },
       "details": {
         "scheme": "Classic offense-vs-defense clash (+0.022 to Carolina) complicated by Pittsburgh's quarterback situation. Carolina brings the #5 overall offense (+0.101/play; #1 rush O +0.070, #8 pass O +0.121) into Pittsburgh's #5 overall defense (-0.055/play; #3 rush D -0.106, #4 third-down D -0.209, #8 pass D -0.027). On the flip side, Pittsburgh's #25 offense (-0.047) loses Mason Rudolph (OUT, hamstring) and turns to Will Howard (0 NFL dropbacks) against Carolina's #24 defense (+0.041; #29 rush D +0.017, #29 sack rate 5.1%).",
@@ -2251,16 +2251,16 @@
       "home": "BAL",
       "kickoff": "Sun Dec 27 12:00 PM CT",
       "spread": "BAL -3",
-      "pick": null,
-      "why": null,
+      "pick": "BAL",
+      "why": "Scout −3; Team File BAL-Brissett home-fav fade is only 1 item (Tape no lean), so BASE stands",
       "type": "BASE",
       "money_flag": true,
-      "summary": "Baltimore is getting home-field respect here that its 4-9-1 record and current quarterback play do not support. With Lamar Jackson on injured reserve, Jacoby Brissett has posted -0.045 EPA per dropback across a large sample, and the Ravens rank 30th in third-down offense. Cleveland enters at 8-6 with the better defense overall, a top-ten pass rush, and Shedeur Sanders throwing at +0.060 EPA per dropback since taking over. The main risk for Cleveland is pass protection—the Browns surrender sacks on 9.3% of dropbacks, 31st in the league—and a long concussion list that includes running back Quinshon Judkins, linebacker Quincy Williams, and defensive tackle Mike Hall Jr. Even accounting for those health checks, Baltimore's cornerbacks Nate Wiggins and Keyon Martin are also in concussion protocol. Getting +3 with the better team by record and data makes Cleveland a clear spread value.",
+      "summary": "Baltimore wins, but Cleveland covers +3. Sanders' home wins didn't travel last week in New York, so the Ravens edge this one at home. Still, with both offenses on midseason quarterbacks, the Browns owning the better defense (−.005 vs .025), and Baltimore's shaky track record as a home favorite with Brissett, taking the field goal is the play.",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "BAL",
+        "ats": "CLE +3",
+        "why": "Sanders's home wins didn't travel last week (lost at NYG), so BAL edges it at home; still taking CLE +3 with both offenses stale, CLE's better D (−.005 vs .025), and BAL's home-fav Team File fade."
       },
       "details": {
         "scheme": "Data leans Cleveland (+0.023) despite Baltimore laying 3 points at home. Cleveland's #12 defense (-0.010/play; #7 pass rush 7.7%, #10 third-down D -0.119) matches up well against Baltimore's #20 offense (-0.011/play; #30 third-down O -0.169) led by Jacoby Brissett (-0.045/db, n=518, shrunk). Cleveland's offense (#22 overall; Shedeur Sanders +0.060/db, n=144, shrunk) has a slight passing edge (+0.007 vs BAL's -0.095), though CLE's #31 pass protection (9.3% sacks allowed) is a major vulnerability against BAL's #12 pass rush (6.9%).",
@@ -2539,16 +2539,16 @@
       "home": "LV",
       "kickoff": "Sun Dec 27 3:05 PM CT",
       "spread": "LV -3",
-      "pick": null,
-      "why": null,
+      "pick": "LV",
+      "why": "Scout −3 vs TEN missing Tate and Robinson with bottom-3 pass D (.204); TEN home-dog item doesn't travel",
       "type": "BASE",
       "money_flag": false,
-      "summary": "Neither defense has stopped anybody all season—Tennessee ranks 30th and Las Vegas 31st in defensive EPA, and both sit in the bottom four against the pass. That explains the 51.5 total between a pair of losing teams. The difference in the numbers is the run game: Las Vegas sits 31st in rushing EPA, while Tennessee can move the ball on the ground against the Raiders' 28th-ranked run defense. Las Vegas does own the third-ranked third-down offense in football, which gives Fernando Mendoza a real lane to keep drives alive against Tennessee's 31st-ranked pass defense. Watch the injury report on both sidelines: Titans WR1 Carnell Tate is questionable with an ankle injury, and Raiders star edge rusher Maxx Crosby is questionable with a shoulder issue. If Tate plays and Crosby is limited, Tennessee's balanced profile makes +2.5 very live.",
+      "summary": "Las Vegas wins and covers −3. Tennessee is on the road without its top two receivers (Carnell Tate out, Wan'Dale Robinson on IR) and brings a bottom-three pass defense (.204), giving Mendoza's passing game (.086) the cleaner edge.",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "LV",
+        "ats": "LV −3",
+        "why": "TEN is missing its top two WRs (Tate OUT, Robinson IR) on the road with a bottom-3 pass D (.204), giving LV's passing game (.086) the cleaner edge."
       },
       "details": {
         "scheme": "Shootout profile (51.5 total) between the #30 (TEN, +0.106) and #31 (LV, +0.106) defenses overall. Both pass defenses are bottom-four (TEN #31 +0.188, LV #29 +0.179). Data leans Tennessee (+0.065) entirely on the ground: Tennessee ranks #17 rushing (-0.037) vs Las Vegas's #28 rush defense (+0.006), whereas Las Vegas ranks #31 rushing (-0.129). Las Vegas counters with the #3 third-down offense (+0.182) and a +0.134 passing edge for Fernando Mendoza (-0.026/db, n=187, shrunk) against Tennessee's porous secondary.",
@@ -2714,17 +2714,17 @@
       "away": "SF",
       "home": "KC",
       "kickoff": "Sun Dec 27 3:25 PM CT",
-      "spread": "SF -3",
-      "pick": null,
-      "why": null,
-      "type": "BASE",
+      "spread": "SF -2.5",
+      "pick": "KC",
+      "why": "Two items: Scout SF WR1 Evans and WR2 Deebo both OUT + Tape dog lean (KC #3 D −.064 and top-7 Off .089 vs SF .011 pass D)",
+      "type": "UPSET",
       "money_flag": false,
-      "summary": "The game of the week lands in the late Sunday afternoon window at Arrowhead. San Francisco enters at 13-1 with the league's best offense by a wide margin—first overall, first passing, and first on third down—and gets extra rest after playing last Thursday night. Kansas City is coming off a tough Monday night loss to New England on a short week, yet the Chiefs' underlying profile is still elite: third-ranked defense overall, third-ranked pass defense, and the league's best pass protection at just 3.5% sacks allowed. Neither front rushes the passer at an elite clip, so both Brock Purdy and Patrick Mahomes should have time to throw. The key variable is San Francisco's receiver health, with both Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder) questionable, along with cornerback Deommodore Lenoir. With the rest advantage and a +0.109 efficiency gap, San Francisco -3 is fair, though Arrowhead and KC's #3 defense keep this tightly contested.",
+      "summary": "Kansas City wins outright and covers +2.5, the favorite spot on the board. Getting Mahomes at home as a short underdog with a top-seven offense (.089) and the league's third-ranked defense (−.064) against a 49ers passing attack missing both Mike Evans and Deebo Samuel is too good to pass up.",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "KC",
+        "ats": "KC +2.5",
+        "why": "Tape dog lean and my favorite spot on the board: Mahomes at home as a short dog with a top-7 offense (.089) and #3 D (−.064) against SF missing both Evans and Deebo."
       },
       "details": {
         "scheme": "Marquee clash of top-six offenses and top-eight defenses, with a +0.109 data edge to San Francisco. SF owns the #1 overall offense (+0.187/play; #1 pass O +0.304, #1 third-down O +0.239, #4 protection 4.5%) and #4 rush defense (-0.086), while Kansas City brings the #3 overall defense (-0.073/play; #3 pass D -0.066, #5 rush D -0.082), #1 pass protection (3.5% sacks allowed), and #3 rush offense (+0.050). Neither team generates heavy pressure (SF #18 at 6.2%, KC #20 at 6.0%), setting up clean pockets for Brock Purdy and Patrick Mahomes.",
@@ -2905,16 +2905,16 @@
       "home": "DAL",
       "kickoff": "Sun Dec 27 7:20 PM CT",
       "spread": "JAX -3.5",
-      "pick": null,
-      "why": null,
+      "pick": "JAX",
+      "why": "Scout −3.5 with Lawrence cleared vs DAL dead-last D (.143) and JAX #1 D (−.102); no upset items",
       "type": "BASE",
       "money_flag": true,
-      "summary": "Sunday night carries the largest structural gap of Week 16, and it all hinges on one quarterback clearance. Jacksonville brings the NFL's number-one defense—first against the run, second against the pass, and second on third down—into Jerry World to face Dallas's fourth-ranked offense. On the other side of the ball, Dallas owns the league's worst defense across the board, ranking 32nd overall, 32nd against the run, and 30th against the pass, with corners Cobie Durant and Shavon Revel Jr. both questionable. That gives Jacksonville massive edges in passing, rushing, and third down. The only reason the spread is sitting at -3.5 instead of closer to a touchdown is Trevor Lawrence's concussion status after Quinn Ewers started last week. If Lawrence clears protocol, Jacksonville -3.5 is the clearest spread value on the board; if Ewers has to go again, the margin narrows considerably.",
+      "summary": "Jacksonville wins and covers −3.5. When Dallas has the ball it's strength on strength (the #2 offense against the #1 defense at −.102), and when a cleared Lawrence has it, he gets to pick apart the league's dead-last defense (.143).",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "JAX",
+        "ats": "JAX −3.5",
+        "why": "Strength vs strength when DAL has the ball (#2 Off vs #1 D −.102), total mismatch when healthy Lawrence faces DAL's dead-last defense (.143)."
       },
       "details": {
         "scheme": "Biggest mismatch on the entire Week 16 board (+0.401 combined gap to Jacksonville). JAX owns the #1 overall defense (-0.114/play; #1 rush D -0.178, #2 pass D -0.079, #2 third-down D -0.219) and a #9 offense (+0.060; #5 protection 4.5%). Dallas counters with the #4 offense (+0.115; #3 protection 4.1%) but the #32 overall defense (+0.124/play; #32 rush D +0.050, #30 pass D +0.183, #29 third-down D +0.173). Even with Dallas's strong offense, JAX's #1 defense holds DAL near neutral (-0.004 pass, -0.076 rush) while JAX projects +0.208 pass, +0.113 rush, and +0.301 on third down.",
@@ -3116,16 +3116,16 @@
       "home": "DET",
       "kickoff": "Mon Dec 28 7:15 PM CT",
       "spread": "DET -6",
-      "pick": null,
-      "why": null,
+      "pick": "DET",
+      "why": "Scout −6 with DET #4 offense (.122) vs NYG soft pass D (.097) and stale offense; no upset items",
       "type": "BASE",
       "money_flag": false,
-      "summary": "Monday night at Ford Field closes Week 16 with Detroit holding the third-largest efficiency gap on the slate. Jared Goff pilots the league's third-ranked offense, pairing the third-best passing attack with the fourth-best rushing offense, and Detroit's defensive front generates sacks at the second-highest rate in football at 8.3%. That pass rush is a brutal matchup for a Giants offensive line that ranks 26th in sacks allowed and enters with tackle Francis Mauigoa and guard Jon Runyan questionable. New York is not without a path: J.J. McCarthy has played well at +0.094 EPA per dropback with Malik Nabers, and Detroit's pass defense sits 20th. Detroit also has real tackle attrition with Blake Miller and Devin Cochran out and Amon-Ra St. Brown questionable with ribs. If St. Brown suits up, Detroit's offensive firepower and defensive front should carry it past the 6-point spread indoors.",
+      "summary": "Detroit wins and covers −6. Fresh off knocking off Minnesota on the road, the Lions' fourth-ranked offense (.122) comes home to face a soft Giants pass defense (.097) and backup McCarthy on the road. Worth watching St. Brown's ribs, though Detroit should handle this either way.",
       "final_score": null,
       "picker": {
-        "winner": null,
-        "ats": null,
-        "why": null
+        "winner": "DET",
+        "ats": "DET −6",
+        "why": "DET's #4 offense (.122) at home after winning at MIN gets NYG's soft pass D (.097) and backup McCarthy on the road."
       },
       "details": {
         "scheme": "Detroit holds a +0.193 combined gap at home driven by its #3 overall offense (+0.122/play; #3 pass O +0.181, #4 rush O +0.045) and #2 pass rush (8.3% sack rate). That pass rush attacks New York's #26 pass protection (8.1% sacks allowed), producing a -0.329 protection edge for NYG. New York's #15 offense (+0.014; J.J. McCarthy +0.094/db, n=279, shrunk) can move the ball through the air against Detroit's #20 pass defense (+0.062), while Detroit's offensive tackle injuries (Blake Miller OUT, Devin Cochran OUT) are the main pressure point to monitor.",
