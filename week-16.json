@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "generated_at": "2026-12-27T10:15:00-06:00",
+  "generated_at": "2026-12-27T16:45:00-06:00",
   "games": [
     {
       "away": "HOU",
@@ -1215,7 +1215,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Tampa wins and covers −3. Atlanta just promoted Daniel Jones off the practice squad to start over Dalton and lost Drake London to a concussion, which is a brutal spot against Tampa's top-seven defense (−.031).",
-      "final_score": null,
+      "final_score": "TB 26 - ATL 9",
       "picker": {
         "winner": "TB",
         "ats": "TB −3",
@@ -1413,7 +1413,7 @@
       "type": "BASE",
       "money_flag": true,
       "summary": "Los Angeles wins, but Miami covers +4.5. The Dolphins' bottom-five pass defense (.177) gives Herbert enough room to escape with a victory, but the league's worst offense (−.098) and a soft defense (.052) shouldn't be laying 4.5 on the road against Willis.",
-      "final_score": null,
+      "final_score": "LAC 22 - MIA 20",
       "picker": {
         "winner": "LAC",
         "ats": "MIA +4.5",
@@ -1604,7 +1604,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "New Orleans wins and covers −6.5. Arizona drags the league's worst pass defense (.255) on the road with Beck returning at quarterback, while Rattler's Saints offense is coming off back-to-back 35- and 32-point outbursts.",
-      "final_score": null,
+      "final_score": "ARI 16 - NO 41",
       "picker": {
         "winner": "NO",
         "ats": "NO −6.5",
@@ -1837,7 +1837,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "New England wins outright and covers +2.5. DeVito (questionable with chest and rib issues, expected to start) has already beaten Buffalo and Kansas City as an underdog, and the Patriots bring the better defense (.009 vs .043) against a flat Jets offense (.007). Keep an eye on Sunday morning to make sure DeVito is active.",
-      "final_score": null,
+      "final_score": "NE 0 - NYJ 34",
       "picker": {
         "winner": "NE",
         "ats": "NE +2.5",
@@ -2042,7 +2042,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Carolina wins and covers −3. Pittsburgh's home run defense (−.113) is legit, but Rudolph is out with a hamstring and third-stringer Will Howard is getting the nod against a red-hot Panthers offense (.097, #6 overall and #1 rushing).",
-      "final_score": null,
+      "final_score": "CAR 16 - PIT 6",
       "picker": {
         "winner": "CAR",
         "ats": "CAR −3",
@@ -2261,7 +2261,7 @@
       "type": "BASE",
       "money_flag": true,
       "summary": "Baltimore wins, but Cleveland covers +3. Sanders' home wins didn't travel last week in New York, so the Ravens edge this one at home. Still, with both offenses on midseason quarterbacks, the Browns owning the better defense (−.005 vs .025), and Baltimore's shaky track record as a home favorite with Brissett, taking the field goal is the play.",
-      "final_score": null,
+      "final_score": "CLE 20 - BAL 23",
       "picker": {
         "winner": "BAL",
         "ats": "CLE +3",
