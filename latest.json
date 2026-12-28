@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "generated_at": "2026-12-27T19:46:33-06:00",
+  "generated_at": "2026-12-27T23:43:58-06:00",
   "games": [
     {
       "away": "HOU",
@@ -2918,7 +2918,7 @@
       "type": "BASE",
       "money_flag": true,
       "summary": "Jacksonville wins and covers −3.5. When Dallas has the ball it's strength on strength (the #2 offense against the #1 defense at −.102), and when a cleared Lawrence has it, he gets to pick apart the league's dead-last defense (.143).",
-      "final_score": null,
+      "final_score": "JAX 30 - DAL 24",
       "picker": {
         "winner": "JAX",
         "ats": "JAX −3.5",
