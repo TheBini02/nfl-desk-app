@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "generated_at": "2026-12-27T16:45:00-06:00",
+  "generated_at": "2026-12-27T19:46:33-06:00",
   "games": [
     {
       "away": "HOU",
@@ -2550,7 +2550,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Las Vegas wins and covers −3. Tennessee is on the road without its top two receivers (Carnell Tate out, Wan'Dale Robinson on IR) and brings a bottom-three pass defense (.204), giving Mendoza's passing game (.086) the cleaner edge.",
-      "final_score": null,
+      "final_score": "TEN 10 - LV 16",
       "picker": {
         "winner": "LV",
         "ats": "LV −3",
@@ -2727,7 +2727,7 @@
       "type": "UPSET",
       "money_flag": true,
       "summary": "Kansas City wins outright and covers +2.5, the favorite spot on the board. Getting Mahomes at home as a short underdog with a top-seven offense (.089) and the league's third-ranked defense (−.064) against a 49ers passing attack missing both Mike Evans and Deebo Samuel is too good to pass up.",
-      "final_score": null,
+      "final_score": "SF 9 - KC 20",
       "picker": {
         "winner": "KC",
         "ats": "KC +2.5",
