@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "generated_at": "2026-12-31T09:20:00-06:00",
+  "generated_at": "2027-01-01T08:43:07-06:00",
   "games": [
     {
       "away": "BAL",
@@ -12,7 +12,7 @@
       "type": "BASE",
       "money_flag": false,
       "summary": "Cincinnati should win Thursday night because its passing game is the most stable unit on either side. Joe Burrow is at +0.180 EPA per dropback, while Jacoby Brissett remains -0.054 with Lamar Jackson still on injured reserve. What keeps this from being an obvious blowout is Cincinnati's own defense: it ranks 30th on third downs and 24th against the run, giving Baltimore a way to extend drives. Baltimore has also kept every one of its last five games within three points. Expect Cincinnati to win, with Baltimore capable of staying closer than the records suggest.",
-      "final_score": null,
+      "final_score": "BAL 30 - CIN 37",
       "picker": {
         "winner": null,
         "ats": null,
