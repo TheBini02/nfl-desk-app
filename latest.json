@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "generated_at": "2027-01-01T08:43:07-06:00",
+  "generated_at": "2027-01-02T08:15:57-06:00",
   "games": [
     {
       "away": "BAL",
@@ -204,14 +204,15 @@
       },
       "details": {
         "scheme": "Jacksonville runs a balanced offense (49.8% dropbacks on first and second down) behind the league's #1 defense, strongest against the run (#1) and on third downs (#2). Washington wants to mix Jayden Daniels' passing with Jacory Croskey-Merritt, but Jacksonville takes away early-down runs and creates little pass rush itself (#31 sack rate). ESPN base personnel: WSH Base 3-4 D, 3WR 1TE; JAX Base 4-3 D, 3WR 1TE.",
-        "injuries": "WSH: QB Jayden Daniels no injury listed / WR1 Stefon Diggs QUESTIONABLE (illness); Treylon Burks (WR) QUESTIONABLE (quadriceps); Quan Martin (S) QUESTIONABLE (groin); Percy Butler (S) QUESTIONABLE (hamstring); Brandon Coleman (G) QUESTIONABLE (knee); Sam Cosmi (OT) QUESTIONABLE (knee); Deatrich Wise Jr. (DE) OUT (IR, shoulder). · JAX: QB Trevor Lawrence no injury listed / WR1 Jakobi Meyers no injury listed; Brian Thomas Jr. (WR) QUESTIONABLE (hamstring); Travis Hunter (WR) QUESTIONABLE (thumb); Josh Cameron (WR) QUESTIONABLE (neck); LeQuint Allen Jr. (RB) QUESTIONABLE (shoulder); Jessie Bates III (S) QUESTIONABLE (concussion); Dennis Gardeck (LB) OUT (IR, biceps).",
+        "injuries": "WSH: QB Jayden Daniels no injury listed / WR1 Stefon Diggs QUESTIONABLE (illness); Treylon Burks (WR) OUT (quadriceps); Quan Martin (S) OUT (groin); Percy Butler (S) OUT (hamstring); Brandon Coleman (G) QUESTIONABLE (knee); Deatrich Wise Jr. (DE) OUT (IR, shoulder). · JAX: QB Trevor Lawrence no injury listed / WR1 Jakobi Meyers no injury listed; Brian Thomas Jr. (WR) OUT (hamstring); Travis Hunter (WR) QUESTIONABLE (thumb); LeQuint Allen Jr. (RB) QUESTIONABLE (shoulder); Jessie Bates III (S) QUESTIONABLE (concussion); Dennis Gardeck (LB) OUT (IR, biceps).",
         "edges": "Top 3 edges vs season avg: JAX protection: sacks allowed season 4.7% → projected 2.7% (+0.198 protection edge); WSH 3rd down: season -0.102 → projected -0.298 (-0.196); WSH protection: sacks allowed season 6.8% → projected 5.2% (+0.164 protection edge). Combined pass+rush gap +0.365 favors JAX; biggest lane 3rd down. WSH P/R/3/Pr -0.115/-0.133/-0.196/+0.164; JAX P/R/3/Pr +0.015/-0.024/+0.039/+0.198. Total 45.5. Watch: If Washington produces positive rushing EPA, or Jacksonville fails to hold Washington below its season third-down EPA of -0.102, Jacksonville's defensive advantage did not carry over.",
         "sources": [
           "nflverse play_by_play_2026 (Weeks 1–16, all 16 Week 16 games included)",
           "nflverse Next Gen Stats 2026 (through Week 16)",
           "ESPN NFL scoreboard + odds + team depth charts & injuries (Tue Dec 29, 2026 AM CT)",
           "PFF free article: PFF grades are LIVE, NFL Week 16 (selected Week 16 grades only)",
-          "ESPN, CBS and NFL.com injury reports (Thu Dec 31, 2026 AM CT); ESPN scoreboard spreads"
+          "ESPN, CBS and NFL.com injury reports (Thu Dec 31, 2026 AM CT); ESPN scoreboard spreads",
+          "ESPN injury reports for this Saturday game (Sat Jan 2, 2027 AM CT)"
         ],
         "tables": {
           "matchup": {
@@ -291,34 +292,27 @@
               [
                 "WSH",
                 "Treylon Burks (WR)",
-                "Questionable",
+                "Out",
                 "Quadriceps",
                 "Treylon Burks +0.293/tgt (n=38) → Terry McLaurin +0.362 (n=27) = +0.069"
               ],
               [
                 "WSH",
                 "Quan Martin (S)",
-                "Questionable",
+                "Out",
                 "Groin",
-                "Qualitative only; depth-chart replacement Percy Butler"
+                "Qualitative only; depth-chart replacement Percy Butler is also out"
               ],
               [
                 "WSH",
                 "Percy Butler (S)",
-                "Questionable",
+                "Out",
                 "Hamstring",
                 "Qualitative only"
               ],
               [
                 "WSH",
                 "Brandon Coleman (G)",
-                "Questionable",
-                "Knee",
-                "Qualitative only"
-              ],
-              [
-                "WSH",
-                "Sam Cosmi (OT)",
                 "Questionable",
                 "Knee",
                 "Qualitative only"
@@ -333,7 +327,7 @@
               [
                 "JAX",
                 "Brian Thomas Jr. (WR)",
-                "Questionable",
+                "Out",
                 "Hamstring",
                 "Qualitative only; likely replacement CJ Williams; insufficient sample"
               ],
@@ -342,14 +336,7 @@
                 "Travis Hunter (WR)",
                 "Questionable",
                 "Thumb",
-                "Qualitative only; likely replacement Brian Thomas Jr.; Travis Hunter -0.024/tgt (n=16); insufficient replacement sample"
-              ],
-              [
-                "JAX",
-                "Josh Cameron (WR)",
-                "Questionable",
-                "Neck",
-                "Josh Cameron +0.288/tgt (n=44) → Jakobi Meyers +0.070 (n=97) = -0.218"
+                "Qualitative only; previously listed replacement Brian Thomas Jr. is out; Travis Hunter -0.024/tgt (n=16); insufficient replacement sample"
               ],
               [
                 "JAX",
@@ -395,14 +382,15 @@
       },
       "details": {
         "scheme": "Kansas City uses quick, short throws (6.4 air yards on average), has the league's best pass protection (3.5% sacks allowed), and runs the ball at #2 in EPA. Patrick Mahomes and Kenneth Walker III face a Chargers defense ranked #25 overall. On defense, Kansas City's #1 pass unit meets Herbert behind the league's worst pass protection (9.8% sacks allowed). ESPN base personnel: KC Base 4-3 D, 3WR 1TE; LAC Base 3-4 D, 3WR 1TE.",
-        "injuries": "KC: QB Patrick Mahomes no injury listed / WR1 Rashee Rice no injury listed; Xavier Worthy (WR) QUESTIONABLE (shoulder); L'Jarius Sneed (CB) QUESTIONABLE (knee); Felix Anudike-Uzomah (DE) QUESTIONABLE (elbow); Tyquan Thornton (WR) OUT (IR, ankle). · LAC: QB Justin Herbert no injury listed / WR1 Ladd McConkey no injury listed; Tre' Harris (WR) QUESTIONABLE (back); Daiyan Henley (LB) QUESTIONABLE (knee); Teair Tart (DT) OUT (IR, hamstring); Isaiah World (OT) NFI-R.",
+        "injuries": "KC: QB Patrick Mahomes no injury listed / WR1 Rashee Rice no injury listed; Xavier Worthy (WR) OUT (shoulder); L'Jarius Sneed (CB) QUESTIONABLE (knee); Felix Anudike-Uzomah (DE) OUT (elbow); Tyquan Thornton (WR) OUT (IR, ankle). · LAC: QB Justin Herbert no injury listed / WR1 Ladd McConkey no injury listed; Tre' Harris (WR) QUESTIONABLE (back); Daiyan Henley (LB) OUT (knee); Teair Tart (DT) OUT (IR, hamstring); Isaiah World (OT) NFI-R.",
         "edges": "Top 3 edges vs season avg: LAC Pass: season -0.094 → projected -0.222 (-0.128); KC protection: sacks allowed season 3.5% → projected 2.9% (+0.052 protection edge); LAC Rush: season -0.121 → projected -0.173 (-0.052). Combined pass+rush gap +0.631 favors KC; biggest lane Protection. KC P/R/3/Pr +0.049/+0.019/+0.027/+0.052; LAC P/R/3/Pr -0.128/-0.052/-0.034/+0.047. Total 43.5. Watch: If Kansas City's passing EPA stays negative for this game, or Herbert finishes with positive EPA per dropback, the structural gap between these teams has narrowed.",
         "sources": [
           "nflverse play_by_play_2026 (Weeks 1–16, all 16 Week 16 games included)",
           "nflverse Next Gen Stats 2026 (through Week 16)",
           "ESPN NFL scoreboard + odds + team depth charts & injuries (Tue Dec 29, 2026 AM CT)",
           "PFF free article: PFF grades are LIVE, NFL Week 16 (selected Week 16 grades only)",
-          "ESPN, CBS and NFL.com injury reports (Thu Dec 31, 2026 AM CT); ESPN scoreboard spreads"
+          "ESPN, CBS and NFL.com injury reports (Thu Dec 31, 2026 AM CT); ESPN scoreboard spreads",
+          "ESPN injury reports for this Saturday game (Sat Jan 2, 2027 AM CT)"
         ],
         "tables": {
           "matchup": {
@@ -475,7 +463,7 @@
               [
                 "KC",
                 "Xavier Worthy (WR)",
-                "Questionable",
+                "Out",
                 "Shoulder",
                 "Qualitative only"
               ],
@@ -489,7 +477,7 @@
               [
                 "KC",
                 "Felix Anudike-Uzomah (DE)",
-                "Questionable",
+                "Out",
                 "Elbow",
                 "Qualitative only; depth-chart replacement R Mason Thomas"
               ],
@@ -510,7 +498,7 @@
               [
                 "LAC",
                 "Daiyan Henley (LB)",
-                "Questionable",
+                "Out",
                 "Knee",
                 "Qualitative only; depth-chart replacement Troy Dye"
               ],
